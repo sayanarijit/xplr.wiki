@@ -6,3 +6,5 @@
 - [ ] Measure code coverage.
 - [ ] Improve the [vim plugin](https://github.com/sayanarijit/xplr.vim).
 - [ ] Cleanup, refactor, optimize.
+
+[add more](https://github.com/sayanarijit/xplr/issues/new)
