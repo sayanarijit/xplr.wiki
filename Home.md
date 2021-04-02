@@ -1,1 +1,4 @@
-Welcome to the xplr wiki!
+Table of content
+================
+
+### [Features](https://github.com/sayanarijit/xplr/wiki/Features)
