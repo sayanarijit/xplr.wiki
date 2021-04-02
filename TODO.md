@@ -6,6 +6,7 @@
 - [ ] Add sorting support.
 - [ ] Implement plugins support (or some way to easily share configuration).
 - [ ] Bigger (and better) help menu.
+- [ ] Preview support.
 - [ ] Support for background services.
 - [ ] Customize UI in run-time.
 - [ ] More tests and benchmarks.
