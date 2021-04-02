@@ -27,7 +27,7 @@ Some example usage
 
 ```bash
 # Change directory
-alias x="cd $(xplr)"
+alias x='cd "$(xplr)"'
 
 # Edit file
 vim "$(xplr)"
