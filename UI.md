@@ -69,7 +69,7 @@ But you can tweak it according to your satisfaction.
     bits: 0
   ```
 
-* You can set the icons and style of each table row based on the file type (`directoty`, `file`, `symlink`), mime essence (e.g. `text/plain`), extension `.md`, or the special file names e.g. `Makefile`, `Pipfile`.
+* You can set the icons and style of each table row based on the file type (e.g. `directoty`, `file`, `symlink`), mime essence (e.g. `text/plain`), extension (e.g. `md`, `rs`), or the special file names (e.g. `Makefile`, `Pipfile`).
 
   Example:
 
