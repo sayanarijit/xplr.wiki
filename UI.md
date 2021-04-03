@@ -13,8 +13,8 @@ But you can tweak it according to your satisfaction.
   variable      | type
   ------------- | ------
   parent        | str
-  relative_path | str
-  absolute_path | str
+  relativePath | str
+  absolutePath | str
   extension     | str
   isSymlink     | bool
   isDir         | bool
