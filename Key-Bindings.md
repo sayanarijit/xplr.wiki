@@ -177,7 +177,7 @@ modes:
     name: default
     key_bindings:
       on_key:
-        'f':
+        f:
           help: fzf mode
           messages:
             - SwitchMode: fzxplr
