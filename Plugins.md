@@ -1,3 +1,4 @@
 I'm still figuring out how to implement plugin support.
 
-I like [nnn's](https://github.com/jarun/nnn/tree/master/plugins#nnn-plugins) approach, but I believe we can do better.
+I like [nnn's approach](https://github.com/jarun/nnn/tree/master/plugins#nnn-plugins) of using pipes,
+but I think we can do better than cloning a repo of difficult-to-port scripts (don't "How?" yet).
