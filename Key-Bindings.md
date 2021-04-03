@@ -1,11 +1,3 @@
-The default key bindings are inspired by [`vim`](https://www.vim.org/) and are supposed to be customized via the configuration file.
-
-Like `vim`, `xplr` is a modal file explorer. When the app loads, it's in `default` mode. There are other modes like `create`, `delete`, `number` etc. with different key bindings. You can create your own modes or edit or delete the existing modes to configure `xplr` with your preferred set of key bindings.
- 
-Press `?` when `xplr` loads to see the global key bindings.
-
-Example (in no order):
-
 ### default
 
  key             | action
