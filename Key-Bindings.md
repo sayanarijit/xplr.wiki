@@ -1,6 +1,6 @@
 ## The default
 
-The default key binding is inspired by [`vim`][vim] and it's supposed to be customized as per requirements.
+The default key binding is inspired by [`vim`][vim] and slightly overlaps with [`nnn`][nnn], and it's supposed to be customized as per user requirements.
 
 Like [`vim`][vim], [`xplr`][xplr] is a modal file explorer. The default mode is called `default`. There are other modes like `number`, `create`, `delete` etc.
 
@@ -186,7 +186,7 @@ modes:
             - SwitchMode: fzxplr
 ```
 
-Now let's try out new [`fzf`][fzf] integration.
+Now let's try out the new [`xplr`][xplr]-[`fzf`][fzf] integration.
 
 ![fzxplr](https://s4.gifyu.com/images/xplr9d8b7b05c6bc39ae.gif)
 
@@ -196,3 +196,4 @@ Now let's try out new [`fzf`][fzf] integration.
 [messages]:https://github.com/sayanarijit/xplr/wiki/Messages
 [environment variables]:https://github.com/sayanarijit/xplr/wiki/Environment-Variables
 [getting started]:https://github.com/sayanarijit/xplr/wiki/Quickstart#basic-setup
+[nnn]:https://github.com/jarun/nnn
