@@ -94,3 +94,5 @@ The default [configuration](https://github.com/sayanarijit/xplr/blob/main/src/co
       Cargo.toml:
         icon: 
   ```
+  And you get something that looks like
+  [pic](https://s4.gifyu.com/images/imagef57f9b1c496600a1.png)
