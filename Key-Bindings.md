@@ -188,6 +188,8 @@ modes:
 
 Now let's try out new [`fzf`][fzf] integration.
 
+![fzxplr](https://s4.gifyu.com/images/xplr9d8b7b05c6bc39ae.gif)
+
 [fzf]:https://github.com/junegunn/fzf
 [xplr]:https://github.com/sayanarijit/xplr
 [vim]:https://www.vim.org/
