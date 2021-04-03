@@ -1,3 +1,11 @@
+The default key binding is inspired by [`vim`][vim] and it's supposed to be customized as per requirements.
+
+Like [`vim`][vim], [`xplr`][xplr] is a modal file explorer. The default mode is called `default`. There are other modes like `number`, `create`, `delete` etc.
+
+When you press `?` in `default` mode, you can see the list of modes and the key mappings or each mode.
+
+Examle:
+
 ### default
 
  key             | action
@@ -111,3 +119,74 @@
  D               | force delete
  ctrl-c          | cancel & quit
  d               | delete
+
+
+## Tutorial: Adding a new mode
+
+Let's add our own mode to integrate [`xplr`][xplr] with [`fzf`][fzf]. We'll call it `fzxplr` mode.
+
+First, find the `modes:` field in your config file and add a new mode called `fzxplr`.
+
+```yaml
+modes:
+  default:
+    ...
+  fzxplr:
+```
+
+Let's map the key `f` to an action that will call [`fzf`][fzf] to search and focus on a file or enter into a directory.
+
+```yaml
+modes:
+  default:
+    ...
+  fzxplr:
+    name: fzxplr
+    extra_help: null
+    key_bindings:
+      on_key:
+        f:
+          help: search
+          messages:
+            - Call:
+                command: bash
+                args:
+                  - -c
+                  - |
+                      PTH=$(echo -e "${XPLR_DIRECTORY_NODES:?}" | fzf)
+                      if [ -d "$PTH" ]; then
+                          echo "ChangeDirectory: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
+                      elif [ -f "$PTH" ]; then
+                          echo "FocusPath: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
+                      fi
+      default:
+        messages:
+          - SwitchMode: default
+
+```
+As you can see, the key `f` in mode `fzxplr` (the name can be anything) which calls `bash` with arguments `-c` and a script.
+`Call` and `SwitchMode`, `ChangeDirectory`, `FocusPath` are [messages][messages], `$XPLR_DIRECTORY_NODES` and `XPLR_PIPE_MSG_IN` are  [environment variables][environment variables] exported by [`xplr`][xplr] while running the command.
+
+Now that we have our new mode ready, let's add an entry point to this mode via the `default` mode.
+
+```yaml
+modes:
+  fzxplr:
+    ...
+  default:
+    name: default
+    key_bindings:
+      on_key:
+        'f':
+          help: fzf mode
+          messages:
+            - SwitchMode: fzxplr
+```
+
+Now let's try out new [`fzf`][fzf] integration.
+
+[fzf]:https://github.com/junegunn/fzf
+[xplr]:https://github.com/sayanarijit/xplr
+[vim]:https://www.vim.org/
+[messages]:https://github.com/sayanarijit/xplr/wiki/Messages
+[environment variables]:https://github.com/sayanarijit/xplr/wiki/Environment-Variables
