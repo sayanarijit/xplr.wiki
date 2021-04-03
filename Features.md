@@ -1,6 +1,6 @@
 ## Hackability
 
-[xplr](https://github.com/sayanarijit/xplr) is built with hackability in mind.
+[`xplr`](https://github.com/sayanarijit/xplr) is built with hackability in mind.
 So it allows you to do a vast set of operations and make it behave just the way you want.
 
 You can easily dump the default configuration in a [YAML](https://en.wikipedia.org/wiki/YAML) file.
@@ -95,4 +95,4 @@ The default [configuration](https://github.com/sayanarijit/xplr/blob/main/src/co
         icon: 
   ```
   And you get something that looks like
-  [pic](https://s4.gifyu.com/images/imagef57f9b1c496600a1.png)
+  ![pic](https://s4.gifyu.com/images/imagef57f9b1c496600a1.png)
