@@ -170,7 +170,7 @@ As of writing, [`xplr`][xplr] supports the following messages:
     /// or `echo 'Call: {command: "ls", atgs: ["-l"]}' >> ${XPLR_PIPE_MSG_IN:?}`
     Call(Command),
 
-    // TODO
+    // TODO document
     Select,
     UnSelect,
     ToggleSelection,
