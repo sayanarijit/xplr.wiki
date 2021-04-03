@@ -1,6 +1,6 @@
 ## Hackability
 
-[`xplr`][xplr] is built with hackability in mind.
+[`xplr`][xplr] is built with configurability in mind.
 So it allows you to do a vast set of operations and make it behave just the way you want.
 
 You can easily dump the default configuration into an [YAML][yaml] file.
@@ -25,12 +25,12 @@ Here are few things you can do with `xplr` configuration:
 
 ## Speed
 
-Although speed is not the primary concern, [`xplr`][xplr] is already fast enough that you can take it out for a walk into
+Although speed is not the primary concern, [`xplr`][xplr] is already fast enough so that you can take it out for a walk into
 your `/nix/store` any time you want. I currently [measure the most commonly used operations](https://github.com/sayanarijit/xplr/tree/main/benches) and I have seen it improve significantly over time, and it's only the start.
 
 ## Integration
 
-Being super hackable, [`xplr`][xplr] by design integrates well with other tools. [Try this fzf integration tutorial](https://github.com/sayanarijit/xplr/wiki/Key-Bindings#tutorial-adding-a-new-mode) if you are not convinced yet.
+Being super configurable, [`xplr`][xplr] by design integrates well with other tools. [Try this fzf integration tutorial](https://github.com/sayanarijit/xplr/wiki/Key-Bindings#tutorial-adding-a-new-mode) if you are not convinced yet.
 
 
 [fzf]:https://github.com/junegunn/fzf
