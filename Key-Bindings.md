@@ -4,7 +4,7 @@ The default key binding is inspired by [`vim`][vim] and slightly overlaps with [
 
 Like [`vim`][vim], [`xplr`][xplr] is a modal file explorer. The default mode is called `default`. There are other modes like `number`, `create`, `delete` etc.
 
-When you press `?` in `default` mode, you can see the list of modes and the key mappings or each mode.
+When you press `?` in `default` mode, you can see the list of modes and the key mappings for each mode.
 
 Example:
 
