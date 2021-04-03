@@ -1,6 +1,6 @@
-While calling a command, [`xplr`][xplr] set a few environment variables. You can see them by invoking a shell in a directory.
+Before calling a command, [`xplr`][xplr] set a few environment variables. You can see them by invoking a shell in a directory.
 
-With the default [key bindings][key bindings] run `xplr`, then press `:!`. This will invoke `bash`.
+With the default [key bindings][key bindings] run `xplr` and then press `:!`. This drop you into `bash`.
 
 Then you can run
 
@@ -27,7 +27,8 @@ XPLR_PIPE_FOCUS_OUT=/run/user/1000/xplr/session/234404/pipe/focus_out
 XPLR_GLOBAL_HELP_MENU=### create file
 ```
 
-This will list the variables exported by [`xplr`][xplr]. Many variables (e.g. `XPLR_LOGS`, `XPLR_SELECTION` etc.) are multiline variables. So you need to use the `echo -e "$var"` syntax while printing them and `read -r var` while reading them.
+This is a list the variables exported by [`xplr`][xplr]. Many variables (e.g. `$XPLR_RESULT`, `$XPLR_SELECTION` etc.) will
+contain multi-line values. So you need to use the `echo -e "$var"` syntax while printing them and `read -r var` while reading from them.
 
 [fzf]:https://github.com/junegunn/fzf
 [xplr]:https://github.com/sayanarijit/xplr
