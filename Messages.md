@@ -1,6 +1,6 @@
 You can think of [`xplr`][xplr] as a server. Like web servers wait for HTTP requests, [`xplr`][xplr] waits for [messages][messages].
 
-[`xplr`][xplr] generally reads messages from multiple sources like [keyboard input][key bindings], [pipes][pipes] etc. Hence, you can control each [`xplr`][xplr] session many ways.
+[`xplr`][xplr] generally reads messages from multiple sources like [keyboard input][key bindings] and [pipes][pipes]. Hence, you can control each [`xplr`][xplr] session many ways.
 
 As of writing, [`xplr`][xplr] supports the following messages:
 
