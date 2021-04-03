@@ -2,10 +2,12 @@
 - [x] Pipes.
 - [x] Native search & filter.
 - [x] Create, copy, move, delete files directly.
+- [x] logging support.
 - [ ] Version compatibility instructions.
 - [ ] Add sorting support.
 - [ ] Implement plugins support (or some way to easily share configuration).
-- [ ] Bigger (and better) help menu.
+- [x] Bigger (and better) help menu.
+- [ ] Offline docs.
 - [ ] Preview support.
 - [ ] Support for background services.
 - [ ] Customize UI in run-time.
