@@ -2,6 +2,39 @@ The default [configuration](https://github.com/sayanarijit/xplr/blob/main/src/co
 
 But you can tweak it according to your satisfaction.
 
+* You can modify the contents of the table using the [Handlebars](https://handlebarsjs.com/) template language.
+  For example, by default for each node, the following expression gets evaluated
+
+  ```handlebars
+  {{{tree}}}{{{prefix}}}{{{icon}}} {{{relativePath}}}{{#if isDir}}/{{/if}}{{{suffix}}}
+  ````
+  You can use the following variables to customize the table the way to like.
+
+  variable      | type
+  ------------- | ------
+  parent        | str
+  relative_path | str
+  absolute_path | str
+  extension     | str
+  isSymlink     | bool
+  isDir         | bool
+  isFile        | bool
+  isReadonly    | bool
+  mimeEssence   | str
+  index         | int
+  relativeIndex | int
+  isBeforeFocus | bool
+  isAfterFocus  | bool
+  tree          | str
+  icon          | str
+  prefix        | str
+  suffix        | str
+  isSelected    | bool
+  isSocused     | bool
+  total         | int
+
+
+
 * You can set the colors by tweaking the `fg` and `bg` fields.
   Example values are: `Red`, `Green`, `Blue`, `Rgb: [100, 100, 100]`, `Indexed: 10` etc.
   [See this](https://docs.rs/tui/0.14.0/tui/style/enum.Color.html).
@@ -76,3 +109,4 @@ But you can tweak it according to your satisfaction.
   ```
   And you get something that looks like
   [![pic](https://s4.gifyu.com/images/imagef57f9b1c496600a1.png)](https://s4.gifyu.com/images/imagef57f9b1c496600a1.png)
+  
