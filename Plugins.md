@@ -4,3 +4,5 @@ I like [nnn's approach](https://github.com/jarun/nnn/tree/master/plugins#nnn-plu
 but I think we can do better than cloning a repo of difficult-to-port scripts (don't "How?" me yet).
 
 I'd like to [hear your suggestions/opinions on this](https://github.com/sayanarijit/xplr/issues/new).
+
+Also, meanwhile, check out this [vim plugin](https://github.com/sayanarijit/xplr.vim).
