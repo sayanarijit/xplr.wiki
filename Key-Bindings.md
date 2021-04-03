@@ -159,6 +159,7 @@ modes:
                       elif [ -f "$PTH" ]; then
                           echo "FocusPath: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
                       fi
+            - SwitchMode: default
       default:
         messages:
           - SwitchMode: default
