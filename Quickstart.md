@@ -38,3 +38,5 @@ cp "$(xplr)" "$(xplr)/"
 # Search and move file
 mv "$(fzf)" "$(xplr)/"
 ```
+
+#### Next, [explore the features](https://github.com/sayanarijit/xplr/wiki/Features).
