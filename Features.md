@@ -24,7 +24,7 @@ The default [configuration](https://github.com/sayanarijit/xplr/blob/main/src/co
 
 * You can set the colors by tweaking the `fg` and `bg` fields.
   Example values are: `Red`, `Green`, `Blue`, `Rgb: [100, 100, 100]`, `Indexed: 10` etc.
-  [See this](https://docs.rs/tui/0.14.0/tui/style/enum.Color.html)
+  [See this](https://docs.rs/tui/0.14.0/tui/style/enum.Color.html).
 
 * You can tweak the text style for e.g. **bold**, *italic* ***bold and italic***  using different combinations of the `add_modifier` and `sub_modifier` fields.
   Example values:
