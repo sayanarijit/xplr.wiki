@@ -30,7 +30,7 @@ But you can tweak it according to your satisfaction.
   prefix        | str
   suffix        | str
   isSelected    | bool
-  isSocused     | bool
+  isFocused     | bool
   total         | int
 
 
