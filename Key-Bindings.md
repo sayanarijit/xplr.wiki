@@ -125,7 +125,7 @@ Example:
 
 ## Tutorial: Adding a new mode
 
-Let's add our own mode to integrate [`xplr`][xplr] with [`fzf`][fzf]. We'll call it `fzxplr` mode.
+Assuming [xplr is installed and setup][getting started], let's add our own mode to integrate [`xplr`][xplr] with [`fzf`][fzf]. We'll call it `fzxplr` mode.
 
 First, find the `modes:` field in your config file and add a new mode called `fzxplr`.
 
@@ -195,3 +195,4 @@ Now let's try out new [`fzf`][fzf] integration.
 [vim]:https://www.vim.org/
 [messages]:https://github.com/sayanarijit/xplr/wiki/Messages
 [environment variables]:https://github.com/sayanarijit/xplr/wiki/Environment-Variables
+[getting started]:https://github.com/sayanarijit/xplr/wiki/Quickstart#basic-setup
