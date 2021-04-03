@@ -1,7 +1,7 @@
-A## Hackability
+## Hackability
 
 [xplr](https://github.com/sayanarijit/xplr) is built with hackability in mind.
-So it allowes tou to do a vast set of operations and make it behave just the way you want.
+So it allows you to do a vast set of operations and make it behave just the way you want.
 
 You can easily dump the default configuration in a [YAML](https://en.wikipedia.org/wiki/YAML) file.
 
@@ -47,7 +47,7 @@ The default [configuration](https://github.com/sayanarijit/xplr/blob/main/src/co
     bits: 0
   ```
 
-  *italic* with inverted colors
+  *italic with inverted colors*
 
   ```yaml
   add_modifier:
@@ -56,4 +56,41 @@ The default [configuration](https://github.com/sayanarijit/xplr/blob/main/src/co
     bits: 0
   ```
 
-  * You can set the icons and style of each table row based on the file type (`directoty`, `file`, `symlink`), mime essence (e.g. `text/plain`), extension `.md`, or the special file names e.g. `Makefile`, `Pipfile`.
+* You can set the icons and style of each table row based on the file type (`directoty`, `file`, `symlink`), mime essence (e.g. `text/plain`), extension `.md`, or the special file names e.g. `Makefile`, `Pipfile`.
+
+  Example:
+
+  ```yaml
+  filetypes:
+    directory:
+      icon: 
+      style:
+        fg: Cyan
+        bg: null
+        add_modifier:
+          bits: 0
+        sub_modifier:
+          bits: 0
+    file:
+      icon: 
+    symlink:
+      icon: 
+    mime_essence:
+      text/plain:
+        icon: 
+      text/csv:
+        icon: 
+    extension:
+      rs:
+        icon: 
+        style:
+          fg: Red
+          bg: null
+          add_modifier:
+            bits: 0
+          sub_modifier:
+            bits: 0
+    special:
+      Cargo.toml:
+        icon: 
+  ```
