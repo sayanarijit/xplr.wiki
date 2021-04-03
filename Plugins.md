@@ -5,4 +5,4 @@ but I think we can do better than cloning a repo of difficult-to-port scripts (d
 
 I'd like to [hear your suggestions/opinions on this](https://github.com/sayanarijit/xplr/issues/new).
 
-Also, meanwhile, check out this [vim plugin](https://github.com/sayanarijit/xplr.vim).
+Also, meanwhile, check out this [**vim plugin**](https://github.com/sayanarijit/xplr.vim).
