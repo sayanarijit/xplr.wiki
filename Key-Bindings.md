@@ -167,8 +167,8 @@ modes:
           - SwitchMode: default
 
 ```
-As you can see, the key `f` in mode `fzxplr` (the name can be anything) which calls `bash` with arguments `-c` and a script.
-`Call` and `SwitchMode`, `ChangeDirectory`, `FocusPath` are [messages][messages], `$XPLR_DIRECTORY_NODES` and `XPLR_PIPE_MSG_IN` are  [environment variables][environment variables] exported by [`xplr`][xplr] while running the command.
+As you can see, the key `f` in mode `fzxplr` (the name can be anything) calls `bash` with arguments `-c` and a script.
+`Call`, `SwitchMode`, `ChangeDirectory` and `FocusPath` are [messages][messages], `$XPLR_DIRECTORY_NODES` and `$XPLR_PIPE_MSG_IN` are  [environment variables][environment variables] exported by [`xplr`][xplr] before running the command.
 
 Now that we have our new mode ready, let's add an entry point to this mode via the `default` mode.
 
