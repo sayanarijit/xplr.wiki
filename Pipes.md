@@ -1,4 +1,4 @@
-Pipes are a way to interact with the [`xplr`][xplr] sessions from different programs. This, along with the [environment variables][environment variables] allows [`xplr`][xplr] to integrate with the other tools.
+Pipes provide a way to interact with the [`xplr`][xplr] sessions from different programs. This, along with the [environment variables][environment variables] allows [`xplr`][xplr] to integrate with the other tools.
 
 Each [`xplr`][xplr] session will create its own set of input and output pipes.
 
@@ -11,7 +11,7 @@ Pipe | Purpose
 `selection_out` | writes the new-line delimited selected paths for other programs to read
 `mode_out` | writes the current mode name for other programs to read
 
-We can pass messages to a running [`xplr`][xplr] session if we know its runtime path, which is made unique by the session's `$PID`. Generally the input pipe is a file named `msg_in` inside `$XPLR_SESSION_PATH/pipe/`, also exported as `$XPLR_PIPE_MSG_IN`.
+We can pass messages to a running [`xplr`][xplr] session if we know its runtime path, which is made unique by the session's `$XPLR_PID`. Generally the input pipe is a file named `msg_in` inside `$XPLR_SESSION_PATH/pipe/`, also exported as `$XPLR_PIPE_MSG_IN`.
 
 Example message passing:
 
