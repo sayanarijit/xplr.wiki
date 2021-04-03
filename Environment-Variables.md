@@ -4,13 +4,13 @@ With the default [key bindings][key bindings] run `xplr`, then press `:!`. This 
 
 Then you can run
 
-```
+```bash
 env | grep ^XPLR_
 ```
 
 Example output:
 
-```
+```bash
 XPLR_FOCUS_INDEX=0
 XPLR_PIPE_SELECTION_OUT=/run/user/1000/xplr/session/234404/pipe/selection_out
 XPLR_INPUT_BUFFER=
