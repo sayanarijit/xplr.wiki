@@ -20,3 +20,4 @@ Here are few things you can do with `xplr` configuration:
 
 ### - [Hack the UI](https://github.com/sayanarijit/xplr/wiki/UI)
 ### - [Hack the key bindings](https://github.com/sayanarijit/xplr/wiki/Key-Bindings)
+### - [Hack the pipes](https://github.com/sayanarijit/xplr/wiki/Pipes)
