@@ -1,6 +1,6 @@
 ## Introduction
 
-A key binding consists of the following information
+A `key binding` consists of the following information
 
 Field         | type                      | Purpose
 ------------- | ------------------------- | --------
