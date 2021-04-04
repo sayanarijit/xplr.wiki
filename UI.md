@@ -104,5 +104,5 @@ filetypes:
       icon: 
   ```
   And you get something that looks like
-  [![pic](https://s4.gifyu.com/images/imagef57f9b1c496600a1.png)](https://s4.gifyu.com/images/imagef57f9b1c496600a1.png)
+  [![pic](https://s4.gifyu.com/images/xplr.png)](https://s4.gifyu.com/images/xplr.png)
   
