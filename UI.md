@@ -100,7 +100,8 @@ filetypes:
       icon: 
     rs:
       icon: 
-    toml:
+  special:
+    Cargo.toml:
       icon: 
   ```
   And you get something that looks like
