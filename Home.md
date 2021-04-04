@@ -10,3 +10,5 @@ Table of content
 - ### [TODO](https://github.com/sayanarijit/xplr/wiki/TODO)
 
 - ### [Upgrade Guide](https://github.com/sayanarijit/xplr/wiki/Upgrade-Guide)
+
+- ### [Alternatives](https://github.com/sayanarijit/xplr/wiki/Alternatives)
