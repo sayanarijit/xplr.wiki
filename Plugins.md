@@ -20,7 +20,7 @@ Some plugin ideas to explore:
 - background jobs ([hint](https://github.com/nukesor/pueue))
 - dashboards ([hint](https://github.com/wtfutil/wtf))
 
-Do you have any other ideas? I'd like to [hear your suggestions/opinions on this][discussion].
+Do you have any other ideas? I'd like to [hear about it][discussion].
 
 #### Next: [explore TODO items][todo]
 
