@@ -1,0 +1,17 @@
+When you upgrade [`xplr`](https://github.com/sayanarijit/xplr), you might see an error like this:
+
+```
+Error: incompatible configuration version in /home/sayanarijit/.config/xplr/config.yml
+                You config version is : v0.2.14
+                Required version is   : v0.2.15
+                Visit https://github.com/sayanarijit/xplr/wiki/Upgrade-Guide
+```
+
+If you see this error, all you need to do is, follow the [instructions](#Instructions) starting from your config version, all the way to the required version.
+
+
+### Instructions
+
+##### vx.x.x -> v0.2.15
+
+- Just update the `version` in your config file to `v0.2.15`.
