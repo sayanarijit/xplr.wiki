@@ -8,6 +8,7 @@ but I think we can do better than cloning a repo of difficult-to-port scripts (d
 Some plugin ideas to explore:
 
 - port all [nnn plugins][nnn plugins]
+- batch rename ([hint](https://linux.die.net/man/1/vidir))
 - [fzf][fzf] integration (a better one than the [tutorial][fzf integration tutorial])
 - [skim](https://github.com/lotabout/skim) integration
 - preview window
