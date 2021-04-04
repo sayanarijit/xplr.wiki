@@ -24,7 +24,7 @@ FocusNextByRelativeIndex(usize)
 ------------
 Focus on the nth node relative to the current focus where n is a given value.
 
-Example: FocusNextByRelativeIndex: 2
+**Example:** FocusNextByRelativeIndex: 2
 
 FocusNextByRelativeIndexFromInput
 ------------
@@ -38,7 +38,7 @@ FocusPreviousByRelativeIndex(usize)
 ------------
 Focus on the -nth node relative to the current focus where n is a given value.
 
-Example: FocusPreviousByRelativeIndex: 2
+**Example:** FocusPreviousByRelativeIndex: 2
 
 FocusPreviousByRelativeIndexFromInput
 ------------
@@ -56,7 +56,7 @@ FocusPath(String)
 ------------
 Focus on the given path.
 
-Example: FocusPath: /tmp
+**Example:** FocusPath: /tmp
 
 FocusPathFromInput
 ------------
@@ -66,7 +66,7 @@ FocusByIndex(usize)
 ------------
 Focus on the absolute nth node where n is a given value.
 
-Example: FocusByIndex: 2
+**Example:** FocusByIndex: 2
 
 FocusByIndexFromInput
 ------------
@@ -76,13 +76,13 @@ FocusByFileName(String)
 ------------
 Focus on the file by name from the present working directory.
 
-Example: FocusByFileName: README.md
+**Example:** FocusByFileName: README.md
 
 ChangeDirectory(String)
 ------------
 Change the present working directory ($PWD)
 
-Example: ChangeDirectory: /tmp
+**Example:** ChangeDirectory: /tmp
 
 Enter
 ------------
@@ -96,7 +96,7 @@ BufferInput(String)
 ------------
 Append/buffer the given string into the input buffer.
 
-Example: BufferInput: foo
+**Example:** BufferInput: foo
 
 BufferInputFromKey
 ------------
@@ -106,7 +106,7 @@ SetInputBuffer(String)
 ------------
 Set/rewrite the input buffer with the given string. When the input buffer is not-null (even if empty string) it will show in the UI.
 
-Example: SetInputBuffer: foo
+**Example:** SetInputBuffer: foo
 
 ResetInputBuffer
 ------------
@@ -116,13 +116,13 @@ SwitchMode(String)
 ------------
 Switch input mode. This will call Refresh automatically.
 
-Example: SwitchMode: default
+**Example:** SwitchMode: default
 
 Call(Command)
 ------------
 Call a shell command with the given arguments. Note that the arguments will be shell-escaped. So read the variables, the -c option of teh shell can be used. You may need to pass Refresh or Explore depening on the expectation.
 
-Example: Call: {command: bash, args: ["-c", "read -p test"]}
+**Example:** Call: {command: bash, args: ["-c", "read -p test"]}
 
 Select
 ------------
@@ -144,26 +144,26 @@ AddNodeFilter(NodeFilterApplicable)
 ------------
 Add a filter to explude nodes while exploring directories.
 
-Example: AddNodeFilter: {filter: RelativePathDoesStartWith, input: foo}
+**Example:** AddNodeFilter: {filter: RelativePathDoesStartWith, input: foo}
 
 RemoveNodeFilter(NodeFilterApplicable)
 ------------
 Remove an existing filter.
 
-Example: RemoveNodeFilter: {filter: RelativePathDoesStartWith, input: foo}
+**Example:** RemoveNodeFilter: {filter: RelativePathDoesStartWith, input: foo}
 
 ToggleNodeFilter(NodeFilterApplicable)
 ------------
 
 Remove a filter if it exists, else, add a it.
 
-Example: ToggleNodeFilter: {filter: RelativePathDoesStartWith, input: foo}
+**Example:** ToggleNodeFilter: {filter: RelativePathDoesStartWith, input: foo}
 
 AddNodeFilterFromInput(NodeFilterFromInput)
 ------------
 Add a node filter reading the input from the buffer.
 
-Example: AddNodeFilterFromInput: {filter: RelativePathDoesStartWith}
+**Example:** AddNodeFilterFromInput: {filter: RelativePathDoesStartWith}
 
 ResetNodeFilters
 ------------
@@ -173,19 +173,19 @@ LogInfo(String)
 ------------
 Log information message. Stored in $XPLR_LOGS.
 
-Example: LogInfo: launching satellite
+**Example:** LogInfo: launching satellite
 
 LogSuccess(String)
 ------------
 Log a success message. Stored in $XPLR_LOGS.
 
-Example: LogSuccess: satellite reached destination. Stored in $XPLR_LOGS
+**Example:** LogSuccess: satellite reached destination. Stored in $XPLR_LOGS
 
 LogError(String)
 ------------
 Log an error message, Stoted in $XPLR_LOGS
 
-Example: LogError: satellite crashed
+**Example:** LogError: satellite crashed
 
 PrintResultAndQuit
 ------------
@@ -202,7 +202,6 @@ Write the application state to a file, without quitting. Also helpful for debugg
 Terminate
 ------------
 Terminate the application with a non-zero return code.
-
 
 
 [fzf]:https://github.com/junegunn/fzf
