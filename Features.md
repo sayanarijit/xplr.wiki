@@ -3,7 +3,7 @@
 [`xplr`][xplr] is built with configurability in mind.
 So it allows you to do a vast set of operations and make it behave just the way you want.
 
-You can easily [dump the default configuration][basic setup] into an [YAML][yaml] file. Then you can tweak the configuration file. And next time when you run `xplr`, it will load
+You can easily [dump the default configuration][basic setup] into an [YAML][yaml] file tweak it. And next time when you run `xplr`, it will load
 that configuration.
 
 Here are few things you can do with [`xplr`][xplr] configuration:
