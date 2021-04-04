@@ -1,10 +1,45 @@
+## Introduction
+
+A key binding consists of the following information
+
+Field         | type                      | Purpose
+------------- | ------------------------- | --------
+on_key        | dict                      | A map of keyboard inputs and [actions][action].
+on_alphabet   | nullable [action][action] | An action to perform if the key input is an alphabet and is not mapped via the `ok_key` field.
+on_number     | nullable [action][action] | An action to perform if the key input is a number and is not mapped via the `on_key` field.
+on_special_character | nullable [action][action] | An action to perform if the key input is a special character and is not mapped via the `on_key` field.
+default       | nullable [action][action] | Default action to perform in case of a keyboard input not mapped via any of `on_key`, `on_alphabet` and `on_special_character`.
+
+### Action
+
+An `action` contains the following information
+
+Field         | type                  | Purpose
+------------- | --------------------- | --------
+help          | nullable string       | Description of what it does. If unspecified, it will be excluded from the help menu. 
+messages      | list                  | A list of [message](messages) to pass.
+
+
+### Mode
+
+A `mode` contains the following information:
+
+Field         | type                  | Purpose
+------------- | --------------------- | --------
+name          | str                   | Name of the mode.
+help          | nullable str          | Help menu to display. If unspecified, it will be auto generated.
+extra_help    | nullable str          | Extra help menu to display with the auto generated help menu.
+key_bindings  | dict                  | map of key and [action][action].
+
+---------
+
 ## The default
 
 The default key binding is inspired by [`vim`][vim] and slightly overlaps with [`nnn`][nnn], and it's supposed to be customized as per user requirements.
 
-Like [`vim`][vim], [`xplr`][xplr] is a modal file explorer. The default mode is called `default`. There are other modes like `number`, `create`, `delete` etc.
+Like [`vim`][vim], [`xplr`][xplr] is a modal file explorer. The default [mode][mode] is called `default`. There are other modes like `number`, `create`, `delete` etc.
 
-When you press `?` in `default` mode, you can see the list of modes and the key mappings for each mode.
+When you press `?` in `default` [mode][mode], you can see the list of modes and the key mappings for each mode.
 
 Example:
 
@@ -125,7 +160,7 @@ Example:
 
 ## Tutorial: Adding a new mode
 
-Assuming [xplr is installed and setup][getting started], let's add our own mode to integrate [`xplr`][xplr] with [`fzf`][fzf]. We'll call it `fzxplr` mode.
+Assuming [xplr is installed and setup][getting started], let's add our own [mode][mode] to integrate [`xplr`][xplr] with [`fzf`][fzf]. We'll call it `fzxplr` mode.
 
 First, find the `modes:` field in your config file and add a new mode called `fzxplr`.
 
@@ -190,6 +225,8 @@ Now let's try out the new [`xplr`][xplr]-[`fzf`][fzf] integration.
 
 ![fzxplr](https://s4.gifyu.com/images/xplr9d8b7b05c6bc39ae.gif)
 
+[action]:https://github.com/sayanarijit/xplr/wiki/Key-Bindings#action
+[mode]:https://github.com/sayanarijit/xplr/wiki/Key-Bindings#mode
 [fzf]:https://github.com/junegunn/fzf
 [xplr]:https://github.com/sayanarijit/xplr
 [vim]:https://www.vim.org/
