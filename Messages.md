@@ -1,4 +1,4 @@
-You can think of [`xplr`][xplr] as a server. Like web servers listen to HTTP requests, [`xplr`][xplr] listens to [messages][messages].
+You can think of [`xplr`][xplr] as a server. Like web servers listen to HTTP requests, [`xplr`][xplr] listens to messages.
 
 [`xplr`][xplr] generally reads messages from multiple sources like [keyboard input][key bindings] and [pipes][pipes]. Hence, you can control each [`xplr`][xplr] session in many ways.
 
