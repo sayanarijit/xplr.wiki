@@ -2,7 +2,7 @@ Although, [`xplr`][xplr] is already [extensible enough][fzf integration tutorial
 
 I'm still figuring out how to implement plugin support.
 
-I like [nnn's approach][nnn plugins] of using [pipes](https://github.com/sayanarijit/xplr/wiki/Pipes),
+I like [nnn's approach][nnn plugins] of using [pipes][pipes],
 but I think we can do better than cloning a repo of difficult-to-port scripts (don't "How?" me yet).
 
 
@@ -36,3 +36,4 @@ Do you have any other ideas? I'd like to [hear your suggestions/opinions on this
 [messages]:https://github.com/sayanarijit/xplr/wiki/Messages
 [environment variables]:https://github.com/sayanarijit/xplr/wiki/Environment-Variables
 [key bindings]:https://github.com/sayanarijit/xplr/wiki/Key-Bindings
+[pipes]:https://github.com/sayanarijit/xplr/wiki/Pipes
