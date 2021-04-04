@@ -14,7 +14,8 @@ Some ideas to explore:
 - [skim](https://github.com/lotabout/skim) integration
 - preview window
 - tabs / synced sessions
-- disk analyzer mode
+- disk analyzer mode ([hint][https://github.com/Byron/dua-cli])
+- git integration
 - themes
 - nice input prompts
 - background jobs ([hint](https://github.com/nukesor/pueue))
