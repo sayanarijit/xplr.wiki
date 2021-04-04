@@ -1,7 +1,7 @@
 ## Hackability
 
 [`xplr`][xplr] is built with configurability in mind.
-So it allows you to do a vast set of operations and make it behave just the way you want.
+So it allows you to perform a vast set of operations and make it behave just the way you want.
 
 You can easily [dump the default configuration][basic setup] into an [YAML][yaml] file and tweak it. And next time when you run `xplr`, it will load
 that configuration.
