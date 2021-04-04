@@ -22,6 +22,7 @@ Some ideas to explore:
 Do you have any other ideas? I'd like to [hear your suggestions/opinions on this][discussion].
 
 
+[fzf]:https://github.com/junegunn/fzf
 [discussion]:https://github.com/sayanarijit/xplr/discussions/2
 [nnn plugins]:https://github.com/jarun/nnn/tree/master/plugins#nnn-plugins
 [vim plugin]:https://github.com/sayanarijit/xplr.vim
