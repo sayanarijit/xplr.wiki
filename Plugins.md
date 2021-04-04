@@ -1,6 +1,6 @@
 Although, [`xplr`][xplr] is already [extensible enough][fzf integration tutorial], even without plugin support, it would be great if there is a way to share [xplr hacks][hacks] with each other without a lot of copy-pasting.
 
-I'm still figuring out how to implement plugin support.
+But as of now, I'm still figuring out how to implement plugin support.
 
 I like [nnn's approach][nnn plugins] of using [pipes][pipes],
 but I think we can do better than cloning a repo of difficult-to-port scripts (don't "How?" me yet).
