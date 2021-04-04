@@ -1,8 +1,34 @@
+Although, ['xplr'][xplr] is already [extensible enough][fzf integration tutorial], even without plugin support, it would be great if there is a way to share [xplr hacks][features] with each other without a lot of copy-pasting.
+
 I'm still figuring out how to implement plugin support.
 
-I like [nnn's approach](https://github.com/jarun/nnn/tree/master/plugins#nnn-plugins) of using pipes,
+I like [nnn's approach][nnn plugins] of using pipes,
 but I think we can do better than cloning a repo of difficult-to-port scripts (don't "How?" me yet).
 
-I'd like to [hear your suggestions/opinions on this](https://github.com/sayanarijit/xplr/discussions/2).
 
-Also, meanwhile, check out this [**vim plugin**](https://github.com/sayanarijit/xplr.vim).
+
+Some ideas to explore:
+
+- port all [nnn plugins][nnn plugins]
+- fzf integration (a better one than the [tutorial][fzf integration tutorial])
+- [skim](https://github.com/lotabout/skim) integration
+- preview window
+- tabs
+- disk analyzer mode
+- themes
+- nice input prompts
+- background jobs ([hint](https://github.com/nukesor/pueue))
+
+Do you have any other ideas? I'd like to [hear your suggestions/opinions on this][discussion].
+
+
+[discussion]:https://github.com/sayanarijit/xplr/discussions/2
+[nnn plugins]:https://github.com/jarun/nnn/tree/master/plugins#nnn-plugins
+[vim plugin]:https://github.com/sayanarijit/xplr.vim
+[fzf integration tutorial]:https://github.com/sayanarijit/xplr/wiki/Key-Bindings#tutorial-adding-a-new-mode
+[features]:https://github.com/sayanarijit/xplr/wiki/Features
+[xplr]:https://github.com/sayanarijit/xplr
+[vim]:https://www.vim.org/
+[messages]:https://github.com/sayanarijit/xplr/wiki/Messages
+[environment variables]:https://github.com/sayanarijit/xplr/wiki/Environment-Variables
+[key bindings]:https://github.com/sayanarijit/xplr/wiki/Key-Bindings
