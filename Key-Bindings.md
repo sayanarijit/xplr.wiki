@@ -58,6 +58,7 @@ Example:
  enter           | quit with result
  g               | go to
  left            | back [h]
+ r               | rename
  right           | enter [l]
  space           | toggle selection [v]
  up              | up [k]
@@ -74,6 +75,34 @@ Example:
  f               | create file
 
 
+### create directory
+
+ key             | action
+ --------------- | ------
+ backspace       | clear
+ ctrl-c          | cancel & quit
+ enter           | create directory
+ esc             | cancel
+
+
+### selection ops
+
+ key             | action
+ --------------- | ------
+ c               | copy here
+ ctrl-c          | cancel & quit
+ m               | move here
+
+
+### delete
+
+ key             | action
+ --------------- | ------
+ D               | force delete
+ ctrl-c          | cancel & quit
+ d               | delete
+
+
 ### go to
 
  key             | action
@@ -83,13 +112,13 @@ Example:
  x               | open in gui
 
 
-### create file
+### rename
 
  key             | action
  --------------- | ------
  backspace       | clear
  ctrl-c          | cancel & quit
- enter           | create file
+ enter           | rename
  esc             | cancel
 
 
@@ -102,16 +131,7 @@ Example:
  ctrl-c          | cancel & quit [q]
  l               | logs
  s               | selection operations
-
-
-### create directory
-
- key             | action
- --------------- | ------
- backspace       | clear
- ctrl-c          | cancel & quit
- enter           | create directory
- esc             | cancel
+ [0-9]           | go to index
 
 
 ### search
@@ -128,13 +148,14 @@ Example:
  up              | up
 
 
-### selection ops
+### create file
 
  key             | action
  --------------- | ------
- c               | copy here
+ backspace       | clear
  ctrl-c          | cancel & quit
- m               | move here
+ enter           | create file
+ esc             | cancel
 
 
 ### number
@@ -147,15 +168,6 @@ Example:
  enter           | to index
  up              | to up [k]
  [0-9]           | input
-
-
-### delete
-
- key             | action
- --------------- | ------
- D               | force delete
- ctrl-c          | cancel & quit
- d               | delete
 
 
 ## Tutorial: Adding a new mode
