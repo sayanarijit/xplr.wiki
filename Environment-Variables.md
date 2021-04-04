@@ -1,6 +1,6 @@
 Before calling a command, [`xplr`][xplr] sets a few environment variables. You can see them by invoking a shell in a directory.
 
-With the default [key bindings][key bindings] run `xplr` and then press `:!`. This drop you into `bash`.
+With the default [key bindings][key bindings] run `xplr` and then press `:!`. This will drop you into `bash`.
 
 Then you can run
 
