@@ -114,13 +114,13 @@ Reset the input buffer back to null. It will not show in the UI.
 
 SwitchMode(String)
 ------------
-Switch input mode. This will call Refresh automatically.
+Switch input mode. This will reset the input buffer and call `Refresh` automatically.
 
 **Example:** SwitchMode: default
 
 Call(Command)
 ------------
-Call a shell command with the given arguments. Note that the arguments will be shell-escaped. So read the variables, the -c option of teh shell can be used. You may need to pass Refresh or Explore depening on the expectation.
+Call a shell command with the given arguments. Note that the arguments will be shell-escaped. So to read the variables, the `-c` option of the shell can be used. You may need to pass Refresh or Explore depening on the expectation.
 
 **Example:** Call: {command: bash, args: ["-c", "read -p test"]}
 
