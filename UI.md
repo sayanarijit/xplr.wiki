@@ -74,38 +74,34 @@ But you can tweak it according to your satisfaction.
   Example:
 
   ```yaml
-  filetypes:
-    directory:
-      icon: 
-      style:
-        fg: Cyan
-        bg: null
-        add_modifier:
-          bits: 0
-        sub_modifier:
-          bits: 0
-    file:
-      icon: 
-    symlink:
-      icon: 
-    mime_essence:
-      text/plain:
-        icon: 
-      text/csv:
-        icon: 
-    extension:
-      rs:
-        icon: 
-        style:
-          fg: Red
-          bg: null
-          add_modifier:
-            bits: 0
-          sub_modifier:
-            bits: 0
-    special:
-      Cargo.toml:
-        icon: 
+filetypes:
+  directory:
+    icon: 
+    style:
+      fg: Cyan
+      bg: null
+      add_modifier:
+        bits: 0
+      sub_modifier:
+        bits: 0
+  file:
+    icon: 
+  symlink:
+    icon: 
+  mime_essence:
+    text/plain:
+      icon: 
+    text/csv:
+      icon: 
+  extension:
+    md:
+      icon: 
+    lock:
+      icon: 
+    rs:
+      icon: 
+    toml:
+      icon: 
   ```
   And you get something that looks like
   [![pic](https://s4.gifyu.com/images/imagef57f9b1c496600a1.png)](https://s4.gifyu.com/images/imagef57f9b1c496600a1.png)
