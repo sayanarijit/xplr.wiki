@@ -18,6 +18,7 @@ Some plugin ideas to explore:
 - themes
 - nice input prompts
 - background jobs ([hint](https://github.com/nukesor/pueue))
+- dashboards ([hint](https://github.com/wtfutil/wtf))
 
 Do you have any other ideas? I'd like to [hear your suggestions/opinions on this][discussion].
 
