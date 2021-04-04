@@ -21,6 +21,8 @@ xplr | yq ".config" -y | tee ~/.config/xplr/config.yml
 
 4. Run `xplr`.
 
+**Note:** You don't generally need to create the config file. You can use the default configuration for basic operations. However, creating the config file is recommended because the project is in it's early stage and the defaults might change. Creating the config file will save you from unexpected behaviour when you upgrade. Also, the default configuration is very minimal and you'll probably want to adjust it to suit your workflow.
+
 
 Some example usage
 ------------------
