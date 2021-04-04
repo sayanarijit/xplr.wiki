@@ -19,8 +19,8 @@ Clears the screen.
 FocusNext
 ------------
 Focus next node.
-FocusNextByRelativeIndex(usize)
 
+FocusNextByRelativeIndex(usize)
 ------------
 Focus on the nth node relative to the current focus where n is a given value.
 
