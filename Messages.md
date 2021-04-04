@@ -2,7 +2,7 @@ You can think of [`xplr`][xplr] as a server. Like web servers listen to HTTP req
 
 [`xplr`][xplr] generally reads messages from multiple sources like [keyboard input][key bindings] and [pipes][pipes]. Hence, you can control each [`xplr`][xplr] session in many ways.
 
-As of writing, [`xplr`][xplr] supports the following messages:
+As of writing, [`xplr`][xplr] supports the following messages
 
 Explore
 ------------
