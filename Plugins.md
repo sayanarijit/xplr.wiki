@@ -1,4 +1,4 @@
-Although, [`xplr`][xplr] is already [extensible enough][fzf integration tutorial], even without plugin support, it would be great if there is a way to share [xplr hacks][features] with each other without a lot of copy-pasting.
+Although, [`xplr`][xplr] is already [extensible enough][fzf integration tutorial], even without plugin support, it would be great if there is a way to share [xplr hacks][hacks] with each other without a lot of copy-pasting.
 
 I'm still figuring out how to implement plugin support.
 
@@ -24,6 +24,7 @@ Some ideas to explore:
 Do you have any other ideas? I'd like to [hear your suggestions/opinions on this][discussion].
 
 
+[hacks]:https://github.com/sayanarijit/xplr/wiki/Features#hackability
 [fzf]:https://github.com/junegunn/fzf
 [discussion]:https://github.com/sayanarijit/xplr/discussions/2
 [nnn plugins]:https://github.com/jarun/nnn/tree/master/plugins#nnn-plugins
