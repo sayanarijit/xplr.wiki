@@ -32,6 +32,7 @@ your `/nix/store` any time you want. I currently [measure the most commonly used
 
 Being super configurable, [`xplr`][xplr] by design integrates well with other tools. [Try this fzf integration tutorial](https://github.com/sayanarijit/xplr/wiki/Key-Bindings#tutorial-adding-a-new-mode) or [this vim plugin](https://github.com/sayanarijit/xplr.vim) if you are not convinced yet.
 
+#### Next: [Explore the plugins][plugins]
 
 [fzf]:https://github.com/junegunn/fzf
 [xplr]:https://github.com/sayanarijit/xplr
@@ -40,3 +41,4 @@ Being super configurable, [`xplr`][xplr] by design integrates well with other to
 [environment variables]:https://github.com/sayanarijit/xplr/wiki/Environment-Variables
 [key bindings]:https://github.com/sayanarijit/xplr/wiki/Key-Bindings
 [yaml]:https://en.wikipedia.org/wiki/YAML
+[plugins]:https://github.com/sayanarijit/xplr/wiki/Plugins
