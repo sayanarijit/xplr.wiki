@@ -39,4 +39,4 @@ cp "$(xplr)" "$(xplr)/"
 mv "$(fzf)" "$(xplr)/"
 ```
 
-#### Next, [explore the features](https://github.com/sayanarijit/xplr/wiki/Features).
+#### Next: [explore the features](https://github.com/sayanarijit/xplr/wiki/Features)
