@@ -73,7 +73,7 @@ But you can tweak it according to your satisfaction.
 
   Example:
 
-  ```yaml
+```yaml
 filetypes:
   directory:
     icon: 
