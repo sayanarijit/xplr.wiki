@@ -3,20 +3,10 @@
 [`xplr`][xplr] is built with configurability in mind.
 So it allows you to do a vast set of operations and make it behave just the way you want.
 
-You can easily dump the default configuration into an [YAML][yaml] file.
-
-```bash
-mkdir -p ~/.config/xplr
-
-xplr | yq ".config" -y | tee ~/.config/xplr/config.yml
-
-# When the app loads, press `#`
-```
-
-Then you can tweak the configuration file. And next time when you run `xplr`, it will load
+You can easily [dump the default configuration][basic setup] into an [YAML][yaml] file. Then you can tweak the configuration file. And next time when you run `xplr`, it will load
 that configuration.
 
-Here are few things you can do with `xplr` configuration:
+Here are few things you can do with [`xplr`][xplr] configuration:
 
 ### - [Hack the UI](https://github.com/sayanarijit/xplr/wiki/UI)
 ### - [Hack the key bindings](https://github.com/sayanarijit/xplr/wiki/Key-Bindings)
@@ -34,6 +24,7 @@ Being super configurable, [`xplr`][xplr] by design integrates well with other to
 
 #### Next: [Explore the plugins][plugins]
 
+[basic setup]:https://github.com/sayanarijit/xplr/wiki/Quickstart#basic-setup
 [fzf]:https://github.com/junegunn/fzf
 [xplr]:https://github.com/sayanarijit/xplr
 [vim]:https://www.vim.org/
