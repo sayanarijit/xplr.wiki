@@ -3,7 +3,7 @@
 - [x] Native search & filter.
 - [x] Create, copy, move, delete files directly.
 - [x] logging support.
-- [ ] Version compatibility instructions.
+- [x] Version compatibility instructions.
 - [ ] Add sorting support.
 - [ ] Implement plugins support (or some way to easily share configuration).
 - [x] Bigger (and better) help menu.
