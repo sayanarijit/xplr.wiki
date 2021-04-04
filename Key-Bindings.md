@@ -5,9 +5,9 @@ A key binding consists of the following information
 Field         | type                      | Purpose
 ------------- | ------------------------- | --------
 on_key        | dict                      | A map of keyboard inputs and [actions][action].
-on_alphabet   | nullable [action][action] | An action to perform if the key input is an alphabet and is not mapped via the `ok_key` field.
-on_number     | nullable [action][action] | An action to perform if the key input is a number and is not mapped via the `on_key` field.
-on_special_character | nullable [action][action] | An action to perform if the key input is a special character and is not mapped via the `on_key` field.
+on_alphabet   | nullable [action][action] | An action to perform if the keyboard input is an alphabet and is not mapped via the `ok_key` field.
+on_number     | nullable [action][action] | An action to perform if the keyboard input is a number and is not mapped via the `on_key` field.
+on_special_character | nullable [action][action] | An action to perform if the keyboard input is a special character and is not mapped via the `on_key` field.
 default       | nullable [action][action] | Default action to perform in case of a keyboard input not mapped via any of `on_key`, `on_alphabet` and `on_special_character`.
 
 ### Action
