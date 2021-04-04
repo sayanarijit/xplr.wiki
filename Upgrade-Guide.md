@@ -12,6 +12,6 @@ If you see this error, all you need to do is, follow the [instructions](#Instruc
 
 ### Instructions
 
-##### v0.2.14 -> v0.2.17
+##### v0.2.14 -> v0.2.18
 
 - Just update the `version` in your config file to `v0.2.17`.
