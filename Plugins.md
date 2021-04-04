@@ -21,6 +21,8 @@ Some plugin ideas to explore:
 
 Do you have any other ideas? I'd like to [hear your suggestions/opinions on this][discussion].
 
+#### Next: [explore TODO items][todo]
+
 
 [hacks]:https://github.com/sayanarijit/xplr/wiki/Features#hackability
 [fzf]:https://github.com/junegunn/fzf
@@ -33,5 +35,6 @@ Do you have any other ideas? I'd like to [hear your suggestions/opinions on this
 [vim]:https://www.vim.org/
 [messages]:https://github.com/sayanarijit/xplr/wiki/Messages
 [environment variables]:https://github.com/sayanarijit/xplr/wiki/Environment-Variables
+[todo]:https://github.com/sayanarijit/xplr/wiki/TODO
 [key bindings]:https://github.com/sayanarijit/xplr/wiki/Key-Bindings
 [pipes]:https://github.com/sayanarijit/xplr/wiki/Pipes
