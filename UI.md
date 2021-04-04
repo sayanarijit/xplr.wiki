@@ -113,4 +113,6 @@ filetypes:
 Get more icons from
 
 - [Font Awesome Free's Cheatsheet](https://fontawesome.com/cheatsheet)
+- [Line Awesome](https://icons8.com/line-awesome)
+- [Nerd Font Devicons](https://github.com/just3ws/nerd-font-cheatsheets/blob/master/devicons.md)
   
