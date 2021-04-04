@@ -15,6 +15,7 @@ Some ideas to explore:
 - preview window
 - tabs / synced sessions
 - disk analyzer mode ([hint](https://github.com/Byron/dua-cli))
+- progress bars ([hint](https://github.com/Byron/prodash))
 - git integration
 - themes
 - nice input prompts
