@@ -5,9 +5,7 @@ I'm still figuring out how to implement plugin support.
 I like [nnn's approach][nnn plugins] of using [pipes][pipes],
 but I think we can do better than cloning a repo of difficult-to-port scripts (don't "How?" me yet).
 
-
-
-Some ideas to explore:
+Some plugin ideas to explore:
 
 - port all [nnn plugins][nnn plugins]
 - [fzf][fzf] integration (a better one than the [tutorial][fzf integration tutorial])
