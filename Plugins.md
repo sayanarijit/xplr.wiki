@@ -13,7 +13,7 @@ Some ideas to explore:
 - [fzf][fzf] integration (a better one than the [tutorial][fzf integration tutorial])
 - [skim](https://github.com/lotabout/skim) integration
 - preview window
-- tabs
+- tabs / synced sessions
 - disk analyzer mode
 - themes
 - nice input prompts
