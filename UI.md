@@ -106,4 +106,10 @@ filetypes:
   ```
   And you get something that looks like
   [![pic](https://s4.gifyu.com/images/xplr.png)](https://s4.gifyu.com/images/xplr.png)
+
+### Tip
+
+Get more icons from
+
+- [Font Awesome Free's Cheatsheet](https://fontawesome.com/cheatsheet)
   
