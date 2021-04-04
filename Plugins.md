@@ -1,4 +1,4 @@
-Although, [`xplr`][xplr] is already [extensible enough][fzf integration tutorial] even without plugin support, it would be great if there is a way to share [xplr hacks][hacks] with each other without a lot of copy-pasting.
+[`xplr`][xplr] is already [extensible enough][fzf integration tutorial] even without plugin support. But it would be great if there is a way to share [xplr hacks][hacks] with each other without a lot of copy-pasting.
 
 But as of now, I'm still figuring out how to implement plugin support.
 
