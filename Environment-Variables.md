@@ -27,7 +27,7 @@ XPLR_PIPE_FOCUS_OUT=/run/user/1000/xplr/session/234404/pipe/focus_out
 XPLR_GLOBAL_HELP_MENU=### create file
 ```
 
-This is a list the variables exported by [`xplr`][xplr]. Many variables (e.g. `$XPLR_RESULT`, `$XPLR_SELECTION` etc.) will
+This is a list of the variables exported by [`xplr`][xplr]. Many variables (e.g. `$XPLR_RESULT`, `$XPLR_SELECTION` etc.) will
 contain multi-line values. So you need to use the `echo -e "$var"` syntax while printing them and `read -r var` while reading from them.
 
 [fzf]:https://github.com/junegunn/fzf
