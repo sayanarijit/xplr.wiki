@@ -2,10 +2,11 @@ Basic setup
 -----------
 
 1. Install
+   - Arch users can [install from AUR](https://github.com/sayanarijit/xplr/discussions/8#discussion-3306854).
 
-   You can download the standalone binary from the **[latest release](https://github.com/sayanarijit/xplr/releases)**.
+   - Linux and Mac users can download the standalone binary from the **[latest release](https://github.com/sayanarijit/xplr/releases)**.
 
-   Or you can always `cargo install xplr` if you have [Cargo](https://github.com/rust-lang/cargo) installed.
+   - Rustaceans can `cargo install xplr`.
 
 2. Create the customizable config file (requires [`yq`](https://github.com/mikefarah/yq))
 
