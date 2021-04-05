@@ -198,7 +198,7 @@ modes:
           help: search
           messages:
             - BashExec: |
-                PTH=$(echo -e "${XPLR_DIRECTORY_NODES:?}" | fzf)
+                PTH=$(cat "${XPLR_PIPE_DIRECTORY_NODES:?}" | fzf)
                 if [ -d "$PTH" ]; then
                     echo "ChangeDirectory: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
                 elif [ -f "$PTH" ]; then
