@@ -3,9 +3,9 @@ Basic setup
 
 1. Install
 
-```bash
-cargo install xplr
-```
+   You can download the standalone binary from the **[latest release](https://github.com/sayanarijit/xplr/releases)**.
+
+   Or if you can always `cargo install xplr` if you have [Cargo](https://github.com/rust-lang/cargo) installed.
 
 2. Create the customizable config file (requires [`yq`](https://github.com/mikefarah/yq))
 
