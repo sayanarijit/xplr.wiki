@@ -124,6 +124,14 @@ Call a shell command with the given arguments. Note that the arguments will be s
 
 **Example:** Call: {command: bash, args: ["-c", "read -p test"]}
 
+BashExec(String)
+----------------
+An alias to `Call: {command: bash, args: ["-c", "${command}"]}`
+where ${command} is the given value.
+
+Example: `BashExec: "read -p test"`
+
+
 Select
 ------------
 Select the focused node.
