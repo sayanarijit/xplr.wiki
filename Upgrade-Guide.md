@@ -12,11 +12,7 @@ If you see this error, all you need to do is, follow the [instructions](#Instruc
 
 ### Instructions
 
-##### v0.2.14 -> [v0.2.21](https://github.com/sayanarijit/xplr/releases/tag/v0.2.20)
-
-- Just update the `version` in your config file to `v0.2.21`.
-
-##### v0.2.21 -> v0.3.0
+##### [v0.2.21](https://github.com/sayanarijit/xplr/releases/tag/v0.2.21) -> [v0.3.0](https://github.com/sayanarijit/xplr/releases/tag/v0.3.0)
 
 - `$XPLR_APP_YAML` has been removed.
 - `$XPLR_RESULT` has been ported to file `$XPLR_PIPE_RESULT_OUT`.
@@ -26,3 +22,7 @@ If you see this error, all you need to do is, follow the [instructions](#Instruc
   file `$XPLR_PIPE_DIRECTORY_NODES_OUT`.
 - `$XPLR_LOGS` has been ported to file `$XPLR_PIPE_LOGS_OUT`.
 - `$XPLR_PIPE_RESULT` has been ported to file `$XPLR_PIPE_RESULT_OUT`.
+
+##### v0.2.14 -> [v0.2.21](https://github.com/sayanarijit/xplr/releases/tag/v0.2.20)
+
+- Just update the `version` in your config file to `v0.2.21`.
