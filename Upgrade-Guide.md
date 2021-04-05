@@ -17,7 +17,7 @@ If you see this error, all you need to do is, follow the [instructions](#Instruc
 If you haven't made any change to the configuration, you can delete and [regenerate it][basic setup].
 
 Else do the following:
-- `$XPLR_APP_YAML` has been removed. You can use the `Debug` command to export the app state.
+- `$XPLR_APP_YAML` has been removed. You can use [`Debug`](https://github.com/sayanarijit/xplr/wiki/Messages#debugstring) to export the app state.
 - `$XPLR_RESULT` has been ported to file `$XPLR_PIPE_RESULT_OUT`. Use `cat` instead of `echo`, `<` instead of `<<<` etc.
 - `$XPLR_GLOBAL_HELP_MENU` has been ported to
   file `$XPLR_PIPE_GLOBAL_HELP_MENU_OUT`. Use `cat` instead of `echo`, `<` instead of `<<<` etc.
