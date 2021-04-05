@@ -129,7 +129,7 @@ BashExec(String)
 An alias to `Call: {command: bash, args: ["-c", "${command}"]}`
 where ${command} is the given value.
 
-Example: `BashExec: "read -p test"`
+**Example:** `BashExec: "read -p test"`
 
 
 Select
