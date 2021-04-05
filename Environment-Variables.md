@@ -12,23 +12,19 @@ Example output:
 
 ```bash
 XPLR_FOCUS_INDEX=0
-XPLR_PIPE_SELECTION_OUT=/run/user/1000/xplr/session/234404/pipe/selection_out
+XPLR_PIPE_SELECTION_OUT=/run/user/1000/xplr/session/71573/pipe/selection_out
 XPLR_INPUT_BUFFER=
-XPLR_SELECTION=
-XPLR_RESULT=/home/sayanarijit/Documents/GitHub/xplr/benches
-XPLR_PID=234404
-XPLR_PIPE_MSG_IN=/run/user/1000/xplr/session/234404/pipe/msg_in
-XPLR_APP_YAML=---
+XPLR_PIPE_GLOBAL_HELP_MENU_OUT=/run/user/1000/xplr/session/71573/pipe/global_help_menu_out
+XPLR_PID=71573
+XPLR_PIPE_MSG_IN=/run/user/1000/xplr/session/71573/pipe/msg_in
+XPLR_PIPE_LOGS_OUT=/run/user/1000/xplr/session/71573/pipe/logs_out
+XPLR_PIPE_RESULT_OUT=/run/user/1000/xplr/session/71573/pipe/result_out
 XPLR_FOCUS_PATH=/home/sayanarijit/Documents/GitHub/xplr/benches
-XPLR_SESSION_PATH=/run/user/1000/xplr/session/234404
-XPLR_DIRECTORY_NODES=/home/sayanarijit/Documents/GitHub/xplr/benches
-XPLR_LOGS=
-XPLR_PIPE_FOCUS_OUT=/run/user/1000/xplr/session/234404/pipe/focus_out
-XPLR_GLOBAL_HELP_MENU=### create file
+XPLR_SESSION_PATH=/run/user/1000/xplr/session/71573
+XPLR_PIPE_FOCUS_OUT=/run/user/1000/xplr/session/71573/pipe/focus_out
+XPLR_PIPE_DIRECTORY_NODES_OUT=/run/user/1000/xplr/session/71573/pipe/directory_nodes_out
 ```
 
-This is a list of the variables exported by [`xplr`][xplr]. Many variables (e.g. `$XPLR_RESULT`, `$XPLR_SELECTION` etc.) will
-contain multi-line values. So you need to use the `echo -e "$var"` syntax while printing them and `read -r var` while reading from them.
 
 [fzf]:https://github.com/junegunn/fzf
 [xplr]:https://github.com/sayanarijit/xplr
