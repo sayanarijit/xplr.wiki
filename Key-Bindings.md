@@ -210,7 +210,7 @@ modes:
           - SwitchMode: default
 ```
 As you can see, the key `f` in mode `fzxplr` (the name can be anything) executes a script in `bash`.
-`BashExec`, `SwitchMode`, `ChangeDirectory` and `FocusPath` are [messages][messages], `$XPLR_DIRECTORY_NODES` and `$XPLR_PIPE_MSG_IN` are  [environment variables][environment variables] exported by [`xplr`][xplr] before running the command.
+`BashExec`, `SwitchMode`, `ChangeDirectory` and `FocusPath` are [messages][messages], `$XPLR_PIPE_DIRECTORY_NODES_OUT` and `$XPLR_PIPE_MSG_IN` are  [environment variables][environment variables] exported by [`xplr`][xplr] before running the command.
 
 Now that we have our new mode ready, let's add an entry point to this mode via the `default` mode.
 
