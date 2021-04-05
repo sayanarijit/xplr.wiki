@@ -14,15 +14,21 @@ If you see this error, all you need to do is, follow the [instructions](#Instruc
 
 ##### [v0.2.21](https://github.com/sayanarijit/xplr/releases/tag/v0.2.21) -> [v0.3.0](https://github.com/sayanarijit/xplr/releases/tag/v0.3.0)
 
-- `$XPLR_APP_YAML` has been removed.
-- `$XPLR_RESULT` has been ported to file `$XPLR_PIPE_RESULT_OUT`.
+If you haven't made any change to the configuration, you can delete and [regenerate it][basic setup].
+
+Else do the following:
+- `$XPLR_APP_YAML` has been removed. You can use the `Debug` command to export the app state.
+- `$XPLR_RESULT` has been ported to file `$XPLR_PIPE_RESULT_OUT`. Use `cat` instead of `echo`, `<` instead of `<<<` etc.
 - `$XPLR_GLOBAL_HELP_MENU` has been ported to
-  file `$XPLR_PIPE_GLOBAL_HELP_MENU_OUT`.
+  file `$XPLR_PIPE_GLOBAL_HELP_MENU_OUT`. Use `cat` instead of `echo`, `<` instead of `<<<` etc.
 - `$XPLR_DIRECTORY_NODES` has been ported to
-  file `$XPLR_PIPE_DIRECTORY_NODES_OUT`.
-- `$XPLR_LOGS` has been ported to file `$XPLR_PIPE_LOGS_OUT`.
-- `$XPLR_PIPE_RESULT` has been ported to file `$XPLR_PIPE_RESULT_OUT`.
+  file `$XPLR_PIPE_DIRECTORY_NODES_OUT`. Use `cat` instead of `echo`, `<` instead of `<<<` etc.
+- `$XPLR_LOGS` has been ported to file `$XPLR_PIPE_LOGS_OUT`. Use `cat` instead of `echo`, `<` instead of `<<<` etc.
+- `$XPLR_PIPE_RESULT` has been ported to file `$XPLR_PIPE_RESULT_OUT`. Use `cat` instead of `echo`, `<` instead of `<<<` etc.
+
 
 ##### v0.2.14 -> [v0.2.21](https://github.com/sayanarijit/xplr/releases/tag/v0.2.20)
 
 - Just update the `version` in your config file to `v0.2.21`.
+
+[basic setup]:https://github.com/sayanarijit/xplr/wiki/Quickstart#basic-setup
