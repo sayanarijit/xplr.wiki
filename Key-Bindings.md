@@ -197,22 +197,17 @@ modes:
         f:
           help: search
           messages:
-            - Call:
-                command: bash
-                args:
-                  - -c
-                  - |
-                      PTH=$(echo -e "${XPLR_DIRECTORY_NODES:?}" | fzf)
-                      if [ -d "$PTH" ]; then
-                          echo "ChangeDirectory: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
-                      elif [ -f "$PTH" ]; then
-                          echo "FocusPath: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
-                      fi
+            - BashExec: |
+                PTH=$(echo -e "${XPLR_DIRECTORY_NODES:?}" | fzf)
+                if [ -d "$PTH" ]; then
+                    echo "ChangeDirectory: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
+                elif [ -f "$PTH" ]; then
+                    echo "FocusPath: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
+                fi
             - SwitchMode: default
       default:
         messages:
           - SwitchMode: default
-
 ```
 As you can see, the key `f` in mode `fzxplr` (the name can be anything) calls `bash` with arguments `-c` and a script.
 `Call`, `SwitchMode`, `ChangeDirectory` and `FocusPath` are [messages][messages], `$XPLR_DIRECTORY_NODES` and `$XPLR_PIPE_MSG_IN` are  [environment variables][environment variables] exported by [`xplr`][xplr] before running the command.
