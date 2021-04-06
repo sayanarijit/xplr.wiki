@@ -14,7 +14,7 @@ If you see this error, all you need to do is, follow the [instructions](#Instruc
 
 ##### [v0.2.21](https://github.com/sayanarijit/xplr/releases/tag/v0.2.21) -> [v0.3.0](https://github.com/sayanarijit/xplr/releases/tag/v0.3.0)
 
-If you haven't made any change to the configuration, you can delete and [regenerate it][basic setup].
+If you haven't made any changes to the configuration, you can delete and [regenerate it][basic setup].
 
 Else do the following:
 - `$XPLR_APP_YAML` has been removed. You can use [`Debug`](https://github.com/sayanarijit/xplr/wiki/Messages#debugstring) to export the app state.
