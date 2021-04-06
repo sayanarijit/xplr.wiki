@@ -12,6 +12,12 @@ If you see this error, all you need to do is, follow the [instructions](#Instruc
 
 ### Instructions
 
+
+##### [v0.3.0](https://github.com/sayanarijit/xplr/releases/tag/v0.3.0) -> [v0.3.1](https://github.com/sayanarijit/xplr/releases/tag/v0.3.1)
+
+- Just update the `version` in your config file.
+
+
 ##### [v0.2.21](https://github.com/sayanarijit/xplr/releases/tag/v0.2.21) -> [v0.3.0](https://github.com/sayanarijit/xplr/releases/tag/v0.3.0)
 
 If you haven't made any changes to the configuration, you can delete and [regenerate it][basic setup].
