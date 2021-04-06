@@ -17,3 +17,5 @@
 - [ ] Cleanup, refactor, optimize.
 
 [add more](https://github.com/sayanarijit/xplr/discussions/2)
+
+Like this project so far? **[Please consider contributing](https://github.com/sayanarijit/xplr/wiki/Contribute)**.
