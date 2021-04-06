@@ -6,10 +6,14 @@ As of now, these are the available pipes
 
 Pipe | Purpose
 ---- | -------
-`msg_in` | read [messages][messages] from other programs
-`focus_out` | writes the focused node path for other programs to read
-`selection_out` | writes the new-line delimited selected paths for other programs to read
-`mode_out` | writes the current mode name for other programs to read
+`$XPLR_PIPE_MSG_IN` | read [messages][messages] from other programs.
+`$XPLR_PIPE_FOCUS_OUT` | write the focused node path for other programs to read.
+`$XPLR_PIPE_SELECTION_OUT` | write the new-line delimited selected paths for other programs to read.
+`$XPLR_SESSION/pipes/mode_out` | write the current mode name for other programs to read (TODO expose as `$XPLR_PIPE_MODE_OUT`) for other programs to read.
+`$XPLR_PIPE_GLOBAL_HELP_MENU_OUT` | write the global help menu for anyone to read.
+`$XPLR_PIPE_LOGS_OUT` | write the logs for anyone to read.
+`$XPLR_PIPE_RESULT_OUT` | write the currect result (selection or focused path).
+`$XPLR_PIPE_DIRECTORY_NODES_OUT` | write the absolute path of filtered nodes in present working directory.
 
 We can pass messages to a running [`xplr`][xplr] session if we know its runtime path, which is made unique by the session's `$XPLR_PID`. Generally the input pipe is a file named `msg_in` inside `$XPLR_SESSION_PATH/pipe/`, also exported as `$XPLR_PIPE_MSG_IN`.
 
