@@ -12,10 +12,16 @@ A few things you can do with the [`xplr`][xplr] configuration:
 ### - [Hack the pipes](https://github.com/sayanarijit/xplr/wiki/Pipes)
 
 
-## Speed
+## Fast
 
 Although speed is not the primary concern, [`xplr`][xplr] is already fast enough so that you can take it out for a walk into
 your `/nix/store` any time you want. I currently [measure the most commonly used operations](https://github.com/sayanarijit/xplr/tree/main/benches) and I have seen it improve significantly over time, and it's only the start.
+
+
+## Minimalist
+
+[`xplr`][xplr] prefers to stay minimal, but just like speed, minimalism isn't as aggressively pursued as configurability. If adding some lines of code or a dependency allows the users to be a little more productive or allows [`xplr`][xplr] to be a little more configurable, it will be considered. But of-course, the `bulk vs productivity gain per user` balance will also be considered in the decision-making.
+
 
 ## Integration
 
