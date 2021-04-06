@@ -17,6 +17,7 @@ If you see this error, all you need to do is, follow the [instructions](#Instruc
 
 - Just update the `version` in your config file.
 
+<sub>Enjoying [`xplr`][xplr]? Please consider [contributing](https://github.com/sayanarijit/xplr/wiki/Contribute).</sub>
 
 ##### [v0.2.21](https://github.com/sayanarijit/xplr/releases/tag/v0.2.21) -> [v0.3.0](https://github.com/sayanarijit/xplr/releases/tag/v0.3.0)
 
@@ -39,3 +40,4 @@ Else do the following:
 - Just update the `version` in your config file to `v0.2.21`.
 
 [basic setup]:https://github.com/sayanarijit/xplr/wiki/Quickstart#basic-setup
+[xplr]:https://github.com/sayanarijit/xplr
