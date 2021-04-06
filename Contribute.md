@@ -1,0 +1,12 @@
+If you like [`xplr`](https://github.com/sayanarijit/xplr), and want to contribute, that would be really awesome.
+
+You can contribute to this project in the following ways
+
+- Contribute your time and expertise
+  - **Developers:** You can help me improve my code, fix things, implement features etc.
+  - **Code Reviewers:** Teach me your ways of code.
+  - **Designers:** You can contribute an awesome logo, stickers and blog post worthy pictures.
+  - **Bloggers, YouTubers & broadcasters:** You can help spread the word.
+
+- Contribute by donating
+  - You can [fuel me with coins of encouragement](https://opencollective.com/xplr).
