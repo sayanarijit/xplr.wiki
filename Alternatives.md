@@ -7,5 +7,6 @@ These are the alternative TUI file managers/explorers you might want to check ou
 - [joshuto](https://github.com/kamiyaa/joshuto)
 - [fff](https://github.com/dylanaraps/fff)
 - [mc](https://github.com/MidnightCommander/mc)
+- [broot](https://github.com/Canop/broot)
 
 [add more](https://github.com/sayanarijit/xplr/issues/new)
