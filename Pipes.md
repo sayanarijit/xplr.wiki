@@ -9,7 +9,7 @@ Pipe | Purpose
 `$XPLR_PIPE_MSG_IN` | read [messages][messages] from other programs.
 `$XPLR_PIPE_FOCUS_OUT` | write the focused node path for other programs to read.
 `$XPLR_PIPE_SELECTION_OUT` | write the new-line delimited selected paths for other programs to read.
-`$XPLR_SESSION/pipe/mode_out` | write the current mode name for other programs to read (TODO expose as `$XPLR_PIPE_MODE_OUT`) for other programs to read.
+`$XPLR_SESSION_PATH/pipe/mode_out` | write the current mode name for other programs to read (**TODO expose as `$XPLR_PIPE_MODE_OUT`**) for other programs to read.
 `$XPLR_PIPE_GLOBAL_HELP_MENU_OUT` | write the global help menu for anyone to read.
 `$XPLR_PIPE_LOGS_OUT` | write the logs for anyone to read.
 `$XPLR_PIPE_RESULT_OUT` | write the currect result (selection or focused path).
