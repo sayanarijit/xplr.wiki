@@ -8,6 +8,8 @@ Basic setup
 
    - Linux and Mac users can download the standalone binary from the **[latest release](https://github.com/sayanarijit/xplr/releases)**.
 
+   - For NetBSD users can install using [pkgsrc](https://mail-index.netbsd.org/pkgsrc-changes/2021/04/06/msg231942.html)
+
    - Rustaceans can `cargo install xplr`.
 
 2. Create the customizable config file (requires [`yq`](https://github.com/mikefarah/yq))
