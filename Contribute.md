@@ -4,7 +4,7 @@ You can contribute to this project in the following ways
 
 - Contribute your time and expertise
   - **Developers:** You can help me improve my code, fix things, implement features etc.
-  - **Repository maintainers:** You can save the users from the trouble of managing [`xplr`][xplr] in their system.
+  - **Repository maintainers:** You can save the users from the pain of managing [`xplr`][xplr] in their system manually.
   - **Code Reviewers:** Teach me your ways of code.
   - **Designers:** You can contribute an awesome logo, stickers and blog post worthy pictures.
   - **Bloggers, YouTubers & broadcasters:** You can help spread the word.
