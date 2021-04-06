@@ -25,6 +25,7 @@ Else do the following:
   file `$XPLR_PIPE_DIRECTORY_NODES_OUT`. Use `cat` instead of `echo`, `<` instead of `<<<` etc.
 - `$XPLR_LOGS` has been ported to file `$XPLR_PIPE_LOGS_OUT`. Use `cat` instead of `echo`, `<` instead of `<<<` etc.
 - `$XPLR_PIPE_RESULT` has been ported to file `$XPLR_PIPE_RESULT_OUT`. Use `cat` instead of `echo`, `<` instead of `<<<` etc.
+- Finally, update the `version` in your config file.
 
 
 ##### v0.2.14 -> [v0.2.21](https://github.com/sayanarijit/xplr/releases/tag/v0.2.20)
