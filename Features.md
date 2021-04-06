@@ -5,8 +5,7 @@ So it allows you to perform a vast set of operations and make it behave just the
 
 You can easily [dump the default configuration][basic setup] into an [YAML][yaml] file and tweak it. And next time when you run `xplr`, it will load
 that configuration.
-
-Here are few things you can do with [`xplr`][xplr] configuration:
+A few things you can do with the [`xplr`][xplr] configuration:
 
 ### - [Hack the UI](https://github.com/sayanarijit/xplr/wiki/UI)
 ### - [Hack the key bindings](https://github.com/sayanarijit/xplr/wiki/Key-Bindings)
