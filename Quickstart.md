@@ -6,11 +6,23 @@ Basic setup
 
    - ~Nix(OS) users can `nix-env -i -f https://github.com/sayanarijit/xplr/tarball/main`~ (TODO fix).
 
-   - Linux and Mac users can download the standalone binary from the **[latest release](https://github.com/sayanarijit/xplr/releases)**.
+   - macOS users can **[install from macports](https://github.com/sayanarijit/xplr/discussions/24)**.
 
-   - NetBSD users can install using **[pkgsrc](https://mail-index.netbsd.org/pkgsrc-changes/2021/04/06/msg231942.html)**.
+   - NetBSD users can **[install from pkgsrc](https://mail-index.netbsd.org/pkgsrc-changes/2021/04/06/msg231942.html)**.
+     <details>
+       <summary>Instructions</summary>
+       If you are following the HEAD branch, install using the following command
+       <pre>pkgin install xplr</pre>
+       Or build from source
+       <pre>cd /usr/pkgsrc/sysutils/xplr && make install</pre>
+
+       If you are following the STABLE branch, steps are the same, but you need to wait for the next Q-release.
+     </details>
 
    - Rustaceans can `cargo install xplr`.
+
+   - **[Standalone binaries](https://github.com/sayanarijit/xplr/releases)** for Linux and macOS are also available.
+
 
 2. Create the customizable config file (requires [`yq`](https://github.com/mikefarah/yq))
 
