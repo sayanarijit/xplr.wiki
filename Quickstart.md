@@ -8,7 +8,7 @@ Basic setup
 
    - macOS users can **[install from macports](https://github.com/sayanarijit/xplr/discussions/24)**.
 
-   - NetBSD users can **[install from pkgsrc](https://mail-index.netbsd.org/pkgsrc-changes/2021/04/06/msg231942.html)**.
+   - NetBSD users can **[install from pkgsrc](https://pkgsrc.se/sysutils/xplr)**.
      <details>
        <summary>Instructions</summary>
        If you are following the HEAD branch, install using the following command
