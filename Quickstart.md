@@ -26,15 +26,15 @@ Basic setup
 
 2. Create the customizable config file (requires [`yq`](https://github.com/mikefarah/yq))
 
+   ```bash
+   mkdir -p ~/.config/xplr
+
+   xplr | yq ".config" -y | tee ~/.config/xplr/config.yml
+
+   # When the app loads, press `#`
+   ```
+
    Or [copy from here](https://github.com/sayanarijit/.files/blob/Linux/nixpkgs/files/xplr/config.yml).
-
-```bash
-mkdir -p ~/.config/xplr
-
-xplr | yq ".config" -y | tee ~/.config/xplr/config.yml
-
-# When the app loads, press `#`
-```
 
 3. Check the key bindings in the config file.
 
