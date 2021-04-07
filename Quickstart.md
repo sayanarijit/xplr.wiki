@@ -14,6 +14,8 @@ Basic setup
 
 2. Create the customizable config file (requires [`yq`](https://github.com/mikefarah/yq))
 
+   Or [copy from here](https://github.com/sayanarijit/.files/blob/Linux/nixpkgs/files/xplr/config.yml).
+
 ```bash
 mkdir -p ~/.config/xplr
 
