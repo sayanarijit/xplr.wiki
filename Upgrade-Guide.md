@@ -16,7 +16,8 @@ If you see this error, all you need to do is, follow the [instructions](#Instruc
 
 Your current config should work fine. However, you might want to replace some `ResetNodeFilters` messages with `RemoveNodeFilter` and `RemoveNodeFilterFromInput`.
   If you haven't made any changes to the configuration, you can delete and [regenerate it][basic setup].
-  Else, do the following
+
+Else, do the following
 
 - Check the new default config by temporarily removing your current config (with backup) and [dumping the new config][basic setup].
 - Search for `RemoveNodeFilterFromInput` in the new config.
