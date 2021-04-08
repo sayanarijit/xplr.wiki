@@ -173,6 +173,12 @@ Add a node filter reading the input from the buffer.
 
 **Example:** AddNodeFilterFromInput: {filter: RelativePathDoesStartWith}
 
+RemoveNodeFilterFromInput(NodeFilterFromInput)
+------------
+Remove a node filter reading the input from the buffer.
+
+**Example:** RemoveNodeFilterFromInput: {filter: RelativePathDoesStartWith}
+
 ResetNodeFilters
 ------------
 Reset the node filters back to the default configuration.
