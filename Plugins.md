@@ -17,7 +17,7 @@ Some plugin ideas to explore:
 - progress bars ([hint](https://github.com/Byron/prodash))
 - git integration
 - themes
-- nice input prompts
+- nice input prompts ([hint](https://github.com/mitsuhiko/dialoguer))
 - background jobs ([hint](https://github.com/nukesor/pueue))
 - dashboards ([hint](https://github.com/wtfutil/wtf))
 - [fselect](https://github.com/jhspetersson/fselect) integration
