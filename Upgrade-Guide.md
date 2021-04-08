@@ -12,7 +12,7 @@ If you see this error, all you need to do is, follow the [instructions](#Instruc
 
 ### Instructions
 
-##### [v0.3.7](https://github.com/sayanarijit/xplr/releases/tag/v0.3.7) -> [v0.3.8](https://github.com/sayanarijit/xplr/releases/tag/v0.3.8)
+##### [v0.3.7](https://github.com/sayanarijit/xplr/releases/tag/v0.3.7) -> [v0.3.10](https://github.com/sayanarijit/xplr/releases/tag/v0.3.10)
 
 Your current config should work fine. However, you might want to replace some [`ResetNodeFilters`](https://github.com/sayanarijit/xplr/wiki/Messages#resetnodefilters) messages with [`RemoveNodeFilter`](https://github.com/sayanarijit/xplr/wiki/Messages#removenodefilternodefilterapplicable) and [`RemoveNodeFilterFromInput`](https://github.com/sayanarijit/xplr/wiki/Messages#removenodefilterfrominputnodefilterfrominput) to get a better search and filter experience.
 
