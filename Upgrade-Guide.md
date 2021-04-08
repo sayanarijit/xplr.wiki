@@ -12,6 +12,11 @@ If you see this error, all you need to do is, follow the [instructions](#Instruc
 
 ### Instructions
 
+##### [v0.3.7](https://github.com/sayanarijit/xplr/releases/tag/v0.3.7) -> [v0.3.8](https://github.com/sayanarijit/xplr/releases/tag/v0.3.8)
+
+- Your current config should work fine. However, you might want to replace some `ResetNodeFilters` messages with `RemoveNodeFilter` and `RemoveNodeFilterFromInput`.
+  If you haven't made any changes to the configuration, you can delete and [regenerate it][basic setup].
+  Else, check the new default config by temporarily removing your current config (with backup) and [dumping the new config][basic setup]. Search for `RemoveNodeFilterFromInput` in the new config, compare and probably replace the associated actions in your current config.
 
 ##### [v0.3.0](https://github.com/sayanarijit/xplr/releases/tag/v0.3.0) -> [v0.3.7](https://github.com/sayanarijit/xplr/releases/tag/v0.3.7)
 
