@@ -1,3 +1,6 @@
+<a href="https://opencollective.com/xplr"><img src="https://opencollective.com/xplr/tiers/badge.svg?width=890" /></a>
+
+
 If you like [`xplr`][xplr], and want to contribute, that would be really awesome.
 
 You can contribute to this project in the following ways
@@ -11,5 +14,9 @@ You can contribute to this project in the following ways
 
 - Contribute by donating
   - You can [fuel me with coins of encouragement](https://opencollective.com/xplr).
+
+
+### Backers
+<a href="https://opencollective.com/xplr#backer"><img src="https://opencollective.com/xplr/tiers/backer.svg?width=890" /></a>
 
 [xplr]:https://github.com/sayanarijit/xplr
