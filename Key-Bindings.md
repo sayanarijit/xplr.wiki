@@ -53,7 +53,7 @@ Example:
  :               | action
  ?               | global help menu
  G               | go to bottom
- ctrl-c          | cancel & quit [q\|esc]
+ ctrl-c          | cancel & quit [q]
  ctrl-f          | search [/]
  d               | delete
  down            | down [j]
