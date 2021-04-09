@@ -1,4 +1,10 @@
-When you upgrade [`xplr`](https://github.com/sayanarijit/xplr), you might see an error like this:
+When you upgrade [`xplr`](https://github.com/sayanarijit/xplr), you might see a log like this:
+
+```
+[2021-04-09 18:17:36.631234493 UTC] INFO    you can update your config file version from v0.3.12 to v0.3.13, visit https://github.com/sayanarijit/xplr/wiki/Upgrade-Guide for more info.
+```
+
+Or an error like this:
 
 ```
 Error: incompatible configuration version in /home/sayanarijit/.config/xplr/config.yml
@@ -7,8 +13,23 @@ Error: incompatible configuration version in /home/sayanarijit/.config/xplr/conf
                 Visit https://github.com/sayanarijit/xplr/wiki/Upgrade-Guide
 ```
 
-If you see this error, all you need to do is, follow the [instructions](#Instructions) starting from your config version, all the way to the required version.
+You can generally ignore the log or make it disappear by updating the `version:` field in your config file as suggested by the log.
 
+However, if you see the error, you need to follow the [instructions](#Instructions) starting from your config version, all the way to the required version.
+
+<details>
+<summary>Expand for more information</summary>
+With every update, we either implement a `major` breaking change (e.g. deprecating or replacing [messages][messages]), or a `minor` feature addition (e.g. adding new messages) or `patch` fixes (e.g. performance optimization).
+
+Knowing that we use the `{major}.{minor}.{patch}` versioning format,
+
+- Major version mismatch are incompatible. [`xplr`][xplr] will fail with error.
+- Minor version upgrades (not downgrades) and patch fixes are backwards compatible. You will be suggested to
+  update the version in your config file, or optionally visit this site for more information.
+- However, if the config file has greater value for the minor version
+  than the app, then also [`xplr`][xplr] will fail with error. Suggesting you to visit this page,
+  Though in this case, you will be downgrading your config file based on your app version.
+</details>
 
 ### Instructions
 
@@ -70,3 +91,4 @@ Else do the following:
 [basic setup]:https://github.com/sayanarijit/xplr/wiki/Quickstart#basic-setup
 [xplr]:https://github.com/sayanarijit/xplr
 [contribute]:https://github.com/sayanarijit/xplr/wiki/Contribute
+[messages]:https://github.com/sayanarijit/xplr/wiki/Messages
