@@ -23,11 +23,11 @@ Else, do the following
 - Search for `Call` and `BashExec` in the new config.
 - Compare and probably replace the associated actions in your current config
 
+<sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
+
 ##### [v0.3.8](https://github.com/sayanarijit/xplr/releases/tag/v0.3.8) -> [v0.3.12](https://github.com/sayanarijit/xplr/releases/tag/v0.3.12)
 
 - Just update the `version` in your config file.
-
-<sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
 
 ##### [v0.3.7](https://github.com/sayanarijit/xplr/releases/tag/v0.3.7) -> [v0.3.8](https://github.com/sayanarijit/xplr/releases/tag/v0.3.8)
 
