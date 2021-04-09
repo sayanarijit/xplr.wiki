@@ -12,7 +12,7 @@ If you see this error, all you need to do is, follow the [instructions](#Instruc
 
 ### Instructions
 
-##### [v0.3.8](https://github.com/sayanarijit/xplr/releases/tag/v0.3.8) -> [v0.3.11](https://github.com/sayanarijit/xplr/releases/tag/v0.3.11)
+##### [v0.3.8](https://github.com/sayanarijit/xplr/releases/tag/v0.3.8) -> [v0.3.12](https://github.com/sayanarijit/xplr/releases/tag/v0.3.12)
 
 - Just update the `version` in your config file.
 
