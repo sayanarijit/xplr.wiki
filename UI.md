@@ -1,4 +1,4 @@
-The default [configuration](https://github.com/sayanarijit/xplr/blob/main/src/config.rs) comes with a minimal UI setup.
+The default [configuration](https://github.com/sayanarijit/xplr/blob/main/src/config.yml) comes with a minimal UI setup.
 
 But you can tweak it according to your satisfaction.
 
