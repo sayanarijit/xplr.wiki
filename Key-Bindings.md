@@ -43,6 +43,8 @@ When you press `?` in `default` [mode][mode], you can see the list of modes and 
 
 Example:
 
+
+
 ### default
 
  key             | action
@@ -65,26 +67,6 @@ Example:
  [0-9]           | input
 
 
-### create
-
- key             | action
- --------------- | ------
- ctrl-c          | cancel & quit
- d               | create directory
- esc             | cancel
- f               | create file
-
-
-### create directory
-
- key             | action
- --------------- | ------
- backspace       | clear
- ctrl-c          | cancel & quit
- enter           | create directory
- esc             | cancel
-
-
 ### selection ops
 
  key             | action
@@ -92,15 +74,6 @@ Example:
  c               | copy here
  ctrl-c          | cancel & quit
  m               | move here
-
-
-### delete
-
- key             | action
- --------------- | ------
- D               | force delete
- ctrl-c          | cancel & quit
- d               | delete
 
 
 ### go to
@@ -122,18 +95,6 @@ Example:
  esc             | cancel
 
 
-### action
-
- key             | action
- --------------- | ------
- !               | shell
- c               | create
- ctrl-c          | cancel & quit [q]
- l               | logs
- s               | selection operations
- [0-9]           | go to index
-
-
 ### search
 
  key             | action
@@ -148,16 +109,6 @@ Example:
  up              | up
 
 
-### create file
-
- key             | action
- --------------- | ------
- backspace       | clear
- ctrl-c          | cancel & quit
- enter           | create file
- esc             | cancel
-
-
 ### number
 
  key             | action
@@ -169,6 +120,57 @@ Example:
  up              | to up [k]
  [0-9]           | input
 
+
+### create file
+
+ key             | action
+ --------------- | ------
+ backspace       | clear
+ ctrl-c          | cancel & quit
+ enter           | create file
+ esc             | cancel
+
+
+### action
+
+ key             | action
+ --------------- | ------
+ !               | shell
+ c               | create
+ ctrl-c          | cancel & quit [q]
+ e               | open in editor
+ l               | logs
+ s               | selection operations
+ [0-9]           | go to index
+
+
+### create
+
+ key             | action
+ --------------- | ------
+ ctrl-c          | cancel & quit
+ d               | create directory
+ esc             | cancel
+ f               | create file
+
+
+### delete
+
+ key             | action
+ --------------- | ------
+ D               | force delete
+ ctrl-c          | cancel & quit
+ d               | delete
+
+
+### create directory
+
+ key             | action
+ --------------- | ------
+ backspace       | clear
+ ctrl-c          | cancel & quit
+ enter           | create directory
+ esc             | cancel
 
 ## Tutorial: Adding a new mode
 
