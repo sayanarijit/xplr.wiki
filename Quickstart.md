@@ -47,8 +47,11 @@ Some example usage
 ------------------
 
 ```bash
+# xplr works best with aliases
+alias x="xplr"
+
 # Change directory
-alias x='cd "$(dirname $(xplr))"'
+alias cdd='cd "$(dirname $(xplr))"'
 
 # Edit file
 vim "$(xplr)"
