@@ -112,17 +112,27 @@ ResetInputBuffer
 ------------
 Reset the input buffer back to null. It will not show in the UI.
 
+
 SwitchMode(String)
 ------------
 Switch input mode. This will reset the input buffer and call `Refresh` automatically.
 
 **Example:** SwitchMode: default
 
+
 Call(Command)
 ------------
 Call a shell command with the given arguments. Note that the arguments will be shell-escaped. So to read the variables, the `-c` option of the shell can be used. You may need to pass Refresh or Explore depening on the expectation.
 
 **Example:** Call: {command: bash, args: ["-c", "read -p test"]}
+
+
+CallSilently(Command)
+---------------------
+Like `Call` but without the flicker. The stdin, stdoutstderr will be piped to null. So it's non-interactive.
+
+**Example:** `CallSilently: {command: tput, args: ["bell"]}`
+
 
 BashExec(String)
 ----------------
@@ -131,6 +141,12 @@ where ${command} is the given value.
 
 **Example:** `BashExec: "read -p test"`
 
+BashExecSilently(String)
+------------------------
+Like `BashExec` but without the flicker. The stdin, stdout
+stderr will be piped to null. So it's non-interactive.
+
+Example: `BashExecSilently: "tput bell"`
 
 Select
 ------------
