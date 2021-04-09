@@ -3,7 +3,7 @@
 [`xplr`][xplr] is built with configurability in mind.
 So it allows you to perform a vast set of operations and make it behave just the way you want.
 
-You can easily [dump the default configuration][basic setup] into an [YAML][yaml] file and tweak it. And next time when you run `xplr`, it will load
+You can easily [dump the default configuration][basic setup] or [copy it][config file] into an [YAML][yaml] file and then tweak it. And next time when you run `xplr`, it will load
 that configuration.
 A few things you can do with the [`xplr`][xplr] configuration:
 
@@ -38,3 +38,4 @@ Being super configurable, [`xplr`][xplr] by design integrates well with other to
 [key bindings]:https://github.com/sayanarijit/xplr/wiki/Key-Bindings
 [yaml]:https://en.wikipedia.org/wiki/YAML
 [plugins]:https://github.com/sayanarijit/xplr/wiki/Plugins
+[config file]:https://github.com/sayanarijit/xplr/blob/main/src/config.yml
