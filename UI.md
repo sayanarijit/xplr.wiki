@@ -32,6 +32,7 @@ But you can tweak it according to your satisfaction.
   isSelected    | bool
   isFocused     | bool
   total         | int
+  custom        | dict
 
 
 
