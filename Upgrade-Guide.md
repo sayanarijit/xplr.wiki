@@ -12,6 +12,17 @@ If you see this error, all you need to do is, follow the [instructions](#Instruc
 
 ### Instructions
 
+##### [v0.3.12](https://github.com/sayanarijit/xplr/releases/tag/v0.3.12) -> [v0.3.13](https://github.com/sayanarijit/xplr/releases/tag/v0.3.13)
+Your current config should work fine. However, you might want to replace some [`Call`](https://github.com/sayanarijit/xplr/wiki/Messages#callcommand) and [`BashExec`](https://github.com/sayanarijit/xplr/wiki/Messages#bashexecstring) messages with [`CallSilently`](https://github.com/sayanarijit/xplr/wiki/Messages#callsilentlycommand) and [`BashExecSilently`](https://github.com/sayanarijit/xplr/wiki/Messages#bashexecsilentlystring) to remove the flickering of the screen.
+
+If you haven't made any changes to the configuration, you can delete and [regenerate it][basic setup].
+
+Else, do the following
+
+- Check the new default config by temporarily removing your current config (with backup) and [dumping the new config][basic setup].
+- Search for `Call` and `BashExec` in the new config.
+- Compare and probably replace the associated actions in your current config
+
 ##### [v0.3.8](https://github.com/sayanarijit/xplr/releases/tag/v0.3.8) -> [v0.3.12](https://github.com/sayanarijit/xplr/releases/tag/v0.3.12)
 
 - Just update the `version` in your config file.
