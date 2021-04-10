@@ -26,7 +26,7 @@ Knowing that we use the `{major}.{minor}.{patch}` versioning format,
 - Major version mismatch are incompatible. [`xplr`][xplr] will fail with error.
 - Minor version upgrades (not downgrades) and patch fixes are backwards compatible. You will be suggested to
   update the version in your config file, or optionally visit this site for more information.
-- However, if the config file has greater value for the minor version
+- However, if the config file has higher value for the minor version
   than the app, then also [`xplr`][xplr] will fail with error. Suggesting you to visit this page,
   Though in this case, you will be downgrading your config file based on your app version.
 </details>
