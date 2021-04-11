@@ -47,169 +47,171 @@ Example:
 
 ### default
 
- key             | action
- --------------- | ------
- .               | show hidden
- :               | action
- ?               | global help menu
- G               | go to bottom
- ctrl-c          | cancel & quit [q]
- ctrl-f          | search [/]
- d               | delete
- down            | down [j]
- enter           | quit with result
- g               | go to
- left            | back [h]
- r               | rename
- right           | enter [l]
- space           | toggle selection [v]
- up              | up [k]
- [0-9]           | input
-
-
-### selection ops
-
- key             | action
- --------------- | ------
- c               | copy here
- ctrl-c          | cancel & quit
- m               | move here
-
-
-### go to
-
- key             | action
- --------------- | ------
- ctrl-c          | cancel & quit
- g               | top
- x               | open in gui
-
-
-### rename
-
- key             | action
- --------------- | ------
- backspace       | clear
- ctrl-c          | cancel & quit
- enter           | rename
- esc             | cancel
-
-
-### search
-
- key             | action
- --------------- | ------
- backspace       | clear
- ctrl-c          | cancel & quit
- down            | down
- enter           | focus
- esc             | cancel
- left            | back
- right           | enter
- up              | up
+ key             | remaps                    | action
+ --------------- | ------------------------- |------
+ .               |                           | show hidden
+ :               |                           | action
+ ?               |                           | global help menu
+ G               |                           | go to bottom
+ ctrl-c          | q                         | cancel & quit
+ ctrl-f          | /                         | search
+ d               |                           | delete
+ down            | j                         | down
+ enter           |                           | quit with result
+ g               |                           | go to
+ left            | h                         | back
+ r               |                           | rename
+ right           | l                         | enter
+ space           | v                         | toggle selection
+ up              | k                         | up
+ ~               |                           | go home
+ [0-9]           |                           | input
 
 
 ### number
 
- key             | action
- --------------- | ------
- backspace       | clear
- ctrl-c          | cancel & quit
- down            | to down [j]
- enter           | to index
- up              | to up [k]
- [0-9]           | input
+ key             | remaps                    | action
+ --------------- | ------------------------- |------
+ backspace       |                           | clear
+ ctrl-c          | q                         | cancel & quit
+ down            | j                         | to down
+ enter           |                           | to index
+ up              | k                         | to up
+ [0-9]           |                           | input
 
 
-### create file
+### go to
 
- key             | action
- --------------- | ------
- backspace       | clear
- ctrl-c          | cancel & quit
- enter           | create file
- esc             | cancel
+ key             | remaps                    | action
+ --------------- | ------------------------- |------
+ ctrl-c          | q                         | cancel & quit
+ g               |                           | top
+ x               |                           | open in gui
 
 
-### action
+### search
 
- key             | action
- --------------- | ------
- !               | shell
- c               | create
- ctrl-c          | cancel & quit [q]
- e               | open in editor
- l               | logs
- s               | selection operations
- [0-9]           | go to index
+ key             | remaps                    | action
+ --------------- | ------------------------- |------
+ backspace       |                           | clear
+ ctrl-c          | q                         | cancel & quit
+ down            | j                         | down
+ enter           |                           | focus
+ esc             |                           | cancel
+ left            | h                         | back
+ right           | l                         | enter
+ up              | k                         | up
+
+
+### selection ops
+
+ key             | remaps                    | action
+ --------------- | ------------------------- |------
+ c               |                           | copy here
+ ctrl-c          | q                         | cancel & quit
+ m               |                           | move here
+
+
+### action to
+
+ key             | remaps                    | action
+ --------------- | ------------------------- |------
+ !               |                           | shell
+ c               |                           | create
+ ctrl-c          | q                         | cancel & quit
+ e               |                           | open in editor
+ l               |                           | logs
+ s               |                           | selection operations
+ [0-9]           |                           | go to index
 
 
 ### create
 
- key             | action
- --------------- | ------
- ctrl-c          | cancel & quit
- d               | create directory
- esc             | cancel
- f               | create file
+ key             | remaps                    | action
+ --------------- | ------------------------- |------
+ ctrl-c          | q                         | cancel & quit
+ d               |                           | create directory
+ esc             |                           | cancel
+ f               |                           | create file
 
 
-### delete
+### create file
 
- key             | action
- --------------- | ------
- D               | force delete
- ctrl-c          | cancel & quit
- d               | delete
+ key             | remaps                    | action
+ --------------- | ------------------------- |------
+ backspace       |                           | clear
+ ctrl-c          | q                         | cancel & quit
+ enter           |                           | create file
+ esc             |                           | cancel
 
 
 ### create directory
 
- key             | action
- --------------- | ------
- backspace       | clear
- ctrl-c          | cancel & quit
- enter           | create directory
- esc             | cancel
+ key             | remaps                    | action
+ --------------- | ------------------------- |------
+ backspace       |                           | clear
+ ctrl-c          | q                         | cancel & quit
+ enter           |                           | create directory
+ esc             |                           | cancel
+
+
+### rename
+
+ key             | remaps                    | action
+ --------------- | ------------------------- |------
+ backspace       |                           | clear
+ ctrl-c          | q                         | cancel & quit
+ enter           |                           | rename
+ esc             |                           | cancel
+
+
+### delete
+
+ key             | remaps                    | action
+ --------------- | ------------------------- |------
+ D               |                           | force delete
+ ctrl-c          | q                         | cancel & quit
+ d               |                           | delete
+
+
 
 ## Tutorial: Adding a new mode
 
 Assuming [xplr is installed and setup][getting started], let's add our own [mode][mode] to integrate [`xplr`][xplr] with [`fzf`][fzf]. We'll call it `fzxplr` mode.
 
-First, find the `modes:` field in your config file and add a new mode called `fzxplr`.
+First, add a custom mode in your config file called `fzxplr`.
 
 ```yaml
 modes:
-  default:
-    ...
-  fzxplr:
+  custom:
+    fzxplr:
 ```
 
 Let's map the key `f` to an action that will call [`fzf`][fzf] to search and focus on a file or enter into a directory.
 
 ```yaml
 modes:
-  default:
-    ...
-  fzxplr:
-    name: fzxplr
-    extra_help: null
-    key_bindings:
-      on_key:
-        f:
-          help: search
+  custom:
+    fzxplr:
+      name: fzxplr
+      key_bindings:
+        remaps:
+          /: f  # Remap "/" to "f"
+        on_key:
+          f:
+            help: search
+            messages:
+              - BashExec: |
+                  PTH=$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}" | fzf)
+                  if [ -d "$PTH" ]; then
+                      echo "ChangeDirectory: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
+                  elif [ -f "$PTH" ]; then
+                      echo "FocusPath: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
+                  fi
+              - SwitchMode: default
+        default:
           messages:
-            - BashExec: |
-                PTH=$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}" | fzf)
-                if [ -d "$PTH" ]; then
-                    echo "ChangeDirectory: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
-                elif [ -f "$PTH" ]; then
-                    echo "FocusPath: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
-                fi
             - SwitchMode: default
-      default:
-        messages:
-          - SwitchMode: default
 ```
 As you can see, the key `f` in mode `fzxplr` (the name can be anything) executes a script in `bash`.
 `BashExec`, `SwitchMode`, `ChangeDirectory` and `FocusPath` are [messages][messages], `$XPLR_PIPE_DIRECTORY_NODES_OUT` and `$XPLR_PIPE_MSG_IN` are  [environment variables][environment variables] exported by [`xplr`][xplr] before running the command.
@@ -218,16 +220,15 @@ Now that we have our new mode ready, let's add an entry point to this mode via t
 
 ```yaml
 modes:
-  fzxplr:
-    ...
-  default:
-    name: default
-    key_bindings:
-      on_key:
-        f:
-          help: fzf mode
-          messages:
-            - SwitchMode: fzxplr
+  builtin:
+    default:
+      name: default
+      key_bindings:
+        on_key:
+          f:
+            help: fzf mode
+            messages:
+              - SwitchMode: fzxplr
 ```
 
 Now let's try out the new [`xplr`][xplr]-[`fzf`][fzf] integration.
