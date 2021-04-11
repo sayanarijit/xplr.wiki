@@ -181,13 +181,7 @@ Assuming [xplr is installed and setup][getting started], let's add our own [mode
 
 First, add a custom mode in your config file called `fzxplr`.
 
-```yaml
-modes:
-  custom:
-    fzxplr:
-```
-
-Let's map the key `f` to an action that will call [`fzf`][fzf] to search and focus on a file or enter into a directory.
+Then, map the key `f` to an action that will call [`fzf`][fzf] to search and focus on a file or enter into a directory.
 
 ```yaml
 modes:
