@@ -5,6 +5,9 @@ So it allows you to perform a vast set of operations and make it behave just the
 
 You can easily [dump the default configuration][basic setup] or [copy it][config file] into an [YAML][yaml] file as `~/.config/xplr/config.yml` and then tweak it. And next time when you run `xplr`, it will load
 that configuration.
+
+However, it is recommended that you tweak only the sections you want to customize to keep your config file clean and minimal.
+
 A few things you can do with the [`xplr`][xplr] configuration:
 
 ### - [Hack the UI](https://github.com/sayanarijit/xplr/wiki/UI)
