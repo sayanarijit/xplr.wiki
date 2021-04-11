@@ -228,6 +228,10 @@ Now let's try out the new [`xplr`][xplr]-[`fzf`][fzf] integration.
 
 ![fzxplr](https://s4.gifyu.com/images/xplr9d8b7b05c6bc39ae.gif)
 
+
+#### Back to: [Features](https://github.com/sayanarijit/xplr/wiki/Features)
+
+
 [action]:https://github.com/sayanarijit/xplr/wiki/Key-Bindings#action
 [mode]:https://github.com/sayanarijit/xplr/wiki/Key-Bindings#mode
 [fzf]:https://github.com/junegunn/fzf
