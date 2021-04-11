@@ -4,6 +4,7 @@ A `key binding` consists of the following information
 
 Field         | type                      | Purpose
 ------------- | ------------------------- | --------
+remaps        | dict                      | Mapping of one key to another key
 on_key        | dict                      | A map of keyboard inputs and [actions][action].
 on_alphabet   | nullable [action][action] | An action to perform if the keyboard input is an alphabet and is not mapped via the `on_key` field.
 on_number     | nullable [action][action] | An action to perform if the keyboard input is a number and is not mapped via the `on_key` field.
@@ -42,7 +43,6 @@ Like [`vim`][vim], [`xplr`][xplr] is a modal file explorer. The default [mode][m
 When you press `?` in `default` [mode][mode], you can see the list of modes and the key mappings for each mode.
 
 Example:
-
 
 
 ### default
