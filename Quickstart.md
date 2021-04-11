@@ -36,9 +36,7 @@ Basic setup
 
    Or **[copy from here](https://github.com/sayanarijit/xplr/blob/main/src/config.yml)** (remove what you don't want to customize).
 
-3. Check the key bindings in the config file.
-
-4. Run `xplr`.
+3. Run `xplr`.
 
 > **Note:** You don't generally need to create the config file. You can use the default configuration for basic operations. However, creating the config file is recommended because the project is in it's early stage and the defaults might change. Creating the config file will save you from unexpected behavior when you [upgrade](https://github.com/sayanarijit/xplr/wiki/Upgrade-Guide). Also, the default configuration is very minimal (just enough to get you started) and you'll probably want to adjust it to suit your workflow.
 
