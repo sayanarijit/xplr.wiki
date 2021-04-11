@@ -24,6 +24,7 @@ echo ChangeDirectory: /tmp >> "${XPLR_PIPE_MSG_IN:?}"
 echo FocusNext >> "${XPLR_PIPE_MSG_IN:?}"
 ```
 
+
 [fzf]:https://github.com/junegunn/fzf
 [xplr]:https://github.com/sayanarijit/xplr
 [vim]:https://www.vim.org/
