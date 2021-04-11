@@ -24,7 +24,7 @@ Some plugin ideas to explore:
 
 Do you have any other ideas? I'd like to [hear about it][discussion].
 
-#### Next: [explore TODO items][todo]
+#### Next: [Explore TODO items][todo]
 
 
 [hacks]:https://github.com/sayanarijit/xplr/wiki/Features#hackability
