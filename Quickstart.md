@@ -34,7 +34,7 @@ Basic setup
    # When the app loads, press `#`
    ```
 
-   Or **[copy from here](https://github.com/sayanarijit/xplr/blob/main/src/config.yml)**.
+   Or **[copy from here](https://github.com/sayanarijit/xplr/blob/main/src/config.yml)** (remove what you don't want to customize).
 
 3. Check the key bindings in the config file.
 
