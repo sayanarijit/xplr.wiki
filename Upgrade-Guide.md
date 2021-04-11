@@ -1,10 +1,4 @@
-When you upgrade [`xplr`](https://github.com/sayanarijit/xplr), you might see a log like this:
-
-```
-[2021-04-09 18:17:36.631234493 UTC] INFO    you can update your config file version from v0.3.12 to v0.3.13, visit https://github.com/sayanarijit/xplr/wiki/Upgrade-Guide for more info.
-```
-
-Or an error like this:
+When you upgrade [`xplr`](https://github.com/sayanarijit/xplr), you might see an error like this
 
 ```
 Error: incompatible configuration version in /home/sayanarijit/.config/xplr/config.yml
@@ -13,9 +7,7 @@ Error: incompatible configuration version in /home/sayanarijit/.config/xplr/conf
                 Visit https://github.com/sayanarijit/xplr/wiki/Upgrade-Guide
 ```
 
-You can generally ignore the log or make it disappear by updating the `version:` field in your config file as suggested by the log.
-
-However, if you see the error, you need to follow the [instructions](#Instructions) starting from your config version, all the way to the required version.
+All you need to do is to follow the [instructions](#Instructions) starting from your config version, all the way to the required version.
 
 <details>
 <summary>Expand for more information</summary>
@@ -23,15 +15,25 @@ With every update, we either implement a `major` breaking change (e.g. deprecati
 
 Knowing that we use the `{major}.{minor}.{patch}` versioning format,
 
-- Major version mismatch are incompatible. [`xplr`][xplr] will fail with error.
-- Minor version upgrades (not downgrades) and patch fixes are backwards compatible. You will be suggested to
-  update the version in your config file, or optionally visit this site for more information.
-- However, if the config file has higher value for the minor version
+- Major version mismatch are generally incompatible. [`xplr`][xplr] will fail with error.
+- Minor version upgrades (not downgrades) and patch fixes are backwards compatible. You will generally be 
+  notified by log message which you can disable by updating the version in your config file.
+- However, if the config file has a higher value for the minor version
   than the app, then also [`xplr`][xplr] will fail with error. Suggesting you to visit this page,
   Though in this case, you will be downgrading your config file based on your app version.
+
+e.g.
+
+- `1.0.0` -> `1.0.x`: bug fix (fully compatible).
+- `1.0.0` -> `1.x.x`: only backwards compatible. You can't generally use for e.g. `app-1.0.0` with `config-1.1.0`. But vice versa is fine.
+- `1.0.0` -> `x.x.x`: Not compatible at all.
+
 </details>
 
 ### Instructions
+
+##### [v0.3.13](https://github.com/sayanarijit/xplr/releases/tag/v0.3.13) -> [v0.4.0](https://github.com/sayanarijit/xplr/releases/tag/v0.4.0)
+TODO
 
 ##### [v0.3.12](https://github.com/sayanarijit/xplr/releases/tag/v0.3.12) -> [v0.3.13](https://github.com/sayanarijit/xplr/releases/tag/v0.3.13)
 Your current config should work fine. However, you might want to replace some [`Call`](https://github.com/sayanarijit/xplr/wiki/Messages#callcommand) and [`BashExec`](https://github.com/sayanarijit/xplr/wiki/Messages#bashexecstring) messages with [`CallSilently`](https://github.com/sayanarijit/xplr/wiki/Messages#callsilentlycommand) and [`BashExecSilently`](https://github.com/sayanarijit/xplr/wiki/Messages#bashexecsilentlystring) to remove the flickering of the screen.
