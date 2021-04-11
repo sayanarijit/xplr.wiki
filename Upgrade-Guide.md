@@ -34,7 +34,7 @@ e.g.
 
 ##### [v0.3.13](https://github.com/sayanarijit/xplr/releases/tag/v0.3.13) -> [v0.4.1](https://github.com/sayanarijit/xplr/releases/tag/v0.4.1)
 
-A lot has changed (apologies). But I promise, upgrading will be much less painful from now on (thanks to [@maximbaz](https://github.com/maximbaz)'s [valuable inputs and code reviews](https://github.com/sayanarijit/xplr/issues/45#issue-854447104)).
+A lot has changed (apologies). But I promise from now on, upgrading will be much less painful (thanks to [@maximbaz](https://github.com/maximbaz)'s [valuable inputs and code reviews](https://github.com/sayanarijit/xplr/issues/45#issue-854447104)).
 
 So, to start with the upgrade, let's remove everything from your config file except the `version` field and your custom modifications. If  `version` is the only thing remaining, update it to `v0.4.1` and you are done.
 
