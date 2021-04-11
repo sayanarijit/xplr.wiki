@@ -216,7 +216,6 @@ Now that we have our new mode ready, let's add an entry point to this mode via t
 modes:
   builtin:
     default:
-      name: default
       key_bindings:
         on_key:
           f:
