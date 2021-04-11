@@ -6,7 +6,7 @@ But you can tweak it according to your satisfaction.
   For example, by default for each node, the following expression gets evaluated
 
   ```handlebars
-  {{{tree}}}{{{prefix}}}{{{icon}}} {{{relativePath}}}{{#if isDir}}/{{/if}}{{{suffix}}}
+  {{{tree}}}{{{prefix}}}{{{meta.icon}}} {{{relativePath}}}{{#if isDir}}/{{/if}}{{{suffix}}}
   ````
   You can use the following variables to customize the table the way to like.
 
@@ -75,35 +75,39 @@ But you can tweak it according to your satisfaction.
   Example:
 
 ```yaml
-filetypes:
+node_types:
   directory:
-    icon: 
     style:
       fg: Cyan
-      bg: null
-      add_modifier:
-        bits: 0
-      sub_modifier:
-        bits: 0
+    meta:
+      icon: 
   file:
-    icon: 
+    meta:
+      icon: 
   symlink:
-    icon: 
+    meta:
+      icon: 
   mime_essence:
     text/plain:
-      icon: 
+      meta:
+        icon: 
     text/csv:
-      icon: 
+      meta:
+        icon: 
   extension:
     md:
-      icon: 
+      meta:
+        icon: 
     lock:
-      icon: 
+      meta:
+        icon: 
     rs:
-      icon: 
+      meta:
+        icon: 
   special:
     Cargo.toml:
-      icon: 
+      meta:
+        icon: 
   ```
   And you get something that looks like
   [![pic](https://s4.gifyu.com/images/xplr.png)](https://s4.gifyu.com/images/xplr.png)
