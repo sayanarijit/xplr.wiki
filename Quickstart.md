@@ -24,12 +24,12 @@ Basic setup
    - **[Standalone binaries](https://github.com/sayanarijit/xplr/releases)** for Linux and macOS are also available.
 
 
-2. Create the customizable config file (requires [`yq`](https://github.com/mikefarah/yq))
+2. Create the customizable config file
 
    ```bash
    mkdir -p ~/.config/xplr
 
-   xplr | yq ".config" -y | tee ~/.config/xplr/config.yml
+   xplr | grep ^version: | tee ~/.config/xplr/config.yml
 
    # When the app loads, press `#`
    ```
