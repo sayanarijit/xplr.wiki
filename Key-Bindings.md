@@ -53,13 +53,15 @@ Example:
  :               |                           | action
  ?               |                           | global help menu
  G               |                           | go to bottom
- ctrl-c          | q                         | cancel & quit
- ctrl-f          | /                         | search
+ ctrl-c          |                           | terminate
+ ctrl-i          | tab                       | next visited path
+ ctrl-o          |                           | last visited path
  d               |                           | delete
  down            | j                         | down
  enter           |                           | quit with result
  g               |                           | go to
  left            | h                         | back
+ q               |                           | quit
  r               |                           | rename
  right           | l                         | enter
  space           | v                         | toggle selection
@@ -73,7 +75,7 @@ Example:
  key             | remaps                    | action
  --------------- | ------------------------- |------
  backspace       |                           | clear
- ctrl-c          | q                         | cancel & quit
+ ctrl-c          |                           | terminate
  down            | j                         | to down
  enter           |                           | to index
  up              | k                         | to up
@@ -84,17 +86,16 @@ Example:
 
  key             | remaps                    | action
  --------------- | ------------------------- |------
- ctrl-c          | q                         | cancel & quit
+ ctrl-c          |                           | terminate
  g               |                           | top
  x               |                           | open in gui
-
 
 ### search
 
  key             | remaps                    | action
  --------------- | ------------------------- |------
  backspace       |                           | clear
- ctrl-c          | q                         | cancel & quit
+ ctrl-c          |                           | terminate
  down            | j                         | down
  enter           |                           | focus
  esc             |                           | cancel
@@ -108,7 +109,7 @@ Example:
  key             | remaps                    | action
  --------------- | ------------------------- |------
  c               |                           | copy here
- ctrl-c          | q                         | cancel & quit
+ ctrl-c          |                           | terminate
  m               |                           | move here
 
 
@@ -118,7 +119,7 @@ Example:
  --------------- | ------------------------- |------
  !               |                           | shell
  c               |                           | create
- ctrl-c          | q                         | cancel & quit
+ ctrl-c          |                           | terminate
  e               |                           | open in editor
  l               |                           | logs
  s               |                           | selection operations
@@ -129,18 +130,17 @@ Example:
 
  key             | remaps                    | action
  --------------- | ------------------------- |------
- ctrl-c          | q                         | cancel & quit
+ ctrl-c          |                           | terminate
  d               |                           | create directory
  esc             |                           | cancel
  f               |                           | create file
-
 
 ### create file
 
  key             | remaps                    | action
  --------------- | ------------------------- |------
  backspace       |                           | clear
- ctrl-c          | q                         | cancel & quit
+ ctrl-c          |                           | terminate
  enter           |                           | create file
  esc             |                           | cancel
 
@@ -150,7 +150,7 @@ Example:
  key             | remaps                    | action
  --------------- | ------------------------- |------
  backspace       |                           | clear
- ctrl-c          | q                         | cancel & quit
+ ctrl-c          |                           | terminate
  enter           |                           | create directory
  esc             |                           | cancel
 
@@ -160,7 +160,7 @@ Example:
  key             | remaps                    | action
  --------------- | ------------------------- |------
  backspace       |                           | clear
- ctrl-c          | q                         | cancel & quit
+ ctrl-c          |                           | terminate
  enter           |                           | rename
  esc             |                           | cancel
 
@@ -170,7 +170,7 @@ Example:
  key             | remaps                    | action
  --------------- | ------------------------- |------
  D               |                           | force delete
- ctrl-c          | q                         | cancel & quit
+ ctrl-c          |                           | terminate
  d               |                           | delete
 
 
