@@ -92,6 +92,14 @@ Back
 ------------
 Go back to the parent directory.
 
+LastVisitedPath
+-------------
+Go to the last path visited.
+
+NextVisitedPath
+---------------
+Go to the next path visited.
+
 BufferInput(String)
 ------------
 Append/buffer the given string into the input buffer.
@@ -216,6 +224,10 @@ LogError(String)
 Log an error message, Stoted in $XPLR_LOGS
 
 **Example:** LogError: satellite crashed
+
+Quit
+----
+Quit with returncode zero (success).
 
 PrintResultAndQuit
 ------------
