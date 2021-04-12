@@ -11,7 +11,7 @@ All you need to do is to follow the [instructions](#Instructions) starting from 
 
 <details>
 <summary>Expand for more information</summary>
-With every update, we either implement a `major` breaking change (e.g. deprecating or replacing <a href="https://github.com/sayanarijit/xplr/wiki/Messages">messages</a>, or a `minor` feature addition (e.g. adding new messages) or `patch` fixes (e.g. performance optimization).
+With every update, we either implement a `major` breaking change (e.g. deprecating or replacing <a href="https://github.com/sayanarijit/xplr/wiki/Messages">messages</a>, or a `minor` feature addition (e.g. adding new messages) or `patch`, fixes, and optimization (e.g. performance optimization).
 
 Knowing that we use the `{major}.{minor}.{patch}` versioning format,
 
