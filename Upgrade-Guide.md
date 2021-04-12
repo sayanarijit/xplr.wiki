@@ -32,6 +32,10 @@ e.g.
 
 ### Instructions
 
+##### [v0.4.1](https://github.com/sayanarijit/xplr/releases/tag/v0.4.1) -> [v0.4.2](https://github.com/sayanarijit/xplr/releases/tag/v0.4.2)
+
+In case you have mapped the keys `q`, `ctrl-i` and `ctrl-o`, you may want to revisit the [default mode key bindings](https://github.com/sayanarijit/xplr/wiki/Key-Bindings#default) and remap accordingly to use the new functionalities.
+
 ##### [v0.3.13](https://github.com/sayanarijit/xplr/releases/tag/v0.3.13) -> [v0.4.1](https://github.com/sayanarijit/xplr/releases/tag/v0.4.1)
 
 A lot has changed (apologies). But I promise from now on, upgrading will be much less painful (thanks to [@maximbaz](https://github.com/maximbaz)'s valuable [inputs](https://github.com/sayanarijit/xplr/issues/45#issue-854447104) and [code reviews](https://github.com/sayanarijit/xplr/pull/47)).
