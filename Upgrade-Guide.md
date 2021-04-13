@@ -32,6 +32,10 @@ e.g.
 
 ### Instructions
 
+##### [v0.4.2](https://github.com/sayanarijit/xplr/releases/tag/v0.4.2) -> [v0.4.3](https://github.com/sayanarijit/xplr/releases/tag/v0.4.3)
+
+If you have customized `general.table.row.cols`, you might want to [update it](https://github.com/sayanarijit/xplr/blob/af1cda5762/src/config.yml#L46-L48) to use the [new variables](https://github.com/sayanarijit/xplr/wiki/UI) with better symlink support.
+
 ##### [v0.4.1](https://github.com/sayanarijit/xplr/releases/tag/v0.4.1) -> [v0.4.2](https://github.com/sayanarijit/xplr/releases/tag/v0.4.2)
 
 In case you have mapped the keys `q`, `ctrl-i` and `ctrl-o`, you may want to revisit the [default mode key bindings](https://github.com/sayanarijit/xplr/wiki/Key-Bindings#default) and remap accordingly to use the new functionalities.
