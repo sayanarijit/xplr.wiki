@@ -122,5 +122,6 @@ Get more icons from
 - [Nerd Font Cheatsheets](https://github.com/just3ws/nerd-font-cheatsheets)
 - [vim-devicons](https://github.com/ryanoasis/vim-devicons/blob/master/plugin/webdevicons.vim)
 - [nvim-web-devicons](https://github.com/kyazdani42/nvim-web-devicons/blob/master/lua/nvim-web-devicons.lua)
+- [lsd idons](https://github.com/Peltoche/lsd/blob/master/src/icon.rs)
 
 #### Back to: [Features](https://github.com/sayanarijit/xplr/wiki/Features)
