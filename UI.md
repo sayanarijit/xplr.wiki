@@ -6,7 +6,9 @@ But you can tweak it according to your satisfaction.
   For example, by default for each node, the following expression gets evaluated
 
   ```handlebars
-  {{{tree}}}{{{prefix}}}{{{meta.icon}}} {{{relativePath}}}{{#if isDir}}/{{/if}}{{{suffix}}}
+  {{{tree}}}{{{prefix}}}{{{meta.icon}}}
+  {{{relativePath}}}{{#if isDir}}/{{/if}}{{{suffix}}}
+  {{#if isSymlink}}-> {{#if isBroken}}×{{else}}{{{symlink.absolutePath}}}{{/if}}{{#if symlink.isDir}}/{{/if}}{{/if}}
   ````
   You can use the following variables to customize the table the way to like.
 
