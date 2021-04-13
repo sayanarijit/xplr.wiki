@@ -36,6 +36,8 @@ e.g.
 
 If you have customized `general.table.row.cols`, you might want to [update it](https://github.com/sayanarijit/xplr/blob/af1cda5762/src/config.yml#L46-L48) to use the [new variables](https://github.com/sayanarijit/xplr/wiki/UI) with better symlink support.
 
+<sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
+
 ##### [v0.4.1](https://github.com/sayanarijit/xplr/releases/tag/v0.4.1) -> [v0.4.2](https://github.com/sayanarijit/xplr/releases/tag/v0.4.2)
 
 In case you have mapped the keys `q`, `ctrl-i` and `ctrl-o`, you may want to revisit the [default mode key bindings](https://github.com/sayanarijit/xplr/wiki/Key-Bindings#default) and remap accordingly to use the new functionalities.
@@ -55,8 +57,6 @@ Else, do the following
 - Rename `normal_ui` to `default_ui`. ([see here](https://github.com/sayanarijit/xplr/blob/055c1083d6/src/config.yml#L114))
 - Split `modes` into `modes.builtin` and `modes.custom` ([see here](https://github.com/sayanarijit/xplr/blob/055c1083d6/src/config.yml#L180-L181)). Migrate your custom modes to `modes.custom`. And copy only the changes in the in-built modes in `modes.builtin`.
 - Finally, update the `version` to `v0.4.1`.
-
-<sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
 
 ##### [v0.3.12](https://github.com/sayanarijit/xplr/releases/tag/v0.3.12) -> [v0.3.13](https://github.com/sayanarijit/xplr/releases/tag/v0.3.13)
 Your current config should work fine. However, you might want to replace some [`Call`](https://github.com/sayanarijit/xplr/wiki/Messages#callcommand) and [`BashExec`](https://github.com/sayanarijit/xplr/wiki/Messages#bashexecstring) messages with [`CallSilently`](https://github.com/sayanarijit/xplr/wiki/Messages#callsilentlycommand) and [`BashExecSilently`](https://github.com/sayanarijit/xplr/wiki/Messages#bashexecsilentlystring) to remove the flickering of the screen.
