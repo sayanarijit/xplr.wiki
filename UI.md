@@ -15,12 +15,13 @@ But you can tweak it according to your satisfaction.
   variable      | type
   ------------- | ------
   parent        | str
-  relativePath | str
-  absolutePath | str
+  relativePath  | str
+  absolutePath  | str
   extension     | str
-  isSymlink     | bool
   isDir         | bool
   isFile        | bool
+  isSymlink     | bool
+  isBroken      | bool
   isReadonly    | bool
   mimeEssence   | str
   index         | int
@@ -34,9 +35,13 @@ But you can tweak it according to your satisfaction.
   isSelected    | bool
   isFocused     | bool
   total         | int
-  custom        | dict
-
-
+  meta          | dict
+  symlink.absolutePath        | str
+  symlink.extension        | str
+  symlink.isDir        | bool
+  symlink.isFile        | bool
+  symlink.isReadonly        | bool
+  symlink.mimeEssence        | str
 
 * You can set the colors by tweaking the `fg` and `bg` fields.
   Example values are: `Red`, `Green`, `Blue`, `Rgb: [100, 100, 100]`, `Indexed: 10` etc.
