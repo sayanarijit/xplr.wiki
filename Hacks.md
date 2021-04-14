@@ -67,7 +67,6 @@ modes:
             help: go to bookmark
             messages:
               - BashExec: |
-                  BIN=$(which sk)
                   PTH=$(cat "${XPLR_SESSION_PATH:?}/bookmarks" | fzf)
                   echo "FocusPath: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
 ```
