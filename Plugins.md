@@ -22,6 +22,11 @@ Some plugin ideas to explore:
 - background jobs ([hint](https://github.com/nukesor/pueue))
 - dashboards ([hint](https://github.com/wtfutil/wtf))
 - [fselect](https://github.com/jhspetersson/fselect) integration
+- https://github.com/nakabonne/pbgopy
+- https://github.com/pkolaczk/fclones
+- https://github.com/nivekuil/rip
+- https://github.com/dmerejkowsky/ruplacer
+- https://github.com/mptre/yank
 
 Do you have any other ideas? I'd like to [hear about it][discussion].
 
