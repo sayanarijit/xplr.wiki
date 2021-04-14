@@ -122,7 +122,7 @@ node_types:
 
 ### Tips
 
-- [See the list of my favorite themes/UI hacks](https://github.com/sayanarijit/xplr/wiki/Themes)
+- [See the list of selected favorite themes/UI hacks](https://github.com/sayanarijit/xplr/wiki/Themes)
 
 - Get more icons from
   - [Font Awesome Free's Cheatsheet](https://fontawesome.com/cheatsheet)
