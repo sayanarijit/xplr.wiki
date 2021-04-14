@@ -73,6 +73,31 @@ modes:
 ```
 </details>
 
+### Batch rename
+
+Batch rename the visible files
+
+- Author: [@sayanarijit](https://github.com/sayanarijit)
+- Requires: [mmv](https://github.com/itchyny/mmv)
+- Tested on: Linux
+
+<details>
+<summary><strong>Expand for code</strong></summary>
+
+```yaml
+modes:
+  builtin:
+    default:
+      key_bindings:
+        on_key:
+          R:
+            help: batch rename
+            messages:
+              - BashExec: |
+                  mmv $(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}")
+```
+</details>
+
 
 #### Related: [Explore the UI hacks](https://github.com/sayanarijit/xplr/wiki/Themes)
 
