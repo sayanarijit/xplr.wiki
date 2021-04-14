@@ -1,10 +1,12 @@
 Here is a list of hacks that you can just copy-paste in your config file. Though, some of them might require specific binaries to be installed.
 
-If you have some hacks to add, [please share here](https://github.com/sayanarijit/xplr/discussions/64).
+If you have some hacks to add, [please them share here](https://github.com/sayanarijit/xplr/discussions/64).
 
-### fzf / skim search
+To start creating your own hacks, visit the [fzf integration tutotial][fzf integration tutorial]
 
-Requires: [fzf](https://github.com/junegunn/fzf) / [skim](https://github.com/lotabout/skim)
+### fzf search
+
+Requires: [fzf][fzf]
 
 ```yaml
 modes:
@@ -27,7 +29,7 @@ modes:
 
 ### Bookmark
 
-Requires: [fzf](https://github.com/junegunn/fzf) / [skim](https://github.com/lotabout/skim)
+Requires: [fzf][fzf]
 
 ```yaml
 modes:
@@ -52,3 +54,22 @@ modes:
                   PTH=$(cat "${XPLR_SESSION_PATH:?}/bookmarks" | fzf)
                   echo "FocusPath: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
 ```
+
+
+
+[skim]:https://github.com/lotabout/skim
+[hacks]:https://github.com/sayanarijit/xplr/wiki/Features#hackability
+[fzf]:https://github.com/junegunn/fzf
+[discussion]:https://github.com/sayanarijit/xplr/discussions/2
+[nnn plugins]:https://github.com/jarun/nnn/tree/master/plugins#nnn-plugins
+[vim plugin]:https://github.com/sayanarijit/xplr.vim
+[fzf integration tutorial]:https://github.com/sayanarijit/xplr/wiki/Key-Bindings#tutorial-adding-a-new-mode
+[features]:https://github.com/sayanarijit/xplr/wiki/Features
+[xplr]:https://github.com/sayanarijit/xplr
+[vim]:https://www.vim.org/
+[messages]:https://github.com/sayanarijit/xplr/wiki/Messages
+[environment variables]:https://github.com/sayanarijit/xplr/wiki/Environment-Variables
+[todo]:https://github.com/sayanarijit/xplr/wiki/TODO
+[key bindings]:https://github.com/sayanarijit/xplr/wiki/Key-Bindings
+[pipes]:https://github.com/sayanarijit/xplr/wiki/Pipes
+[hacks]:https://github.com/sayanarijit/xplr/wiki/Hacks
