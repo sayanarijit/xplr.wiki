@@ -7,7 +7,7 @@ To start creating your own theme, [visit the UI configuration](https://github.co
 
 ### Newbie
 
-author: [@sayanarijit](https://github.com/sayanarijit)
+Author: [@sayanarijit](https://github.com/sayanarijit)
 
 <details>
 <summary>expand for code</summary>
