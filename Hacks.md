@@ -149,8 +149,9 @@ modes:
             help: serve $PWD
             messages:
               - BashExec: |
+                  ip addr
                   sfz --all --cors --no-ignore --bind 0.0.0.0 . &
-                  read -p "[enter when done]"
+                  read -p "[Enter when done]"
                   kill %1
 ```
 </details>
