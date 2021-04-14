@@ -12,6 +12,7 @@ Some plugin ideas to explore:
 - Undo - Redo actions
 - preview window
 - tabs / synced sessions
+- [better renaming](http://plasmasturm.org/code/rename/)
 - disk analyzer mode ([hint](https://github.com/Byron/dua-cli))
 - progress bars ([hint](https://github.com/Byron/prodash))
 - git integration
