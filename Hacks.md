@@ -4,9 +4,9 @@ If you have some hacks to add, [please them share here](https://github.com/sayan
 
 To start creating your own hacks, visit the [fzf integration tutotial][fzf integration tutorial].
 
-### fzf search
+### Fuzzy search
 
-Requires: [fzf][fzf]
+Requires: [fzf][fzf] / [skim][skim]
 
 ```yaml
 modes:
@@ -18,7 +18,8 @@ modes:
             help: search
             messages:
               - BashExec: |
-                  PTH=$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}" | awk -F / '{print $NF}' | fzf)
+                  BIN=$(which fzf)
+                  PTH=$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}" | awk -F / '{print $NF}' | ${BIN:-sk})
                   if [ -d "$PTH" ]; then
                       echo "ChangeDirectory: $PWD/${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
                   elif [ -f "$PTH" ]; then
@@ -29,7 +30,7 @@ modes:
 
 ### Bookmark
 
-Requires: [fzf][fzf]
+Requires: [fzf][fzf] / [skim][skim]
 
 ```yaml
 modes:
@@ -41,6 +42,7 @@ modes:
             help: bookmark
             messages:
               - BashExecSilently: |
+                  BIN=$(which fzf)
                   PTH="${XPLR_FOCUS_PATH:?}"
                   if echo "${PTH:?}" >> "${XPLR_SESSION_PATH:?}/bookmarks"; then
                     echo "LogSuccess: Bookmarked ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
@@ -51,7 +53,7 @@ modes:
             help: go to bookmark
             messages:
               - BashExec: |
-                  PTH=$(cat "${XPLR_SESSION_PATH:?}/bookmarks" | fzf)
+                  PTH=$(cat "${XPLR_SESSION_PATH:?}/bookmarks" | ${BIN:-sk})
                   echo "FocusPath: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
 ```
 
