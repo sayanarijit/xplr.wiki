@@ -5,6 +5,7 @@
 - [x] logging support.
 - [x] Version compatibility instructions.
 - [ ] Implement CLI arguments.
+- [ ] Implement tabs and panes.
 - [ ] Add sorting support.
 - [ ] Implement plugins support (or some way to easily share configuration).
 - [x] Bigger (and better) help menu.
