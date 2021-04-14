@@ -4,12 +4,12 @@ If you have some hacks to add, [please them share here](https://github.com/sayan
 
 To start creating your own hacks, visit the [fzf integration tutotial][fzf integration tutorial].
 
-### Fuzzy search
+### Fuzzy search with preview
 
 Overwrite the default search functionality with fuzzy search.
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
-- Requires: [fzf][fzf]
+- Requires: [fzf][fzf], [piston](https://github.com/engineer-man/piston)
 - Tested on: Linux
 
 <details>
@@ -22,10 +22,10 @@ modes:
       key_bindings:
         on_key:
           ctrl-f:
-            help: search
+            help: search with preview
             messages:
               - BashExec: |
-                  PTH=$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}" | awk -F / '{print $NF}' | fzf)
+                  PTH=$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}" | awk -F / '{print $NF}' | fzf --preview "pistol {}")
                   if [ -d "$PTH" ]; then
                       echo "ChangeDirectory: $PWD/${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
                   elif [ -f "$PTH" ]; then
