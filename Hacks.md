@@ -6,9 +6,8 @@ To start creating your own hacks, visit the [fzf integration tutotial][fzf integ
 
 ### Fuzzy search
 
-Author: [@sayanarijit](https://github.com/sayanarijit)
-
-Requires: [fzf][fzf]
+- Author: [@sayanarijit](https://github.com/sayanarijit)
+- Requires: [fzf][fzf]
 
 <details>
 <summary><strong>Expand for code</strong></summary>
@@ -36,9 +35,9 @@ modes:
 
 ### Bookmark
 
-Author: [@sayanarijit](https://github.com/sayanarijit)
+- Author: [@sayanarijit](https://github.com/sayanarijit)
 
-Requires: [fzf][fzf]
+- Requires: [fzf][fzf]
 
 <details>
 <summary><strong>Expand for code</strong></summary>
