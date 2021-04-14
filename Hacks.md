@@ -156,6 +156,32 @@ modes:
 ```
 </details>
 
+### Disk usage
+
+Get the disk usage of the files under $PWD.
+
+- Author: [@sayanarijit](https://github.com/sayanarijit)
+- Requires: [ncdu](https://github.com/rofl0r/ncdu)
+- Tested on: Linux
+
+<details>
+<summary><strong>Expand for code</strong></summary>
+
+```yaml
+modes:
+  builtin:
+    default:
+      key_bindings:
+        on_key:
+          D:
+            help: disk usage
+            messages:
+              - BashExecSilently:
+                  ncdu
+              - ClearScreen
+```
+</details>
+
 
 #### Related: [Explore the UI hacks](https://github.com/sayanarijit/xplr/wiki/Themes)
 
