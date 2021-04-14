@@ -16,7 +16,7 @@ A few things you can do with the [`xplr`][xplr] configuration
 
 Once you understand the concept, try these
 
-### [List of my favorite hacks](https://github.com/sayanarijit/xplr/wiki/Hacks)
+### [A list of selected hacks](https://github.com/sayanarijit/xplr/wiki/Hacks)
 
 
 ## Fast
