@@ -109,7 +109,7 @@ Share the selected or focused files via QR code on LAN
 - Tested on: Linux
 
 <details>
-<summary><strong>Expand for code</strong></summary>
+<summary>Expand for code</summary>
 
 ```yaml
 modes:
