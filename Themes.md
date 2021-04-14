@@ -9,6 +9,8 @@ To start creating your own theme, [visit the UI configuration](https://github.co
 
 Author: [@sayanarijit](https://github.com/sayanarijit)
 
+[TODO screenshot]
+
 <details>
 <summary>expand for code</summary>
 
