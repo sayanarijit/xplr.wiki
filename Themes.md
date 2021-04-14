@@ -46,4 +46,6 @@ node_types:
 </details>
 
 
-#### [Explore the key binding hacks](https://github.com/sayanarijit/xplr/wiki/Hacks)
+#### Related: [Explore the key binding hacks](https://github.com/sayanarijit/xplr/wiki/Hacks)
+
+#### Back to: [Features](https://github.com/sayanarijit/xplr/wiki/Features)
