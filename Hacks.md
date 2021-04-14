@@ -8,6 +8,7 @@ To start creating your own hacks, visit the [fzf integration tutotial][fzf integ
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [fzf][fzf]
+- Tested on: Linux
 
 <details>
 <summary><strong>Expand for code</strong></summary>
@@ -36,8 +37,8 @@ modes:
 ### Bookmark
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
-
 - Requires: [fzf][fzf]
+- Tested on: Linux
 
 <details>
 <summary><strong>Expand for code</strong></summary>
