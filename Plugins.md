@@ -11,6 +11,7 @@ Some plugin ideas to explore:
 - port all [nnn plugins][nnn plugins]
 - Undo - Redo actions
 - preview window
+- [duplicate files](https://github.com/pauldreik/rdfind)
 - tabs / synced sessions
 - [better renaming](http://plasmasturm.org/code/rename/)
 - disk analyzer mode ([hint](https://github.com/Byron/dua-cli))
