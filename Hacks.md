@@ -6,7 +6,12 @@ To start creating your own hacks, visit the [fzf integration tutotial][fzf integ
 
 ### Fuzzy search
 
+Author: [@sayanarijit](https://github.com/sayanarijit)
+
 Requires: [fzf][fzf]
+
+<details>
+<summary>expand for code</summary>
 
 ```yaml
 modes:
@@ -26,10 +31,17 @@ modes:
                   fi
               - SwitchMode: default
 ```
+</details>
+
 
 ### Bookmark
 
+Author: [@sayanarijit](https://github.com/sayanarijit
+
 Requires: [fzf][fzf]
+
+<details>
+<summary>expand for code</summary>
 
 ```yaml
 modes:
@@ -55,6 +67,7 @@ modes:
                   PTH=$(cat "${XPLR_SESSION_PATH:?}/bookmarks" | fzf)
                   echo "FocusPath: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
 ```
+</details>
 
 
 
