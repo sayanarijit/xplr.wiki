@@ -7,6 +7,10 @@ Table of content
 
 - ### [Plugins](https://github.com/sayanarijit/xplr/wiki/Plugins)
 
+- ### [Hacks](https://github.com/sayanarijit/xplr/wiki/Hacks)
+
+- ### [Themes](https://github.com/sayanarijit/xplr/wiki/Themes)
+
 - ### [TODO](https://github.com/sayanarijit/xplr/wiki/TODO)
 
 - ### [Upgrade Guide](https://github.com/sayanarijit/xplr/wiki/Upgrade-Guide)
