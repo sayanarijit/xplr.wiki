@@ -6,6 +6,8 @@ To start creating your own hacks, visit the [fzf integration tutotial][fzf integ
 
 ### Fuzzy search
 
+Overwrite the default search functionality with fuzzy search.
+
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [fzf][fzf]
 - Tested on: Linux
@@ -35,6 +37,8 @@ modes:
 
 
 ### Bookmark
+
+Bookmark files using `m` and fuzzy search bookmarks using backtick.
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [fzf][fzf]
