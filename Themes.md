@@ -1,0 +1,1 @@
+Here's a list of themes (UI customization snippets) that you can just copy-paste in your config file.
