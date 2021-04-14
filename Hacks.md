@@ -75,7 +75,7 @@ modes:
 
 ### Batch rename
 
-Batch rename the visible files
+Batch rename files and directories in PWD (selected or visible)
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [mmv](https://github.com/itchyny/mmv)
@@ -94,7 +94,9 @@ modes:
             help: batch rename
             messages:
               - BashExec: |
-                  mmv $(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}")
+                  SELECTION=$(cat "${XPLR_PIPE_SELECTION_OUT:?}")
+                  NODES=${SELECTION:-$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}")}
+                  mmv $NODES
 ```
 </details>
 
