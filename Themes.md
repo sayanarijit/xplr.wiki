@@ -1,4 +1,8 @@
-Here's a list of themes (UI customization snippets) that you can just copy-paste in your config file.
+Here's a list of themes (UI hacks) that you can just copy-paste in your config file.
+
+If you have some themes to add, [please them share here](https://github.com/sayanarijit/xplr/discussions/66).
+
+To start creating your own theme, [visit the UI configuration](https://github.com/sayanarijit/xplr/wiki/UI).
 
 
 ### Newbie
