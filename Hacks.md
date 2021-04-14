@@ -11,7 +11,7 @@ Author: [@sayanarijit](https://github.com/sayanarijit)
 Requires: [fzf][fzf]
 
 <details>
-<summary>expand for code</summary>
+<summary><strong>code</strong></summary>
 
 ```yaml
 modes:
@@ -41,7 +41,7 @@ Author: [@sayanarijit](https://github.com/sayanarijit)
 Requires: [fzf][fzf]
 
 <details>
-<summary>expand for code</summary>
+<summary><strong>code</strong></summary>
 
 ```yaml
 modes:
