@@ -7,12 +7,12 @@ To start creating your own theme, [visit the UI configuration](https://github.co
 
 ### Newbie
 
-Author: [@sayanarijit](https://github.com/sayanarijit)
+- Author: [@sayanarijit](https://github.com/sayanarijit)
 
 [TODO screenshot]
 
 <details>
-<summary>expand for code</summary>
+<summary><strong>Expand for code</strong></summary>
 
 ```yaml
 node_types:
