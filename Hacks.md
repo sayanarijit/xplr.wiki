@@ -69,7 +69,7 @@ modes:
 </details>
 
 
-#### Related: [Explore the themes](https://github.com/sayanarijit/xplr/wiki/Themes)
+#### Related: [Explore the UI hacks](https://github.com/sayanarijit/xplr/wiki/Themes)
 
 #### Back to: [Features](https://github.com/sayanarijit/xplr/wiki/Features)
 
