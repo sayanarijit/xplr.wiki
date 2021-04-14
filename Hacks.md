@@ -36,7 +36,7 @@ modes:
 
 ### Bookmark
 
-Author: [@sayanarijit](https://github.com/sayanarijit
+Author: [@sayanarijit](https://github.com/sayanarijit)
 
 Requires: [fzf][fzf]
 
