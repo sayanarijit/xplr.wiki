@@ -8,11 +8,15 @@ that configuration.
 
 However, it is recommended that you tweak only the sections you want to customize to keep your config file clean and minimal.
 
-A few things you can do with the [`xplr`][xplr] configuration:
+A few things you can do with the [`xplr`][xplr] configuration
 
 ### - [Hack the UI](https://github.com/sayanarijit/xplr/wiki/UI)
 ### - [Hack the key bindings](https://github.com/sayanarijit/xplr/wiki/Key-Bindings)
 ### - [Hack the pipes](https://github.com/sayanarijit/xplr/wiki/Pipes)
+
+Once you understand the concept, try these
+
+### [List of my favorite hacks](https://github.com/sayanarijit/xplr/wiki/Hacks)
 
 
 ## Fast
