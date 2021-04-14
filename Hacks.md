@@ -69,6 +69,9 @@ modes:
 </details>
 
 
+#### Related: [Explore the themes](https://github.com/sayanarijit/xplr/wiki/Themes)
+
+#### Back to: [Features](https://github.com/sayanarijit/xplr/wiki/Features)
 
 [skim]:https://github.com/lotabout/skim
 [hacks]:https://github.com/sayanarijit/xplr/wiki/Features#hackability
