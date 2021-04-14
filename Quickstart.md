@@ -2,7 +2,7 @@ Basic setup
 -----------
 
 1. Install
-   - Arch users can **[install from AUR](https://github.com/sayanarijit/xplr/discussions/8#discussion-3306854)**.
+   - Arch users can **[install from AUR](https://github.com/sayanarijit/xplr/discussions/8#discussion-3306854)** (desktop file included).
 
    - ~Nix(OS) users can `nix-env -i -f https://github.com/sayanarijit/xplr/tarball/main`~ (TODO fix).
 
