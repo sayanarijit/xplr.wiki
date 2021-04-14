@@ -44,3 +44,6 @@ node_types:
         icon: 
 ```
 </details>
+
+
+#### [Explore the key binding hacks](https://github.com/sayanarijit/xplr/wiki/Hacks)
