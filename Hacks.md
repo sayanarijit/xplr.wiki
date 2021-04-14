@@ -6,7 +6,7 @@ To start creating your own hacks, visit the [fzf integration tutotial][fzf integ
 
 ### Fuzzy search
 
-Requires: [fzf][fzf] / [skim][skim]
+Requires: [fzf][fzf]
 
 ```yaml
 modes:
@@ -18,8 +18,7 @@ modes:
             help: search
             messages:
               - BashExec: |
-                  BIN=$(which sk)
-                  PTH=$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}" | awk -F / '{print $NF}' | ${BIN:-fzf})
+                  PTH=$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}" | awk -F / '{print $NF}' | fzf)
                   if [ -d "$PTH" ]; then
                       echo "ChangeDirectory: $PWD/${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
                   elif [ -f "$PTH" ]; then
@@ -30,7 +29,7 @@ modes:
 
 ### Bookmark
 
-Requires: [fzf][fzf] / [skim][skim]
+Requires: [fzf][fzf]
 
 ```yaml
 modes:
@@ -53,7 +52,7 @@ modes:
             messages:
               - BashExec: |
                   BIN=$(which sk)
-                  PTH=$(cat "${XPLR_SESSION_PATH:?}/bookmarks" | ${BIN:-fzf})
+                  PTH=$(cat "${XPLR_SESSION_PATH:?}/bookmarks" | fzf)
                   echo "FocusPath: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
 ```
 
