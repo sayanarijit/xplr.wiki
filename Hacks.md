@@ -18,8 +18,8 @@ modes:
             help: search
             messages:
               - BashExec: |
-                  BIN=$(which fzf)
-                  PTH=$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}" | awk -F / '{print $NF}' | ${BIN:-sk})
+                  BIN=$(which sk)
+                  PTH=$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}" | awk -F / '{print $NF}' | ${BIN:-fzf})
                   if [ -d "$PTH" ]; then
                       echo "ChangeDirectory: $PWD/${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
                   elif [ -f "$PTH" ]; then
@@ -42,7 +42,6 @@ modes:
             help: bookmark
             messages:
               - BashExecSilently: |
-                  BIN=$(which fzf)
                   PTH="${XPLR_FOCUS_PATH:?}"
                   if echo "${PTH:?}" >> "${XPLR_SESSION_PATH:?}/bookmarks"; then
                     echo "LogSuccess: Bookmarked ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
@@ -53,7 +52,8 @@ modes:
             help: go to bookmark
             messages:
               - BashExec: |
-                  PTH=$(cat "${XPLR_SESSION_PATH:?}/bookmarks" | ${BIN:-sk})
+                  BIN=$(which sk)
+                  PTH=$(cat "${XPLR_SESSION_PATH:?}/bookmarks" | ${BIN:-fzf})
                   echo "FocusPath: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
 ```
 
