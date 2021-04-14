@@ -13,7 +13,7 @@ Overwrite the default search functionality with fuzzy search.
 - Tested on: Linux
 
 <details>
-<summary><strong>Expand for code</strong></summary>
+<summary>Expand for code</summary>
 
 ```yaml
 modes:
@@ -45,7 +45,7 @@ Bookmark files using `m` and fuzzy search bookmarks using backtick.
 - Tested on: Linux
 
 <details>
-<summary><strong>Expand for code</strong></summary>
+<summary>Expand for code</summary>
 
 ```yaml
 modes:
@@ -81,7 +81,7 @@ Batch rename files and directories in $PWD (selected or visible)
 - Tested on: Linux
 
 <details>
-<summary><strong>Expand for code</strong></summary>
+<summary>Expand for code</summary>
 
 ```yaml
 modes:
@@ -137,7 +137,7 @@ Serve $PWD using a static web server via LAN
 - Tested on: Linux
 
 <details>
-<summary><strong>Expand for code</strong></summary>
+<summary>Expand for code</summary>
 
 ```yaml
 modes:
@@ -165,7 +165,7 @@ Get the disk usage of the files under $PWD.
 - Tested on: Linux
 
 <details>
-<summary><strong>Expand for code</strong></summary>
+<summary>Expand for code</summary>
 
 ```yaml
 modes:
