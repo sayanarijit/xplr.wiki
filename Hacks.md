@@ -100,6 +100,62 @@ modes:
 </details>
 
 
+### Share files via QR code on LAN
+
+Share the selected or focused files via QR code on LAN
+
+- Author: [@sayanarijit](https://github.com/sayanarijit)
+- Requires: [qrcp](https://github.com/claudiodangelis/qrcp)
+- Tested on: Linux
+
+<details>
+<summary><strong>Expand for code</strong></summary>
+
+```yaml
+modes:
+  builtin:
+    default:
+      key_bindings:
+        on_key:
+          Q:
+            help: share via QR
+            messages:
+              - BashExec: |
+                  qrcp --keep-alive $(cat "${XPLR_PIPE_RESULT_OUT:?}") &
+                  read -p "[Enter when done]"
+                  kill %1
+```
+</details>
+
+
+### Serve $PWD
+
+Serve $PWD using a static web server via LAN
+
+- Author: [@sayanarijit](https://github.com/sayanarijit)
+- Requires: [sfz](https://github.com/weihanglo/sfz)
+- Tested on: Linux
+
+<details>
+<summary><strong>Expand for code</strong></summary>
+
+```yaml
+modes:
+  builtin:
+    default:
+      key_bindings:
+        on_key:
+          S:
+            help: serve $PWD
+            messages:
+              - BashExec: |
+                  sfz --all --cors --no-ignore --bind 0.0.0.0 . &
+                  read -p "[enter when done]"
+                  kill %1
+```
+</details>
+
+
 #### Related: [Explore the UI hacks](https://github.com/sayanarijit/xplr/wiki/Themes)
 
 #### Back to: [Features](https://github.com/sayanarijit/xplr/wiki/Features)
