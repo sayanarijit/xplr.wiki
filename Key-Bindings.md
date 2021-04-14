@@ -229,6 +229,8 @@ Now let's try out the new [`xplr`][xplr]-[`fzf`][fzf] integration.
 ![fzxplr](https://s4.gifyu.com/images/xplr9d8b7b05c6bc39ae.gif)
 
 
+#### [Find more hacks here](https://github.com/sayanarijit/xplr/wiki/Hacks)
+
 #### Back to: [Features](https://github.com/sayanarijit/xplr/wiki/Features)
 
 
