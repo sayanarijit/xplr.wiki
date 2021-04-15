@@ -37,7 +37,7 @@ modes:
 
 ### Copy & paste using system clipboard
 
-Copy file using `yy` and paste using `p`
+Copy a file using `yy` and paste using `p`
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [xclip](https://github.com/astrand/xclip)
