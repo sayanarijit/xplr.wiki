@@ -83,6 +83,10 @@ modes:
                     echo "LogError: failed to copy" >> "${XPLR_PIPE_MSG_IN:?}"
                   fi
               - SwitchMode: default
+          esc:
+            help: cancel
+            messages:
+              - SwitchMode: default
     paste:
       key_bindings:
         on_key:
