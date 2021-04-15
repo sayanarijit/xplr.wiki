@@ -72,8 +72,8 @@ modes:
             messages:
               - BashExecSilently: |
                   PTH="${XPLR_FOCUS_PATH:?}"
-                  echo "$(basename $PTH)" > "${XPLR_SESSION_PATH:?}/clipboardfilename"
-                  if xclip -sel clip < "${PTH:?}"; then
+                  if [ -f "${PTH:?}" ] && xclip -sel clip < "${PTH:?}"; then
+                    echo "$(basename $PTH)" > "${XPLR_SESSION_PATH:?}/clipboardfilename"
                     echo "LogSuccess: copied to clipboard" >> "${XPLR_PIPE_MSG_IN:?}"
                   else
                     echo "LogError: failed to copy" >> "${XPLR_PIPE_MSG_IN:?}"
