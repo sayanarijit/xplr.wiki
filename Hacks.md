@@ -41,7 +41,7 @@ modes:
 
 Copy the file content to the system clipboard using `yy` and paste using `p`.
 
-[![xplr-clip.gif](https://s4.gifyu.com/images/xplr-clip.gif)](https://gifyu.com/image/rGSm)
+[![xplr-clip00cacd26b550899a.gif](https://s4.gifyu.com/images/xplr-clip00cacd26b550899a.gif)](https://gifyu.com/image/rPrM)
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [xclip](https://github.com/astrand/xclip)
