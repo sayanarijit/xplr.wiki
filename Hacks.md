@@ -183,6 +183,8 @@ modes:
 
 ### Share files via QR code on LAN
 
+[![xplr-qr.gif](https://s4.gifyu.com/images/xplr-qr.gif)](https://gifyu.com/image/rGzL)
+
 Share the selected or focused files via QR code on LAN.
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
