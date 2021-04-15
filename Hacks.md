@@ -116,7 +116,7 @@ modes:
 
 Bookmark files using `m` and fuzzy search bookmarks using backtick.
 
-[![xplr-bookmark.md.gif](https://s4.gifyu.com/images/xplr-bookmark.md.gif)](https://gifyu.com/image/rGSR)
+[![xplr-bookmark.gif](https://s4.gifyu.com/images/xplr-bookmark.gif)](https://gifyu.com/image/rGSR)
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [fzf][fzf]
