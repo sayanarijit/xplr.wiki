@@ -174,6 +174,7 @@ modes:
                   SELECTION=$(cat "${XPLR_PIPE_SELECTION_OUT:?}")
                   NODES=${SELECTION:-$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}")}
                   mmv $NODES
+                  echo Explore >> "${XPLR_PIPE_MSG_IN:?}"
 ```
 </details>
 
