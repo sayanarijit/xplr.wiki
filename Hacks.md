@@ -74,7 +74,7 @@ modes:
 
 ### Batch rename
 
-Batch rename files and directories in $PWD (selected or visible).
+Batch rename the selected or visible files and directories in $PWD.
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [mmv](https://github.com/itchyny/mmv)
