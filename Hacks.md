@@ -39,7 +39,9 @@ modes:
 
 ### Copy & paste using system clipboard
 
-Copy a file using `yy` and paste using `p`
+Copy a file using `yy` and paste using `p`.
+
+[![xplr-clip.gif](https://s4.gifyu.com/images/xplr-clip.gif)](https://gifyu.com/image/rGSm)
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [xclip](https://github.com/astrand/xclip)
