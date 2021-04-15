@@ -119,6 +119,10 @@ node_types:
   And you get something that looks like
   [![pic](https://s4.gifyu.com/images/xplr.png)](https://s4.gifyu.com/images/xplr.png)
 
+**Note:** UI config follows the priority: `default_ui` -> `node_type` -> `selection_ui` -> `focus_ui`.
+
+i.e. `focus_ui` will inherit properties from `selection_ui` and overwrite them, `selection_ui` will do the same to `node_type` UI and so on.
+
 
 ### Tips
 
