@@ -176,7 +176,7 @@ modes:
           D:
             help: disk usage
             messages:
-              - BashExecSilently:
+              - BashExec:
                   ncdu
               - ClearScreen
 ```
