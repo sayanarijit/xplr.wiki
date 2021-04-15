@@ -186,6 +186,8 @@ modes:
 
 Serve $PWD using a static web server via LAN.
 
+[![ezgif.com-gif-maker6d301035a7a6b59a.gif](https://s4.gifyu.com/images/ezgif.com-gif-maker6d301035a7a6b59a.gif)](https://gifyu.com/image/rPA1)
+
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [sfz](https://github.com/weihanglo/sfz)
 - Tested on: Linux
