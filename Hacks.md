@@ -74,7 +74,7 @@ modes:
 
 ### Batch rename
 
-Batch rename files and directories in $PWD (selected or visible)
+Batch rename files and directories in $PWD (selected or visible).
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [mmv](https://github.com/itchyny/mmv)
@@ -102,7 +102,7 @@ modes:
 
 ### Share files via QR code on LAN
 
-Share the selected or focused files via QR code on LAN
+Share the selected or focused files via QR code on LAN.
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [qrcp](https://github.com/claudiodangelis/qrcp)
@@ -130,7 +130,7 @@ modes:
 
 ### Serve $PWD
 
-Serve $PWD using a static web server via LAN
+Serve $PWD using a static web server via LAN.
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [sfz](https://github.com/weihanglo/sfz)
