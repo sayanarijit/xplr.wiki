@@ -186,8 +186,6 @@ modes:
 
 Serve $PWD using a static web server via LAN.
 
-[![xplr-serve.gif](https://s4.gifyu.com/images/xplr-serve.gif)](https://gifyu.com/image/rGzc)
-
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [sfz](https://github.com/weihanglo/sfz)
 - Tested on: Linux
