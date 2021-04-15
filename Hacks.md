@@ -8,6 +8,8 @@ To start creating your own hacks, visit the [fzf integration tutotial][fzf integ
 
 Overwrite the default search functionality with fuzzy search.
 
+[![xplr-fzf.gif](https://s4.gifyu.com/images/xplr-fzf.gif)](https://gifyu.com/image/rG21)
+
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [fzf][fzf], [pistol](https://github.com/doronbehar/pistol)
 - Tested on: Linux
