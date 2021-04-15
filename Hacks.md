@@ -154,6 +154,8 @@ modes:
 
 Batch rename the selected or visible files and directories in $PWD.
 
+[![xplr-rename.gif](https://s4.gifyu.com/images/xplr-rename.gif)](https://gifyu.com/image/rGbo)
+
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [mmv](https://github.com/itchyny/mmv)
 - Tested on: Linux
