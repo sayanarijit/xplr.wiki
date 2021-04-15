@@ -273,6 +273,8 @@ modes:
 
 Get the disk usage of the files under $PWD.
 
+[![xplr-dua.gif](https://s4.gifyu.com/images/xplr-dua.gif)](https://gifyu.com/image/rGze)
+
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [dua-cli](https://github.com/Byron/dua-cli)
 - Tested on: Linux
