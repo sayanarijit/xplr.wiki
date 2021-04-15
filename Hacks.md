@@ -245,6 +245,8 @@ modes:
 
 Get the disk usage of the files under $PWD.
 
+[![xplr-ncdu.gif](https://s4.gifyu.com/images/xplr-ncdu.gif)](https://gifyu.com/image/rGzo)
+
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [ncdu](https://github.com/rofl0r/ncdu)
 - Tested on: Linux
