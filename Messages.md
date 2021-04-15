@@ -154,19 +154,49 @@ BashExecSilently(String)
 Like `BashExec` but without the flicker. The stdin, stdout
 stderr will be piped to null. So it's non-interactive.
 
-Example: `BashExecSilently: "tput bell"`
+**Example:** `BashExecSilently: "tput bell"`
 
 Select
 ------------
 Select the focused node.
 
+SelectAll
+---------
+Select all the visible nodes.
+
+SelectPath(String)
+------------------
+Select the given path.
+
+**Example:** `SelectPath: "/tmp"`
+
 UnSelect
 ------------
 Unselect the focused node.
 
+UnSelectAll
+------------
+Unselect all the visible nodes.
+
+UnSelectPath(String)
+--------------------
+UnSelect the given path.
+
+Example: `UnSelectPath: "/tmp"`
+
 ToggleSelection
 ------------
 Toggle selection on the focused node.
+
+ToggleSelectAll
+----------------
+Toggle between select all and unselect all.
+
+ToggleSelectionByPath(String)
+-----------------------------
+Toggle selection by file path.
+
+**Example:** `ToggleSelectionByPath: "/tmp"`
 
 ClearSelection
 ------------
