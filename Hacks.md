@@ -156,7 +156,7 @@ modes:
 ```
 </details>
 
-### Disk usage
+### Disk usage (ncdu)
 
 Get the disk usage of the files under $PWD.
 
@@ -178,6 +178,32 @@ modes:
             messages:
               - BashExec:
                   ncdu
+              - ClearScreen
+```
+</details>
+
+### Disk usage (dua-cli)
+
+Get the disk usage of the files under $PWD.
+
+- Author: [@sayanarijit](https://github.com/sayanarijit)
+- Requires: [dua-cli](https://github.com/Byron/dua-cli)
+- Tested on: Linux
+
+<details>
+<summary>Expand for code</summary>
+
+```yaml
+modes:
+  builtin:
+    default:
+      key_bindings:
+        on_key:
+          D:
+            help: disk usage
+            messages:
+              - BashExec:
+                  dua i
               - ClearScreen
 ```
 </details>
