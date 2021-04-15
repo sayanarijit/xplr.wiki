@@ -39,7 +39,7 @@ modes:
 
 ### Copy & paste using system clipboard
 
-Copy a file using `yy` and paste using `p`.
+Copy a file content to the system clipboard using `yy` and paste using `p`.
 
 [![xplr-clip.gif](https://s4.gifyu.com/images/xplr-clip.gif)](https://gifyu.com/image/rGSm)
 
