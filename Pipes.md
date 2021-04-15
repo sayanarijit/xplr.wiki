@@ -14,7 +14,7 @@ Pipe | Purpose
 `$XPLR_PIPE_LOGS_OUT` | write the logs for anyone to read.
 `$XPLR_PIPE_RESULT_OUT` | write the currect result (selection or focused path).
 `$XPLR_PIPE_DIRECTORY_NODES_OUT` | write the absolute path of filtered nodes in present working directory.
-`$XPLR_PIPE_HISTORY_OUT` | the (over writable) history of visited directories.
+`$XPLR_PIPE_HISTORY_OUT` | the dynamic history of last visited directories.
 
 We can pass messages to a running [`xplr`][xplr] session if we know its runtime path, which is made unique by the session's `$XPLR_PID`. Generally the input pipe is a file named `msg_in` inside `$XPLR_SESSION_PATH/pipe/`, also exported as `$XPLR_PIPE_MSG_IN`.
 
