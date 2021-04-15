@@ -208,6 +208,31 @@ modes:
 ```
 </details>
 
+### Disk usage (diskonaut)
+
+Get the disk usage of the files under $PWD.
+
+- Author: [@sayanarijit](https://github.com/sayanarijit)
+- Requires: [diskonaut](https://github.com/imsnif/diskonaut)
+- Tested on: Linux
+
+<details>
+<summary>Expand for code</summary>
+
+```yaml
+modes:
+  builtin:
+    default:
+      key_bindings:
+        on_key:
+          D:
+            help: disk usage
+            messages:
+              - BashExec:
+                  diskonaut
+              - ClearScreen
+```
+</details>
 
 #### Related: [Explore the UI hacks](https://github.com/sayanarijit/xplr/wiki/Themes)
 
