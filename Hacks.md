@@ -301,6 +301,8 @@ modes:
 
 Get the disk usage of the files under $PWD.
 
+[![xplr-diskonaut.gif](https://s4.gifyu.com/images/xplr-diskonaut.gif)](https://gifyu.com/image/rGMv)
+
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [diskonaut](https://github.com/imsnif/diskonaut)
 - Tested on: Linux
