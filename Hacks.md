@@ -9,7 +9,7 @@ To start creating your own hacks, visit the [fzf integration tutotial][fzf integ
 Overwrite the default search functionality with fuzzy search.
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
-- Requires: [fzf][fzf], [piston](https://github.com/engineer-man/piston)
+- Requires: [fzf][fzf], [pistol](https://github.com/doronbehar/pistol)
 - Tested on: Linux
 
 <details>
