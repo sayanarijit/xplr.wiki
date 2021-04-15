@@ -44,7 +44,6 @@ When you press `?` in `default` [mode][mode], you can see the list of modes and 
 
 Example:
 
-
 ### default
 
  key             | remaps                    | action
@@ -53,7 +52,9 @@ Example:
  :               |                           | action
  ?               |                           | global help menu
  G               |                           | go to bottom
+ ctrl-a          | V                         | select all
  ctrl-c          |                           | terminate
+ ctrl-f          | /                         | search
  ctrl-i          | tab                       | next visited path
  ctrl-o          |                           | last visited path
  d               |                           | delete
