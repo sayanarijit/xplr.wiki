@@ -9,7 +9,7 @@ To start creating your own theme, [visit the UI configuration](https://github.co
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 
-[TODO screenshot]
+[![image229cef6bb5e491af.png](https://s4.gifyu.com/images/image229cef6bb5e491af.png)](https://gifyu.com/image/rPmS)
 
 <details>
 <summary><strong>Expand for code</strong></summary>
@@ -25,23 +25,6 @@ node_types:
   symlink:
     meta:
       icon: 
-  mime_essence:
-    text/plain:
-      meta:
-        icon: 
-    text/csv:
-      meta:
-        icon: 
-  extension:
-    md:
-      meta:
-        icon: 
-    lock:
-      meta:
-        icon: 
-    rs:
-      meta:
-        icon: 
 ```
 </details>
 
