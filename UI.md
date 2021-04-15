@@ -126,7 +126,7 @@ i.e. `focus_ui` will inherit properties from `selection_ui` and overwrite them, 
 
 ### Tips
 
-- [See the list of selected favorite themes/UI hacks](https://github.com/sayanarijit/xplr/wiki/Themes)
+- [See the list of selected themes/UI hacks](https://github.com/sayanarijit/xplr/wiki/Themes)
 
 - Get more icons from
   - [Font Awesome Free's Cheatsheet](https://fontawesome.com/cheatsheet)
