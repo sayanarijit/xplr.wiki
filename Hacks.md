@@ -187,7 +187,7 @@ modes:
 Serve $PWD using a static web server via LAN.
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
-- Requires: [sfz](https://github.com/weihanglo/sfz)
+- Requires: [sfz](https://github.com/weihanglo/sfz), [fzf][fzf]
 - Tested on: Linux
 
 <details>
@@ -203,8 +203,11 @@ modes:
             help: serve $PWD
             messages:
               - BashExec: |
-                  ip addr
-                  sfz --all --cors --no-ignore --bind 0.0.0.0 . &
+                  IP=$(ip addr | grep -w inet | cut -d/ -f1 | grep -Eo '[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}' | fzf --prompt 'Select IP > ')
+                  echo "IP: ${IP:?}"
+                  read -p "Port (default 5000): " PORT
+                  echo
+                  sfz --all --cors --no-ignore --bind ${IP:?} --port ${PORT:-5000} . &
                   read -p "[Enter when done]"
                   kill %1
 ```
