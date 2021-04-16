@@ -119,9 +119,40 @@ modes:
             messages:
               - BashExec: |
                   PTH=$(cat "${XPLR_SESSION_PATH:?}/bookmarks" | fzf --no-sort)
-                  echo "FocusPath: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
+                  if [ "$PTH" ]; then
+                    echo "FocusPath: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
+                  fi
 ```
 </details>
+
+### Fuzzy search history
+
+Fuzzy search the last visited directories.
+
+- Author: [@sayanarijit](https://github.com/sayanarijit)
+- Requires: [fzf][fzf]
+- Tested on: Linux
+
+<details>
+<summary>Expand for code</summary>
+
+```yaml
+modes:
+  builtin:
+    default:
+      key_bindings:
+        on_key:
+          ctrl-h:
+            help: history
+            messages:
+              - BashExec: |
+                  PTH=$(cat "${XPLR_PIPE_HISTORY_OUT:?}" | sort -u | fzf --no-sort)
+                  if [ "$PTH" ]; then
+                    echo "ChangeDirectory: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
+                  fi
+```
+</details>
+
 
 ### Batch rename
 
@@ -148,8 +179,10 @@ modes:
               - BashExec: |
                   SELECTION=$(cat "${XPLR_PIPE_SELECTION_OUT:?}")
                   NODES=${SELECTION:-$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}")}
-                  mmv $NODES
-                  echo Explore >> "${XPLR_PIPE_MSG_IN:?}"
+                  if [ "$NODES" ]; then
+                    mmv $NODES
+                    echo Explore >> "${XPLR_PIPE_MSG_IN:?}"
+                  fi
 ```
 </details>
 
