@@ -4,6 +4,8 @@ If you have some hacks to add, [please them share here](https://github.com/sayan
 
 To start creating your own hacks, visit the [fzf integration tutotial][fzf integration tutorial].
 
+> **NOTE:** Anywhere I mention [fzf][fzf], you can replace it with the finder of your choice (e.g. [sk](https://github.com/lotabout/skim)).
+
 ### Fuzzy search with preview
 
 Overwrite the default search functionality with fuzzy search.
