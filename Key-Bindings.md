@@ -1,6 +1,6 @@
 ## Introduction
 
-### Key binding
+### Key bindings
 
 A `key binding` consists of the following information
 
@@ -32,7 +32,7 @@ Field         | type                  | Purpose
 name          | str                   | Name of the mode.
 help          | nullable str          | Help menu to display. If unspecified, it will be auto generated.
 extra_help    | nullable str          | Extra help menu to display with the auto generated help menu.
-key_bindings  | [key binding](#key-binding)       | The key binding for the mode.
+key_bindings  | [key bindings](#key-bindings)       | The key bindings for the mode.
 
 ---------
 
