@@ -6,7 +6,7 @@ Basic setup
 
    - ~Nix(OS) users can `nix-env -i -f https://github.com/sayanarijit/xplr/tarball/main`~ (TODO fix).
 
-   - macOS users can **[install from macports](https://github.com/sayanarijit/xplr/discussions/24)**.
+   - macOS users can install from **[macports](https://github.com/sayanarijit/xplr/discussions/24)** or **[homebrew](https://github.com/sayanarijit/xplr/discussions/72#discussion-3324563)**.
 
    - NetBSD users can **[install from pkgsrc](https://pkgsrc.se/sysutils/xplr)**.
      <details>
