@@ -1,5 +1,7 @@
 ## Introduction
 
+### Key binding
+
 A `key binding` consists of the following information
 
 Field         | type                      | Purpose
@@ -30,7 +32,7 @@ Field         | type                  | Purpose
 name          | str                   | Name of the mode.
 help          | nullable str          | Help menu to display. If unspecified, it will be auto generated.
 extra_help    | nullable str          | Extra help menu to display with the auto generated help menu.
-key_bindings  | dict                  | map of key and [action][action].
+key_bindings  | obj                  | [Key binding](#key-binding).
 
 ---------
 
