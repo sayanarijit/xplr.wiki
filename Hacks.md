@@ -77,10 +77,9 @@ modes:
               - BashExecSilently: |
                   xclip-copyfile $(cat "${XPLR_PIPE_RESULT_OUT:?}")
               - SwitchMode: default
-          esc:
-            help: cancel
-            messages:
-              - SwitchMode: default
+        default:
+          messages:
+            - SwitchMode: default
 ```
 </details>
 
@@ -209,10 +208,31 @@ modes:
           Q:
             help: share via QR
             messages:
+              - SwitchMode: qrcp
+  custom:
+    qrcp:
+      key_bindings:
+        on_key:
+          s:
+            help: send
+            messages:
               - BashExec: |
-                  qrcp --keep-alive $(cat "${XPLR_PIPE_RESULT_OUT:?}") &
-                  read -p "[Enter when done]"
+                  qrcp send --keep-alive $(cat "${XPLR_PIPE_RESULT_OUT:?}") &
+                  read -p "[enter when done]"
                   kill %1
+              - SwitchMode: default
+          r:
+            help: receive
+            messages:
+              - BashExec: |
+                  qrcp receive --keep-alive &
+                  read -p "[enter when done]"
+                  kill %1
+              - SwitchMode: default
+        default:
+          messages:
+            - SwitchMode: default
+
 ```
 </details>
 
