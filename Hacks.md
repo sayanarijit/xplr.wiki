@@ -206,7 +206,7 @@ modes:
       key_bindings:
         on_key:
           Q:
-            help: share via QR
+            help: send/receive via QR
             messages:
               - SwitchMode: qrcp
   custom:
