@@ -8,5 +8,6 @@ These are the alternative TUI file managers/explorers you might want to check ou
 - [fff](https://github.com/dylanaraps/fff)
 - [mc](https://github.com/MidnightCommander/mc)
 - [broot](https://github.com/Canop/broot)
+- [hunter](https://github.com/tlani/hunter)
 
 [add more](https://github.com/sayanarijit/xplr/issues/new)
