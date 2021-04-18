@@ -356,6 +356,75 @@ modes:
 ```
 </details>
 
+
+### [paste.rs](https://paste.rs) integration
+
+Paste files to [paste.rs](https://paste.rs), open and delete using fuzzy search.
+
+[![xplr-paste-rs.gif](https://s4.gifyu.com/images/xplr-paste-rs.gif)](https://gifyu.com/image/t3t8)
+
+- Author: [@sayanarijit](https://github.com/sayanarijit)
+- Requires: [fzf][fzf], [sd](https://github.com/chmln/sd)
+- Tested on: Linux
+
+<details>
+<summary>Expand for code</summary>
+
+```yaml
+modes:
+  custom:
+    paste.rs:
+      name: paste.rs
+      key_bindings:
+        on_key:
+          p:
+            help: paste
+            messages:
+              - BashExec: |
+                  PTH="$(basename ${XPLR_FOCUS_PATH:?})"
+                  DEST="${XPLR_SESSION_PATH:?}/paste.rs.list"
+                  curl --data-binary "@${PTH:?}" "https://paste.rs" | tee -a "${DEST:?}"
+                  echo
+                  read -p "[enter to continue]"
+              - SwitchMode: default
+          l:
+            help: list
+            messages:
+              - BashExec: |
+                  cat "${XPLR_SESSION_PATH:?}/paste.rs.list"
+                  echo
+                  read -p "[enter to continue]"
+              - SwitchMode: default
+          o:
+            help: search and open
+            messages:
+              - BashExec: |
+                  DEST="${XPLR_SESSION_PATH:?}/paste.rs.list"
+                  URL=$(fzf --preview "curl -s {}" < "${DEST:?}")
+                  if [ "$URL" ]; then
+                    OPENER=$(which xdg-open)
+                    ${OPENER:-open} "${URL:?}"
+                  fi
+              - SwitchMode: default
+          d:
+            help: search and delete
+            messages:
+              - BashExec: |
+                  DEST="${XPLR_SESSION_PATH:?}/paste.rs.list"
+                  URL=$(fzf --preview "curl -s {}" < "${DEST:?}")
+                  if [ "$URL" ]; then
+                    curl -X DELETE "${URL:?}"
+                    sd "${URL:?}\n" "" "${DEST:?}"
+                    echo
+                    read -p "[enter to continue]"
+                  fi
+              - SwitchMode: default
+        default:
+          messages:
+            - SwitchMode: default
+```
+</details>
+
 #### Related: [Explore the UI hacks](https://github.com/sayanarijit/xplr/wiki/Themes)
 
 #### Back to: [Features](https://github.com/sayanarijit/xplr/wiki/Features)
