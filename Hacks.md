@@ -69,6 +69,7 @@ modes:
                   xclip-pastefile > /dev/null && echo Explore >> "${XPLR_PIPE_MSG_IN:?}"
   custom:
     copy:
+      name: copy
       key_bindings:
         on_key:
           y:
@@ -211,6 +212,7 @@ modes:
               - SwitchMode: qrcp
   custom:
     qrcp:
+      name: qrcp
       key_bindings:
         on_key:
           s:
