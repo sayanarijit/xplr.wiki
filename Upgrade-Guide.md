@@ -34,7 +34,15 @@ e.g.
 
 ##### [v0.4.3](https://github.com/sayanarijit/xplr/releases/tag/v0.4.3) -> [v0.5.0](https://github.com/sayanarijit/xplr/releases/tag/v0.5.0)
 
-TODO
+If you haven't have any change in the config file, you should be fine just updating the version number.
+
+Else do these
+
+- Replace `{RelativePathIs, case_sensitive: true}` with `RelativePathIs`.
+- Replace `{RelativePathIs, case_sensitive: false}` with `IRelativePathIs`.
+- Do the same with other filters you are using.
+- You might want to update your `backspace` handling to use the `RemoveInputBufferLastCharacter` message.
+- You might want to free-up `f`, `s`, `ctrl-r` and `ctrl-u` key bindings in the default mode, or remap them.
 
 <sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
 
