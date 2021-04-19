@@ -364,7 +364,7 @@ Paste files to [paste.rs](https://paste.rs), open and delete using fuzzy search.
 [![xplr-paste-rs.gif](https://s4.gifyu.com/images/xplr-paste-rs.gif)](https://gifyu.com/image/t3t8)
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
-- Requires: [fzf][fzf], [sd](https://github.com/chmln/sd)
+- Requires: [fzf][fzf], [sd](https://github.com/chmln/sd), [curl](https://github.com/curl/curl)
 - Tested on: Linux
 
 <details>
