@@ -24,6 +24,7 @@ But you can tweak it according to your satisfaction.
   isBroken      | bool
   isReadonly    | bool
   mimeEssence   | str
+  size          | str
   index         | int
   relativeIndex | int
   isBeforeFocus | bool
@@ -42,6 +43,14 @@ But you can tweak it according to your satisfaction.
   symlink.isFile        | bool
   symlink.isReadonly        | bool
   symlink.mimeEssence        | str
+  symlink.size        | str
+  canonical.absolutePath        | str
+  canonical.extension        | str
+  canonical.isDir        | bool
+  canonical.isFile        | bool
+  canonical.isReadonly        | bool
+  canonical.mimeEssence        | str
+  canonical.size        | str
 
 * You can set the colors by tweaking the `fg` and `bg` fields.
   Example values are: `Red`, `Green`, `Blue`, `Rgb: [100, 100, 100]`, `Indexed: 10` etc.
