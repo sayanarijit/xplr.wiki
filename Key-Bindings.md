@@ -48,37 +48,54 @@ Example:
 
 ### default
 
+### default
+
  key             | remaps                    | action
  --------------- | ------------------------- |------
  .               |                           | show hidden
  :               |                           | action
  ?               |                           | global help menu
+ D               |                           | disk usage
  G               |                           | go to bottom
+ P               |                           | paste.rs
+ Q               |                           | send/receive via QR
+ R               |                           | batch rename
+ S               |                           | serve $PWD
+ `               |                           | go to bookmark
  ctrl-a          | V                         | select all
  ctrl-c          |                           | terminate
- ctrl-f          | /                         | search
+ ctrl-f          | /                         | search with preview
+ ctrl-h          |                           | history
  ctrl-i          | tab                       | next visited path
  ctrl-o          |                           | last visited path
+ ctrl-r          |                           | refresh screen
+ ctrl-u          |                           | clear selection
  d               |                           | delete
  down            | j                         | down
  enter           |                           | quit with result
+ f               |                           | filter
  g               |                           | go to
  left            | h                         | back
+ m               |                           | bookmark
+ p               |                           | paste
  q               |                           | quit
  r               |                           | rename
  right           | l                         | enter
+ s               |                           | sort
  space           | v                         | toggle selection
  up              | k                         | up
+ y               |                           | copy
  ~               |                           | go home
  [0-9]           |                           | input
-
 
 ### number
 
  key             | remaps                    | action
  --------------- | ------------------------- |------
- backspace       |                           | clear
+ backspace       |                           | remove last character
  ctrl-c          |                           | terminate
+ ctrl-u          |                           | remove line
+ ctrl-w          |                           | remove last word
  down            | j                         | to down
  enter           |                           | to index
  up              | k                         | to up
@@ -93,19 +110,21 @@ Example:
  g               |                           | top
  x               |                           | open in gui
 
+
 ### search
 
  key             | remaps                    | action
  --------------- | ------------------------- |------
- backspace       |                           | clear
+ backspace       |                           | remove last character
  ctrl-c          |                           | terminate
+ ctrl-u          |                           | remove line
+ ctrl-w          |                           | remove last word
  down            | j                         | down
  enter           |                           | focus
  esc             |                           | cancel
  left            | h                         | back
  right           | l                         | enter
  up              | k                         | up
-
 
 ### selection ops
 
@@ -138,22 +157,28 @@ Example:
  esc             |                           | cancel
  f               |                           | create file
 
+
 ### create file
 
  key             | remaps                    | action
  --------------- | ------------------------- |------
- backspace       |                           | clear
+ backspace       |                           | remove last character
  ctrl-c          |                           | terminate
+ ctrl-u          |                           | remove line
+ ctrl-w          |                           | remove last word
  enter           |                           | create file
  esc             |                           | cancel
+
 
 
 ### create directory
 
  key             | remaps                    | action
  --------------- | ------------------------- |------
- backspace       |                           | clear
+ backspace       |                           | remove last character
  ctrl-c          |                           | terminate
+ ctrl-u          |                           | remove line
+ ctrl-w          |                           | remove last word
  enter           |                           | create directory
  esc             |                           | cancel
 
@@ -162,8 +187,10 @@ Example:
 
  key             | remaps                    | action
  --------------- | ------------------------- |------
- backspace       |                           | clear
+ backspace       |                           | remove last character
  ctrl-c          |                           | terminate
+ ctrl-u          |                           | remove line
+ ctrl-w          |                           | remove last word
  enter           |                           | rename
  esc             |                           | cancel
 
@@ -176,6 +203,30 @@ Example:
  ctrl-c          |                           | terminate
  d               |                           | delete
 
+
+### paste.rs
+
+ key             | remaps                    | action
+ --------------- | ------------------------- |------
+ d               |                           | search and delete
+ l               |                           | list
+ o               |                           | search and open
+ p               |                           | paste
+
+
+### qrcp
+
+ key             | remaps                    | action
+ --------------- | ------------------------- |------
+ r               |                           | receive
+ s               |                           | send
+
+
+### copy
+
+ key             | remaps                    | action
+ --------------- | ------------------------- |------
+ y               |                           | copy focused file
 
 
 ## Tutorial: Adding a new mode
