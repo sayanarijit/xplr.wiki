@@ -243,7 +243,7 @@ modes:
 
 Serve $PWD using a static web server via LAN.
 
-[![xplr-serve765d076f20239d9d.gif](https://s4.gifyu.com/images/xplr-serve765d076f20239d9d.gif)](https://gifyu.com/image/rXm2)
+![xplr-serve765d076f20239d9d.gif](https://user-images.githubusercontent.com/11632726/115191745-7bdf3200-a107-11eb-8a4f-c5aee15e0df6.gif)
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [sfz](https://github.com/weihanglo/sfz), [fzf][fzf]
@@ -266,9 +266,7 @@ modes:
                   echo "IP: ${IP:?}"
                   read -p "Port (default 5000): " PORT
                   echo
-                  sfz --all --cors --no-ignore --bind ${IP:?} --port ${PORT:-5000} . &
-                  read -p "[Enter when done]"
-                  kill %1
+                  sfz --all --cors --no-ignore --bind ${IP:?} --port ${PORT:-5000} .
 ```
 </details>
 
