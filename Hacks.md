@@ -2,7 +2,7 @@ Here's a list of hacks that you can just copy-paste in your config file. Though,
 
 If you have some hacks to add, [please share them here](https://github.com/sayanarijit/xplr/discussions/64).
 
-To start creating your own hacks, visit the [fzf integration tutotial][fzf integration tutorial].
+To start creating your own  , visit the [fzf integration tutotial][fzf integration tutorial].
 
 > **NOTE:** Anywhere I mention [fzf][fzf], you can replace it with the finder of your choice (e.g. [sk](https://github.com/lotabout/skim)).
 
@@ -288,7 +288,7 @@ modes:
           D:
             help: disk usage
             messages:
-              - BashExec:
+              - BashExec: |
                   ncdu
               - ClearScreen
 ```
@@ -316,7 +316,7 @@ modes:
           D:
             help: disk usage
             messages:
-              - BashExec:
+              - BashExec: |
                   dua i
               - ClearScreen
 ```
@@ -344,7 +344,7 @@ modes:
           D:
             help: disk usage
             messages:
-              - BashExec:
+              - BashExec: |
                   diskonaut
               - ClearScreen
 ```
