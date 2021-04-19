@@ -6,12 +6,13 @@
 - [x] Version compatibility instructions.
 - [ ] Implement CLI arguments.
 - [ ] Implement tabs and panes.
-- [ ] Implement bookmarks.
-- [ ] Add sorting support.
+- ~Implement bookmarks.~ [hacked](https://github.com/sayanarijit/xplr/wiki/Hacks#bookmark)
+- [x] Add sorting support.
+- [x] Add filter support.
 - [ ] Implement plugins support (or some way to easily share configuration).
 - [x] Bigger (and better) help menu.
 - [ ] Offline docs.
-- [ ] Preview support.
+- ~Preview support.~ [hacked](https://github.com/sayanarijit/xplr/wiki/Hacks#fuzzy-search-with-preview)
 - [ ] Support for background services.
 - [ ] Customize UI in run-time.
 - [ ] More tests and benchmarks.
