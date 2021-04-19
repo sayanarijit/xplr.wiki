@@ -53,17 +53,10 @@ Example:
  .               |                           | show hidden
  :               |                           | action
  ?               |                           | global help menu
- D               |                           | disk usage
  G               |                           | go to bottom
- P               |                           | paste.rs
- Q               |                           | send/receive via QR
- R               |                           | batch rename
- S               |                           | serve $PWD
- `               |                           | go to bookmark
  ctrl-a          | V                         | select all
  ctrl-c          |                           | terminate
- ctrl-f          | /                         | search with preview
- ctrl-h          |                           | history
+ ctrl-f          | /                         | search
  ctrl-i          | tab                       | next visited path
  ctrl-o          |                           | last visited path
  ctrl-r          |                           | refresh screen
@@ -74,15 +67,12 @@ Example:
  f               |                           | filter
  g               |                           | go to
  left            | h                         | back
- m               |                           | bookmark
- p               |                           | paste
  q               |                           | quit
  r               |                           | rename
  right           | l                         | enter
  s               |                           | sort
  space           | v                         | toggle selection
  up              | k                         | up
- y               |                           | copy
  ~               |                           | go home
  [0-9]           |                           | input
 
@@ -258,31 +248,6 @@ Example:
  ctrl-w          |                           | remove last word
  enter           |                           | apply filter
  esc             |                           | cancel
-
-
-### copy
-
- key             | remaps                    | action
- --------------- | ------------------------- |------
- y               |                           | copy focused file
-
-
-### qrcp
-
- key             | remaps                    | action
- --------------- | ------------------------- |------
- r               |                           | receive
- s               |                           | send
-
-
-### paste.rs
-
- key             | remaps                    | action
- --------------- | ------------------------- |------
- d               |                           | search and delete
- l               |                           | list
- o               |                           | search and open
- p               |                           | paste
 
 
 ## Tutorial: Adding a new mode
