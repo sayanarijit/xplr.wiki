@@ -43,6 +43,7 @@ Else do these
 - Do the same with other filters you are using.
 - You might want to update your `backspace` handling to use the `RemoveInputBufferLastCharacter` message.
 - You might want to free-up `f`, `s`, `ctrl-r` and `ctrl-u` key bindings in the default mode, or remap them.
+- You might want to use [the new UI variables](https://github.com/sayanarijit/xplr/wiki/UI).
 - Update your config version to `v0.5.0`.
 
 <sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
