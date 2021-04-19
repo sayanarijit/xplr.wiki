@@ -219,17 +219,13 @@ modes:
             help: send
             messages:
               - BashExec: |
-                  qrcp send --keep-alive $(cat "${XPLR_PIPE_RESULT_OUT:?}") &
-                  read -p "[enter when done]"
-                  kill %1
+                  qrcp send --keep-alive $(cat "${XPLR_PIPE_RESULT_OUT:?}")
               - SwitchMode: default
           r:
             help: receive
             messages:
               - BashExec: |
-                  qrcp receive --keep-alive &
-                  read -p "[enter when done]"
-                  kill %1
+                  qrcp receive --keep-alive
               - SwitchMode: default
         default:
           messages:
