@@ -36,7 +36,7 @@ e.g.
 
 If you haven't have any changes in the config file, you should be fine just updating the version number.
 
-Else do these
+Else do the following
 
 - Replace `{RelativePathIs, case_sensitive: true}` with `RelativePathIs`.
 - Replace `{RelativePathIs, case_sensitive: false}` with `IRelativePathIs`.
