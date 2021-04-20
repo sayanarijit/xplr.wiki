@@ -125,7 +125,8 @@ node_types:
         icon: 
   ```
   And you get something that looks like
-  [![image183e1bf41878ab2d.th.png](https://s3.gifyu.com/images/image183e1bf41878ab2d.th.png)](https://gifyu.com/image/tunu)
+
+[![image183e1bf41878ab2d.png](https://s3.gifyu.com/images/image183e1bf41878ab2d.png)](https://gifyu.com/image/tunu)
 
 **Note:** UI config follows the priority: `default_ui` -> `node_type` -> `selection_ui` -> `focus_ui`.
 
