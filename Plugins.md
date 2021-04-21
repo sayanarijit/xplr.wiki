@@ -33,7 +33,7 @@ Do you have any other ideas? I'd like to [hear about it][discussion].
 #### Next: [Explore TODO items][todo]
 
 
-[hacks]:https://github.com/sayanarijit/xplr/wiki/Features#hackability
+[hacks]:https://github.com/sayanarijit/xplr/wiki/Hacks
 [fzf]:https://github.com/junegunn/fzf
 [discussion]:https://github.com/sayanarijit/xplr/discussions/2
 [nnn plugins]:https://github.com/jarun/nnn/tree/master/plugins#nnn-plugins
