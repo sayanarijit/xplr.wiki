@@ -32,7 +32,7 @@ e.g.
 
 ### Instructions
 
-##### [v0.4.3](https://github.com/sayanarijit/xplr/releases/tag/v0.4.3) -> [v0.5.3](https://github.com/sayanarijit/xplr/releases/tag/v0.5.3)
+##### [v0.4.3](https://github.com/sayanarijit/xplr/releases/tag/v0.4.3) -> [v0.5.4](https://github.com/sayanarijit/xplr/releases/tag/v0.5.4)
 
 If you haven't have any changes in the config file, you should be fine just updating the version number.
 
