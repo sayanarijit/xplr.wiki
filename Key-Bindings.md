@@ -265,9 +265,9 @@ modes:
       name: fzxplr
       key_bindings:
         remaps:
-          /: f  # Remap "/" to "f"
+          /: F  # Remap "/" to "F"
         on_key:
-          f:
+          F:
             help: search
             messages:
               - BashExec: |
