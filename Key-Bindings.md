@@ -301,7 +301,7 @@ modes:
 
 Now let's try out the new [`xplr`][xplr]-[`fzf`][fzf] integration.
 
-![fzxplr](https://s4.gifyu.com/images/xplr9d8b7b05c6bc39ae.gif)
+[![xplr-fzf.gif](https://s3.gifyu.com/images/xplr-fzf.gif)](https://gifyu.com/image/tW86)
 
 
 #### [Find more hacks here](https://github.com/sayanarijit/xplr/wiki/Hacks)
