@@ -29,7 +29,7 @@ your `/nix/store` any time you want. I currently [measure the most commonly used
 
 ## Minimalist
 
-[`xplr`][xplr] prefers to stay minimal, but just like speed, minimalism isn't as aggressively pursued as configurability. If adding some lines of code or a dependency allows the users to be a little more productive or allows [`xplr`][xplr] to be a little more configurable, it will be considered. But of-course, the `bulk vs productivity gain per user` balance will also be considered in the decision-making.
+[`xplr`][xplr] prefers to stay minimal, both in terms of features and binary size, but just like speed, minimalism isn't as aggressively pursued as configurability. If adding some feature, lines of code, or a dependency allows the users to be a little more productive or allows [`xplr`][xplr] to be a little more configurable, it will be considered. But of-course, the `bulk vs productivity gain per user` balance will also be considered in the decision-making.
 
 
 ## Integration
