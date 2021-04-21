@@ -256,7 +256,7 @@ Assuming [xplr is installed and setup][getting started], let's add our own [mode
 
 First, add a custom mode in your config file called `fzxplr`.
 
-Then, map the key `f` to an action that will call [`fzf`][fzf] to search and focus on a file or enter into a directory.
+Then, map the key `FF` to an action that will call [`fzf`][fzf] to search and focus on a file or enter into a directory.
 
 ```yaml
 modes:
@@ -282,7 +282,7 @@ modes:
           messages:
             - SwitchMode: default
 ```
-As you can see, the key `f` in mode `fzxplr` (the name can be anything) executes a script in `bash`.
+As you can see, the key `F` in mode `fzxplr` (the name can be anything) executes a script in `bash`.
 `BashExec`, `SwitchMode`, `ChangeDirectory` and `FocusPath` are [messages][messages], `$XPLR_PIPE_DIRECTORY_NODES_OUT` and `$XPLR_PIPE_MSG_IN` are  [environment variables][environment variables] exported by [`xplr`][xplr] before running the command.
 
 Now that we have our new mode ready, let's add an entry point to this mode via the `default` mode.
