@@ -4,7 +4,7 @@ Basic setup
 1. Install
    - Arch users can **[install from AUR](https://github.com/sayanarijit/xplr/discussions/8#discussion-3306854)** (desktop file included).
 
-   - ~Nix(OS) users can `nix-env -i -f https://github.com/sayanarijit/xplr/tarball/main`~ (TODO fix).
+   - ~Nix(OS) users can `nix-env -f https://github.com/NixOS/nixpkgs/tarball/master -i xplr`.
 
    - macOS users can install from **[macports](https://github.com/sayanarijit/xplr/discussions/24)** or **[homebrew](https://github.com/sayanarijit/xplr/discussions/72#discussion-3324563)**.
 
