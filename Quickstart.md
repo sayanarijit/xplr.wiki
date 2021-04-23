@@ -51,14 +51,14 @@ alias x="xplr"
 # Change directory
 alias cdd='cd $(dirname $(xplr))'
 
-# Edit file
-vim "$(xplr)"
+# Edit file(s)
+vim $(xplr)
 
 # Copy file(s)
-cp "$(xplr)" "$(xplr)/"
+cp -var $(xplr) "$(xplr)/"
 
-# Search and move file
-mv "$(fzf)" "$(xplr)/"
+# Search and move file(s)
+mv $(fzf) "$(xplr)/"
 ```
 
 #### Next: [Explore the features](https://github.com/sayanarijit/xplr/wiki/Features)
