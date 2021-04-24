@@ -19,7 +19,7 @@ Basic setup
        If you are following the STABLE branch, steps are the same, but you need to wait for the next Q-release.
      </details>
 
-   - Rustaceans can `cargo install xplr`.
+   - Rustaceans can `cargo install --force xplr`.
 
    - **[Standalone binaries](https://github.com/sayanarijit/xplr/releases)** for Linux and macOS are also available.
 
