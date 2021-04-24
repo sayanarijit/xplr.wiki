@@ -34,6 +34,10 @@ e.g.
 
 ##### [v0.5.0](https://github.com/sayanarijit/xplr/releases/tag/v0.5.0) -> [v0.5.6](https://github.com/sayanarijit/xplr/releases/tag/v0.5.6)
 
+- Just update the `version` in your config file.
+
+<sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
+
 ##### [v0.4.3](https://github.com/sayanarijit/xplr/releases/tag/v0.4.3) -> [v0.5.0](https://github.com/sayanarijit/xplr/releases/tag/v0.5.0)
 
 If you haven't have any changes in the config file, you should be fine just updating the version number.
@@ -47,8 +51,6 @@ Else do the following
 - You might want to free-up `f`, `s`, `ctrl-r` and `ctrl-u` key bindings in the default mode, or remap them.
 - You might want to use [the new UI variables](https://github.com/sayanarijit/xplr/wiki/UI).
 - Update your config version to `v0.5.0`.
-
-<sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
 
 ##### [v0.4.2](https://github.com/sayanarijit/xplr/releases/tag/v0.4.2) -> [v0.4.3](https://github.com/sayanarijit/xplr/releases/tag/v0.4.3)
 
