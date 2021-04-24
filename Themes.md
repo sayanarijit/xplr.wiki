@@ -9,7 +9,7 @@ To start creating your own theme, [visit the UI configuration](https://github.co
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 
-[![image229cef6bb5e491af.png](https://s4.gifyu.com/images/image229cef6bb5e491af.png)](https://gifyu.com/image/rPmS)
+[![imaged284d8b830767ac4.png](https://s3.gifyu.com/images/imaged284d8b830767ac4.png)](https://gifyu.com/image/t0mw)
 
 <details>
 <summary><strong>Expand for code</strong></summary>
