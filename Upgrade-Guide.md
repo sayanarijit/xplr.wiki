@@ -19,8 +19,8 @@ Knowing that we use the `{major}.{minor}.{patch}` versioning format,
 - Minor version upgrades (not downgrades) and patch fixes are backwards compatible. You will generally be 
   notified by log message which you can disable by updating the version in your config file.
 - However, if the config file has a higher value for the minor version
-  than the app, then also [`xplr`][xplr] will fail with error. Suggesting you to visit this page,
-  Though in this case, you will be downgrading your config file based on your app version.
+  than the app, then also [`xplr`][xplr] will fail with error, suggesting you to visit this page.
+  Though in that case, you will be downgrading your config file based on your app version.
 
 e.g.
 
