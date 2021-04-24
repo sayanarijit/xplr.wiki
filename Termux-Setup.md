@@ -27,5 +27,5 @@
 
 - Run
   ```bash
-  xplr
+  ~/.cargo/bin/xplr
   ```
