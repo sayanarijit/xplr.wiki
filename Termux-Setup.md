@@ -18,7 +18,7 @@ Please note that there are a lot of things to improve for fully compatible Termu
 - Setup config and runtime dir
   ```bash
   export XDG_CONFIG_HOME="~/storage/home/$USER/.config"
-  export XDG_RUNTIME_DIR="~/run/user/$USER"
+  export XDG_RUNTIME_DIR="~/storage/run/user/$USER"
 
   mkdir -p "$XDG_CONFIG_HOME" "$XDG_RUNTIME_DIR"
   ```
