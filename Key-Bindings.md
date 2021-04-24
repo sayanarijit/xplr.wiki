@@ -49,7 +49,7 @@ Example:
 ### default
 
  key             | remaps                    | action
- --------------- | ------------------------- |------
+ --------------- | ------------------------- | ------
  .               |                           | show hidden
  :               |                           | action
  ?               |                           | global help menu
@@ -80,7 +80,7 @@ Example:
 ### number
 
  key             | remaps                    | action
- --------------- | ------------------------- |------
+ --------------- | ------------------------- | ------
  backspace       |                           | remove last character
  ctrl-c          |                           | terminate
  ctrl-u          |                           | remove line
@@ -90,12 +90,12 @@ Example:
  up              | k                         | to up
  [0-9]           |                           | input
 
-
 ### go to
 
  key             | remaps                    | action
- --------------- | ------------------------- |------
+ --------------- | ------------------------- | ------
  ctrl-c          |                           | terminate
+ f               |                           | follow symlink
  g               |                           | top
  x               |                           | open in gui
 
@@ -103,7 +103,7 @@ Example:
 ### search
 
  key             | remaps                    | action
- --------------- | ------------------------- |------
+ --------------- | ------------------------- | ------
  backspace       |                           | remove last character
  ctrl-c          |                           | terminate
  ctrl-u          |                           | remove line
@@ -119,16 +119,15 @@ Example:
 ### selection ops
 
  key             | remaps                    | action
- --------------- | ------------------------- |------
+ --------------- | ------------------------- | ------
  c               |                           | copy here
  ctrl-c          |                           | terminate
  m               |                           | move here
 
-
 ### action to
 
  key             | remaps                    | action
- --------------- | ------------------------- |------
+ --------------- | ------------------------- | ------
  !               |                           | shell
  c               |                           | create
  ctrl-c          |                           | terminate
@@ -141,7 +140,7 @@ Example:
 ### create
 
  key             | remaps                    | action
- --------------- | ------------------------- |------
+ --------------- | ------------------------- | ------
  ctrl-c          |                           | terminate
  d               |                           | create directory
  esc             |                           | cancel
@@ -151,7 +150,7 @@ Example:
 ### create file
 
  key             | remaps                    | action
- --------------- | ------------------------- |------
+ --------------- | ------------------------- | ------
  backspace       |                           | remove last character
  ctrl-c          |                           | terminate
  ctrl-u          |                           | remove line
@@ -159,11 +158,10 @@ Example:
  enter           |                           | create file
  esc             |                           | cancel
 
-
 ### create directory
 
  key             | remaps                    | action
- --------------- | ------------------------- |------
+ --------------- | ------------------------- | ------
  backspace       |                           | remove last character
  ctrl-c          |                           | terminate
  ctrl-u          |                           | remove line
@@ -175,7 +173,7 @@ Example:
 ### rename
 
  key             | remaps                    | action
- --------------- | ------------------------- |------
+ --------------- | ------------------------- | ------
  backspace       |                           | remove last character
  ctrl-c          |                           | terminate
  ctrl-u          |                           | remove line
@@ -187,16 +185,15 @@ Example:
 ### delete
 
  key             | remaps                    | action
- --------------- | ------------------------- |------
+ --------------- | ------------------------- | ------
  D               |                           | force delete
  ctrl-c          |                           | terminate
  d               |                           | delete
 
-
 ### sort
 
  key             | remaps                    | action
- --------------- | ------------------------- |------
+ --------------- | ------------------------- | ------
  !               |                           | reverse sorters
  E               |                           | by canonical extension reverse
  M               |                           | by canonical mime essence reverse
@@ -217,7 +214,7 @@ Example:
 ### filter
 
  key             | remaps                    | action
- --------------- | ------------------------- |------
+ --------------- | ------------------------- | ------
  R               |                           | relative does not contain
  backspace       |                           | remove last filter
  ctrl-c          |                           | terminate
@@ -229,7 +226,7 @@ Example:
 ### relative path does contain
 
  key             | remaps                    | action
- --------------- | ------------------------- |------
+ --------------- | ------------------------- | ------
  backspace       |                           | remove last character
  ctrl-c          |                           | terminate
  ctrl-u          |                           | remove line
@@ -241,7 +238,7 @@ Example:
 ### relative path does not contain
 
  key             | remaps                    | action
- --------------- | ------------------------- |------
+ --------------- | ------------------------- | ------
  backspace       |                           | remove last character
  ctrl-c          |                           | terminate
  ctrl-u          |                           | remove line
