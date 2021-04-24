@@ -34,7 +34,7 @@ Note that until we're `v1`, we'll be using the `{minor}` version number as `{maj
 
 ### Instructions
 
-##### [v0.5.0](https://github.com/sayanarijit/xplr/releases/tag/v0.5.0) -> [v0.5.6](https://github.com/sayanarijit/xplr/releases/tag/v0.5.6)
+##### [v0.5.0](https://github.com/sayanarijit/xplr/releases/tag/v0.5.0) -> [v0.5.7](https://github.com/sayanarijit/xplr/releases/tag/v0.5.7)
 
 - Just update the `version` in your config file.
 
