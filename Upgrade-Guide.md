@@ -32,7 +32,9 @@ e.g.
 
 ### Instructions
 
-##### [v0.4.3](https://github.com/sayanarijit/xplr/releases/tag/v0.4.3) -> [v0.5.4](https://github.com/sayanarijit/xplr/releases/tag/v0.5.4)
+##### [v0.5.0](https://github.com/sayanarijit/xplr/releases/tag/v0.5.0) -> [v0.5.6](https://github.com/sayanarijit/xplr/releases/tag/v0.5.6)
+
+##### [v0.4.3](https://github.com/sayanarijit/xplr/releases/tag/v0.4.3) -> [v0.5.0](https://github.com/sayanarijit/xplr/releases/tag/v0.5.0)
 
 If you haven't have any changes in the config file, you should be fine just updating the version number.
 
@@ -49,6 +51,7 @@ Else do the following
 <sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
 
 ##### [v0.4.2](https://github.com/sayanarijit/xplr/releases/tag/v0.4.2) -> [v0.4.3](https://github.com/sayanarijit/xplr/releases/tag/v0.4.3)
+
 
 If you have customized `general.table.row.cols`, you might want to [update it](https://github.com/sayanarijit/xplr/blob/af1cda5762/src/config.yml#L46-L48) to use the [new variables](https://github.com/sayanarijit/xplr/wiki/UI) with better symlink support.
 
