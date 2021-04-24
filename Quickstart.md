@@ -23,6 +23,8 @@ Basic setup
 
    - **[Standalone binaries](https://github.com/sayanarijit/xplr/releases)** for Linux and macOS are also available.
 
+   - Termux users follow **[Termux setup](https://github.com/sayanarijit/xplr/wiki/Termux-Setup)**.
+
 
 2. Create the customizable config file
 
