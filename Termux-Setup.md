@@ -29,3 +29,5 @@
   ```bash
   ~/.cargo/bin/xplr
   ```
+
+#### Back to: [Quickstart](https://github.com/sayanarijit/xplr/wiki/Quickstart)
