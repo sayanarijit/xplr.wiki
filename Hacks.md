@@ -418,6 +418,15 @@ modes:
         default:
           messages:
             - SwitchMode: default
+
+  builtin:
+    default:
+      key_bindings:
+        on_key:
+          P:
+            help: paste.rs
+            messages:
+              - SwitchMode: paste.rs
 ```
 </details>
 
