@@ -19,8 +19,8 @@
 
 - Setup config and runtime dir
   ```bash
-  export XDG_CONFIG_HOME="~/storage/.config"
-  export XDG_RUNTIME_DIR="~/storage/run"
+  export XDG_CONFIG_HOME="$PWD/storage/.config"
+  export XDG_RUNTIME_DIR="$PWD/storage/run"
 
   mkdir -p "$XDG_CONFIG_HOME" "$XDG_RUNTIME_DIR"
   ```
