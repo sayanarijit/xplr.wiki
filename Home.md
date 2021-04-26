@@ -16,3 +16,5 @@ Table of content
 - ### [Upgrade Guide](https://github.com/sayanarijit/xplr/wiki/Upgrade-Guide)
 
 - ### [Alternatives](https://github.com/sayanarijit/xplr/wiki/Alternatives)
+
+- ### [Community](https://github.com/sayanarijit/xplr/wiki/Community)
