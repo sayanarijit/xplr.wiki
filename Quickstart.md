@@ -60,7 +60,7 @@ vim $(xplr)
 cp -var $(xplr) "$(xplr)/"
 
 # Search and move file(s)
-mv $(fzf) "$(xplr)/"
+mv -v $(fzf) "$(xplr)/"
 ```
 
 #### Next: [Explore the features](https://github.com/sayanarijit/xplr/wiki/Features)
