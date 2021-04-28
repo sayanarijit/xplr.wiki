@@ -38,7 +38,7 @@ Note that until we're `v1`, we'll be using the `{minor}` version number as `{maj
 
 - Just update the `version` in your config file.
 - For versions >= `v0.5.8`, you can set `$OPENER` env var to declare a global GUI file opener (to open files using keys `gx`).
-- You might also want to update other mappings to handle files with names starting with `-` (hiphen). For example, instead of `rm ${filename}` use `rm -- ${filename}`.
+- You might also want to update other mappings to handle files with names starting with `-` (hiphen). For example, instead of `rm ${filename}` use `rm -- ${filename}`. Same goes for `cp`, `mv`, `cat`, `touch` etc.
 
 <sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
 
