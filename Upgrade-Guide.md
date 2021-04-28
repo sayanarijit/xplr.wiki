@@ -34,10 +34,11 @@ Note that until we're `v1`, we'll be using the `{minor}` version number as `{maj
 
 ### Instructions
 
-##### [v0.5.0](https://github.com/sayanarijit/xplr/releases/tag/v0.5.0) -> [v0.5.8](https://github.com/sayanarijit/xplr/releases/tag/v0.5.8)
+##### [v0.5.0](https://github.com/sayanarijit/xplr/releases/tag/v0.5.0) -> [v0.5.9](https://github.com/sayanarijit/xplr/releases/tag/v0.5.9)
 
 - Just update the `version` in your config file.
 - For versions >= `v0.5.8`, you can set `$OPENER` env var to declare a global GUI file opener (to open files using keys `gx`).
+- You might also want to update other mappings to handle files with names starting with `-` (hiphen). For example, instead of `rm ${filename}` use `rm -- ${filename}`.
 
 <sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
 
