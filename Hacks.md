@@ -39,9 +39,36 @@ modes:
 ```
 </details>
 
+### Spawn multiple sessions in different windows
+
+Spawn multiple `xplr` sessions in dirrefent windows.
+Works perfectly with [this hack](#copy--paste-using-system-clipboard).
+
+- Author: [@sayanarijit](https://github.com/sayanarijit)
+- Requires: [alacritty](https://github.com/alacritty/alacritty)
+- Tested on: Linux
+
+<details>
+<summary>Expand for code</summary>
+
+```yaml
+modes:
+  builtin:
+    default:
+      key_bindings:
+        on_key:
+          ctrl-n:
+            help: new session
+            messages:
+              - BashExecSilently: |
+                  alacritty --command xplr &
+```
+</details>
+
 ### Copy & paste using system clipboard
 
 Copy the selected or focused file to the system clipboard using `yy` and paste using `p`.
+Works perfectly with [this hack](#spawn-multiple-sessions-in-different-windows).
 
 [![copy.gif](https://s3.gifyu.com/images/copy.gif)](https://gifyu.com/image/tBwL)
 
