@@ -18,3 +18,5 @@ Table of content
 - ### [Alternatives](https://github.com/sayanarijit/xplr/wiki/Alternatives)
 
 - ### [Community](https://github.com/sayanarijit/xplr/wiki/Community)
+
+- ### [Contribute](https://github.com/sayanarijit/xplr/wiki/Contribute)
