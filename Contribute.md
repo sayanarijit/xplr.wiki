@@ -10,11 +10,12 @@ You can contribute to this project in the following ways
   - **Repository maintainers:** You can save the users from the pain of managing [`xplr`][xplr] in their system manually.
   - **Code Reviewers:** Teach me your ways of code.
   - **Designers:** You can contribute an awesome logo, stickers and blog post worthy pictures.
-  - **Bloggers, YouTubers & broadcasters:** You can help spread the word.
+  - **Bloggers, YouTubers & broadcasters:** You can help spread the word. 
 
 - Contribute by donating
   - You can [fuel me with coins of encouragement](https://opencollective.com/xplr).
 
+For further queries or concern related to `xplr`, [just ask us](https://github.com/sayanarijit/xplr/wiki/Community).
 
 ### Backers
 <a href="https://opencollective.com/xplr#backer"><img src="https://opencollective.com/xplr/tiers/backer.svg?width=890" /></a>
