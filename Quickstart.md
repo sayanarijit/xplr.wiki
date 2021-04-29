@@ -57,10 +57,10 @@ alias xcd='cd "$(xplr)/"'
 vim $(xplr)
 
 # Copy file(s)
-cp -var $(xplr) "$(xplr)/"
+cp -var $(xplr) "$(xplr)"
 
 # Search and move file(s)
-mv -v $(fzf) "$(xplr)/"
+mv -v $(fzf) "$(xplr)"
 ```
 
 #### Next: [Explore the features](https://github.com/sayanarijit/xplr/wiki/Features)
