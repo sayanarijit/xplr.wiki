@@ -44,6 +44,8 @@ modes:
 Spawn multiple `xplr` sessions in dirrefent windows.
 Works perfectly with [this hack](#copy--paste-using-system-clipboard).
 
+[![xplr-sessions.gif](https://s3.gifyu.com/images/xplr-sessions.gif)](https://gifyu.com/image/tBdW)
+
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [alacritty](https://github.com/alacritty/alacritty)
 - Tested on: Linux
