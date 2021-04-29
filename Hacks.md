@@ -43,7 +43,7 @@ modes:
 
 Copy the selected or focused file to the system clipboard using `yy` and paste using `p`.
 
-[![xplr-clip00cacd26b550899a.gif](https://s4.gifyu.com/images/xplr-clip00cacd26b550899a.gif)](https://gifyu.com/image/rPrM)
+[![copy.gif](https://s3.gifyu.com/images/copy.gif)](https://gifyu.com/image/tBwL)
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [xclip](https://github.com/astrand/xclip)
