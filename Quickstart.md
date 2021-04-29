@@ -51,7 +51,7 @@ Some example usage
 alias x="xplr"
 
 # Change directory
-alias xcd='cd $(xplr)/'
+alias xcd='cd "$(xplr)/"'
 
 # Edit file(s)
 vim $(xplr)
