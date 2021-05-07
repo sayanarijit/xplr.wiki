@@ -143,6 +143,7 @@ i.e. `focus_ui` will inherit properties from `selection_ui` and overwrite them, 
   - [vim-devicons](https://github.com/ryanoasis/vim-devicons/blob/master/plugin/webdevicons.vim)
   - [nvim-web-devicons](https://github.com/kyazdani42/nvim-web-devicons/blob/master/lua/nvim-web-devicons.lua)
   - [lsd icons](https://github.com/Peltoche/lsd/blob/master/src/icon.rs)
+  - [starship prompt](https://github.com/starship/starship/blob/master/docs/config/README.md)
 - Get more Unicode characters from
   - [Unicode Character Table](https://unicode-table.com)
 
