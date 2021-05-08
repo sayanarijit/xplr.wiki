@@ -42,6 +42,8 @@ If you haven't made any changes in the config file, you should be fine just upda
 - Rename `percentage: 10` to `Percentage: 10`, `ratio: 1` to `Ratio: 1` and so on.
 - You might want to free up or remap the `ctrl-w` key binding in `default` mode to enable layout switching.
 
+Optionally, [checkout this new theme](https://github.com/sayanarijit/xplr/wiki/Themes#material-landscape) to learn more about what's new.
+
 <sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
 
 ##### [v0.5.0](https://github.com/sayanarijit/xplr/releases/tag/v0.5.0) -> [v0.5.13](https://github.com/sayanarijit/xplr/releases/tag/v0.5.13)
