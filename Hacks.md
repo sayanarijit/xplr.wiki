@@ -556,7 +556,6 @@ modes:
               - BashExec: |
                   f2 -u
                   read -p '[press enter to continue]'
-
           U:
             help: undo
             messages:
