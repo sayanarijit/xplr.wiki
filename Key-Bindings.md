@@ -274,10 +274,10 @@ modes:
                   elif [ -f "$PTH" ]; then
                     echo "FocusPath: ${PWD:?}/${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
                   fi
-              - SwitchMode: default
+              - SwitchModeBuiltin: default
         default:
           messages:
-            - SwitchMode: default
+            - SwitchModeBuiltin: default
 ```
 As you can see, the key `F` in mode `fzxplr` (the name can be anything) executes a script in `bash`.
 `BashExec`, `SwitchMode`, `ChangeDirectory` and `FocusPath` are [messages][messages], `$XPLR_PIPE_DIRECTORY_NODES_OUT` and `$XPLR_PIPE_MSG_IN` are  [environment variables][environment variables] exported by [`xplr`][xplr] before running the command.
@@ -293,7 +293,7 @@ modes:
           F:
             help: fzf mode
             messages:
-              - SwitchMode: fzxplr
+              - SwitchModeCustom: fzxplr
 ```
 
 Now let's try out the new [`xplr`][xplr]-[`fzf`][fzf] integration.
