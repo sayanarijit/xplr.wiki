@@ -13,7 +13,7 @@ You can contribute to this project in the following ways
   - **Bloggers, YouTubers & broadcasters:** You can help spread the word. 
 
 - Contribute by donating
-  - You can [fuel me with coins of encouragement](https://opencollective.com/xplr).
+  - You can [fuel me with coins of encouragement](https://opencollective.com/xplr) or [buy me a coffee](https://ko-fi.com/sayanarijit).
 
 For further queries or concern related to `xplr`, [just ask us](https://github.com/sayanarijit/xplr/wiki/Community).
 
