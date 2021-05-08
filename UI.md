@@ -56,33 +56,11 @@ But you can tweak it according to your satisfaction.
   [See this](https://docs.rs/tui/0.14.0/tui/style/enum.Color.html).
 
 * You can tweak the text style for e.g. **bold**, *italic* ***bold and italic***  using different combinations of the `add_modifier` and `sub_modifier` fields.
-  Example values:
-
-  **bold**:
+  Example:
 
   ```yaml
-  add_modifier:
-    bits: 1
-  sub_modifier:
-    bits: 0
-  ```
-
-  <u>underlined</u>:
-
-  ```yaml
-  add_modifier:
-    bits: 10
-  sub_modifier:
-    bits: 0
-  ```
-
-  *italic with inverted colors*
-
-  ```yaml
-  add_modifier:
-    bits: 100
-  sub_modifier:
-    bits: 0
+  add_modifiers: [Bold, Italic]
+  sub_modifier: [Reversed]
   ```
 
 * You can set the icons and style of each table row based on the node type (e.g. `directoty`, `file`, `symlink`), mime essence (e.g. `text/plain`), extension (e.g. `md`, `rs`), or the special file names (e.g. `Makefile`, `Pipfile`).
