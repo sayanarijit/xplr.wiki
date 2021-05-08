@@ -34,6 +34,14 @@ Note that until we're `v1`, we'll be using the `{minor}` version number as `{maj
 
 ### Instructions
 
+##### [v0.5.0](https://github.com/sayanarijit/xplr/releases/tag/v0.5.0) -> [v0.6.0](https://github.com/sayanarijit/xplr/releases/tag/v0.6.0)
+
+If you haven't have any changes in the config file, you should be fine just updating the version number. Else,
+
+- Rename `add_modifier: {bits: 1}` to `add_modifiers: [Bold]`, `sub_modifier: {bits: 1}` to `sub_modifiers: [Bold]` and so on.
+- Rename `percentage: 10` to `Percentage: 10`, `ratio: 1` to `Ratio: 1` and so on.
+- You might want to free up or remap `ctrl-w` key binding in `default` mode to enable layout switching.
+
 ##### [v0.5.0](https://github.com/sayanarijit/xplr/releases/tag/v0.5.0) -> [v0.5.13](https://github.com/sayanarijit/xplr/releases/tag/v0.5.13)
 
 - Just update the `version` in your config file.
