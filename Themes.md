@@ -151,8 +151,7 @@ layouts:
             - Min: 1
             - Length: 2
         splits:
-          - SortAndFilter:
-              borders: [Top]
+          - SortAndFilter: ~
           - Table: ~
           - InputAndLogs: ~
 node_types:
