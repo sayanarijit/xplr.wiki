@@ -35,7 +35,7 @@ modes:
                   elif [ -f "$PTH" ]; then
                       echo "FocusPath: $PWD/${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
                   fi
-              - SwitchMode: default
+              - SwitchModeBuiltin: default
 ```
 </details>
 
@@ -90,7 +90,7 @@ modes:
           y:
             help: copy
             messages:
-              - SwitchMode: copy
+              - SwitchModeCustom: copy
           p:
             help: paste
             messages:
@@ -106,10 +106,10 @@ modes:
             messages:
               - BashExecSilently: |
                   xclip-copyfile $(cat "${XPLR_PIPE_RESULT_OUT:?}")
-              - SwitchMode: default
+              - SwitchModeBuiltin: default
         default:
           messages:
-            - SwitchMode: default
+            - SwitchModeBuiltin: default
 ```
 </details>
 
@@ -238,7 +238,7 @@ modes:
           Q:
             help: send/receive via QR
             messages:
-              - SwitchMode: qrcp
+              - SwitchModeCustom: qrcp
   custom:
     qrcp:
       name: qrcp
@@ -249,16 +249,16 @@ modes:
             messages:
               - BashExec: |
                   qrcp send --keep-alive -- $(cat "${XPLR_PIPE_RESULT_OUT:?}")
-              - SwitchMode: default
+              - SwitchModeBuiltin: default
           r:
             help: receive
             messages:
               - BashExec: |
                   qrcp receive --keep-alive
-              - SwitchMode: default
+              - SwitchModeBuiltin: default
         default:
           messages:
-            - SwitchMode: default
+            - SwitchModeBuiltin: default
 
 ```
 </details>
@@ -411,7 +411,7 @@ modes:
                   curl --data-binary "@${PTH:?}" "https://paste.rs" | tee -a "${DEST:?}"
                   echo
                   read -p "[enter to continue]"
-              - SwitchMode: default
+              - SwitchModeBuiltin: default
           l:
             help: list
             messages:
@@ -419,7 +419,7 @@ modes:
                   cat "${XPLR_SESSION_PATH:?}/paste.rs.list"
                   echo
                   read -p "[enter to continue]"
-              - SwitchMode: default
+              - SwitchModeBuiltin: default
           o:
             help: search and open
             messages:
@@ -430,7 +430,7 @@ modes:
                     OPENER=$(which xdg-open)
                     ${OPENER:-open} "${URL:?}"
                   fi
-              - SwitchMode: default
+              - SwitchModeBuiltin: default
           d:
             help: search and delete
             messages:
@@ -443,10 +443,10 @@ modes:
                     echo
                     read -p "[enter to continue]"
                   fi
-              - SwitchMode: default
+              - SwitchModeBuiltin: default
         default:
           messages:
-            - SwitchMode: default
+            - SwitchModeBuiltin: default
 
   builtin:
     default:
@@ -455,7 +455,7 @@ modes:
           P:
             help: paste.rs
             messages:
-              - SwitchMode: paste.rs
+              - SwitchModeCustom: paste.rs
 ```
 </details>
 
