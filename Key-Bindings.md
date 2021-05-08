@@ -54,13 +54,14 @@ Example:
  :               |                           | action
  ?               |                           | global help menu
  G               |                           | go to bottom
- ctrl-a          | V                         | select all
+ ctrl-a          | V                         | select/unselect all
  ctrl-c          |                           | terminate
  ctrl-f          | /                         | search
  ctrl-i          | tab                       | next visited path
  ctrl-o          |                           | last visited path
  ctrl-r          |                           | refresh screen
  ctrl-u          |                           | clear selection
+ ctrl-w          |                           | switch layout
  d               |                           | delete
  down            | j                         | down
  enter           |                           | quit with result
@@ -113,6 +114,7 @@ Example:
  esc             |                           | cancel
  left            | h                         | back
  right           | l                         | enter
+ tab             |                           | toggle selection
  up              | k                         | up
 
 
@@ -158,6 +160,7 @@ Example:
  enter           |                           | create file
  esc             |                           | cancel
 
+
 ### create directory
 
  key             | remaps                    | action
@@ -168,7 +171,6 @@ Example:
  ctrl-w          |                           | remove last word
  enter           |                           | create directory
  esc             |                           | cancel
-
 
 ### rename
 
@@ -190,6 +192,7 @@ Example:
  ctrl-c          |                           | terminate
  d               |                           | delete
 
+
 ### sort
 
  key             | remaps                    | action
@@ -209,7 +212,6 @@ Example:
  n               |                           | by node type
  r               |                           | by relative path
  s               |                           | by size
-
 
 ### filter
 
@@ -245,6 +247,7 @@ Example:
  ctrl-w          |                           | remove last word
  enter           |                           | apply filter
  esc             |                           | cancel
+
 
 
 ## Tutorial: Adding a new mode
