@@ -34,7 +34,15 @@ Note that until we're `v1`, we'll be using the `{minor}` version number as `{maj
 
 ### Instructions
 
-##### [v0.5.0](https://github.com/sayanarijit/xplr/releases/tag/v0.5.0) -> [v0.6.0](https://github.com/sayanarijit/xplr/releases/tag/v0.6.0)
+##### [v0.6.0](https://github.com/sayanarijit/xplr/releases/tag/v0.6.0) -> [v0.7.0](https://github.com/sayanarijit/xplr/releases/tag/v0.7.0)
+
+If you haven't made any changes in the config file, you should be fine just updating the version number. Else,
+
+- You can make the `Table: ...`, `InputAndLogs: ...` layout values null and define the common properties in the `general.panel_ui` instead.
+
+<sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
+
+##### [v0.5.13](https://github.com/sayanarijit/xplr/releases/tag/v0.5.13) -> [v0.6.0](https://github.com/sayanarijit/xplr/releases/tag/v0.6.0)
 
 If you haven't made any changes in the config file, you should be fine just updating the version number. Else,
 
@@ -43,8 +51,6 @@ If you haven't made any changes in the config file, you should be fine just upda
 - You might want to free up or remap the `ctrl-w` key binding in `default` mode to enable layout switching.
 
 Optionally, [checkout this new theme](https://github.com/sayanarijit/xplr/wiki/Themes#material-landscape) to learn more about what's new.
-
-<sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
 
 ##### [v0.5.0](https://github.com/sayanarijit/xplr/releases/tag/v0.5.0) -> [v0.5.13](https://github.com/sayanarijit/xplr/releases/tag/v0.5.13)
 
