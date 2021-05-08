@@ -520,7 +520,7 @@ modes:
 
 ### Organise files (f2)
 
-Get the disk usage of the files under $PWD.
+Get organise the files under $PWD.
 
 <details>
 <summary>Expand for details</summary>
