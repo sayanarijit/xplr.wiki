@@ -10,11 +10,16 @@ To start creating your own  , visit the [fzf integration tutotial][fzf integrati
 
 Overwrite the default search functionality with fuzzy search.
 
+<details>
+<summary>Expand for details</summary>
+
 [![xplr-fzf.gif](https://s4.gifyu.com/images/xplr-fzf.gif)](https://gifyu.com/image/rG21)
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [fzf][fzf], [pistol](https://github.com/doronbehar/pistol)
 - Tested on: Linux
+
+</details>
 
 <details>
 <summary>Expand for code</summary>
@@ -44,11 +49,15 @@ modes:
 Spawn multiple `xplr` sessions in dirrefent windows.
 Works perfectly with [this hack](#copy--paste-using-system-clipboard).
 
+<details>
+<summary>Expand for details</summary>
+
 [![xplr-sessions.gif](https://s3.gifyu.com/images/xplr-sessions.gif)](https://gifyu.com/image/tBdW)
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [alacritty](https://github.com/alacritty/alacritty)
 - Tested on: Linux
+</details>
 
 <details>
 <summary>Expand for code</summary>
@@ -72,11 +81,16 @@ modes:
 Copy the selected or focused file to the system clipboard using `yy` and paste using `p`.
 Works perfectly with [this hack](#spawn-multiple-sessions-in-different-windows).
 
+<details>
+<summary>Expand for details</summary>
+
 [![copy.gif](https://s3.gifyu.com/images/copy.gif)](https://gifyu.com/image/tBwL)
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [xclip](https://github.com/astrand/xclip)
 - Tested on: Linux
+
+</details>
 
 <details>
 <summary>Expand for code</summary>
@@ -118,11 +132,16 @@ modes:
 
 Bookmark files using `m` and fuzzy search bookmarks using backtick.
 
+<details>
+<summary>Expand for details</summary>
+
 [![xplr-bookmark.gif](https://s4.gifyu.com/images/xplr-bookmark.gif)](https://gifyu.com/image/rGSR)
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [fzf][fzf]
 - Tested on: Linux
+
+</details>
 
 <details>
 <summary>Expand for code</summary>
@@ -158,9 +177,14 @@ modes:
 
 Fuzzy search the last visited directories.
 
+<details>
+<summary>Expand for details</summary>
+
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [fzf][fzf]
 - Tested on: Linux
+
+</details>
 
 <details>
 <summary>Expand for code</summary>
@@ -187,11 +211,16 @@ modes:
 
 Batch rename the selected or visible files and directories in $PWD.
 
+<details>
+<summary>Expand for details</summary>
+
 [![xplr-rename.gif](https://s4.gifyu.com/images/xplr-rename.gif)](https://gifyu.com/image/rGbo)
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [mmv](https://github.com/itchyny/mmv)
 - Tested on: Linux
+
+</details>
 
 <details>
 <summary>Expand for code</summary>
@@ -218,6 +247,9 @@ modes:
 
 ### Send/receive files via QR code on LAN
 
+<details>
+<summary>Expand for details</summary>
+
 [![xplr-qr.gif](https://s4.gifyu.com/images/xplr-qr.gif)](https://gifyu.com/image/rGzL)
 
 Share the selected or focused files or receive files in $PWD via QR code on LAN.
@@ -225,6 +257,8 @@ Share the selected or focused files or receive files in $PWD via QR code on LAN.
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [qrcp](https://github.com/claudiodangelis/qrcp)
 - Tested on: Linux
+
+</details>
 
 <details>
 <summary>Expand for code</summary>
@@ -268,11 +302,16 @@ modes:
 
 Serve $PWD using a static web server via LAN.
 
+<details>
+<summary>Expand for details</summary>
+
 ![xplr-serve765d076f20239d9d.gif](https://user-images.githubusercontent.com/11632726/115191745-7bdf3200-a107-11eb-8a4f-c5aee15e0df6.gif)
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [sfz](https://github.com/weihanglo/sfz), [fzf][fzf]
 - Tested on: Linux
+
+</details>
 
 <details>
 <summary>Expand for code</summary>
@@ -301,11 +340,16 @@ modes:
 
 Get the disk usage of the files under $PWD.
 
+<details>
+<summary>Expand for details</summary>
+
 [![xplr-ncdu.gif](https://s4.gifyu.com/images/xplr-ncdu.gif)](https://gifyu.com/image/rGzo)
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [ncdu](https://github.com/rofl0r/ncdu)
 - Tested on: Linux
+
+</details>
 
 <details>
 <summary>Expand for code</summary>
@@ -329,11 +373,16 @@ modes:
 
 Get the disk usage of the files under $PWD.
 
+<details>
+<summary>Expand for details</summary>
+
 [![xplr-dua.gif](https://s4.gifyu.com/images/xplr-dua.gif)](https://gifyu.com/image/rGze)
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [dua-cli](https://github.com/Byron/dua-cli)
 - Tested on: Linux
+
+</details>
 
 <details>
 <summary>Expand for code</summary>
@@ -357,11 +406,16 @@ modes:
 
 Get the disk usage of the files under $PWD.
 
+<details>
+<summary>Expand for details</summary>
+
 [![xplr-diskonaut.gif](https://s4.gifyu.com/images/xplr-diskonaut.gif)](https://gifyu.com/image/rGMv)
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [diskonaut](https://github.com/imsnif/diskonaut)
 - Tested on: Linux
+
+</details>
 
 <details>
 <summary>Expand for code</summary>
@@ -386,11 +440,16 @@ modes:
 
 Paste files to [paste.rs](https://paste.rs), open and delete using fuzzy search.
 
+<details>
+<summary>Expand for details</summary>
+
 [![xplr-paste-rs.gif](https://s4.gifyu.com/images/xplr-paste-rs.gif)](https://gifyu.com/image/t3t8)
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [fzf][fzf], [sd](https://github.com/chmln/sd), [curl](https://github.com/curl/curl)
 - Tested on: Linux
+
+</details>
 
 <details>
 <summary>Expand for code</summary>
@@ -463,11 +522,16 @@ modes:
 
 Get the disk usage of the files under $PWD.
 
+<details>
+<summary>Expand for details</summary>
+
 [![xplr-f2.gif](https://s3.gifyu.com/images/xplr-f2.gif)](https://gifyu.com/image/56oW)
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [f2](https://github.com/ayoisaiah/f2)
 - Tested on: Linux
+
+</details>
 
 <details>
 <summary>Expand for code</summary>
