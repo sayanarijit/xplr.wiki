@@ -42,14 +42,14 @@ If you haven't made any changes in the config file, you should be fine just upda
 - Rename `percentage: 10` to `Percentage: 10`, `ratio: 1` to `Ratio: 1` and so on.
 - You might want to free up or remap the `ctrl-w` key binding in `default` mode to enable layout switching.
 
+<sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
+
 ##### [v0.5.0](https://github.com/sayanarijit/xplr/releases/tag/v0.5.0) -> [v0.5.13](https://github.com/sayanarijit/xplr/releases/tag/v0.5.13)
 
 - Just update the `version` in your config file.
 - For versions >= `v0.5.8`, you can set `$OPENER` env var to declare a global GUI file opener (to open files using keys `gx`).
 - You might also want to update other mappings to handle files with names starting with `-` (hiphen). For example, instead of `rm ${filename}` use `rm -- ${filename}`. Same goes for `cp`, `mv`, `cat`, `touch` etc.
 - For version >= `v0.5.13`, you might want to use the more specific `SwitchModeBuiltin` and `SwitchModeCustom` messages instead of the general `SwitchMode` message.
-
-<sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
 
 ##### [v0.4.3](https://github.com/sayanarijit/xplr/releases/tag/v0.4.3) -> [v0.5.0](https://github.com/sayanarijit/xplr/releases/tag/v0.5.0)
 
