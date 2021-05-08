@@ -520,7 +520,7 @@ modes:
 
 ### Organise files (f2)
 
-Get organise the files under $PWD.
+Organise the files under $PWD.
 
 <details>
 <summary>Expand for details</summary>
