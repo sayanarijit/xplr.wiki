@@ -55,7 +55,7 @@ But you can tweak it according to your satisfaction.
 * You can set the colors by tweaking the `fg` and `bg` fields.
   Example values are: `Red`, `Green`, `Blue`, `Rgb: [100, 100, 100]`, `Indexed: 10` etc.
   [See this](https://docs.rs/tui/0.14.0/tui/style/enum.Color.html).
-  You can also tweak the text style for e.g. **bold**, *italic* ***bold and italic***  using different combinations of the `add_modifiers` and `sub_modifiers` fields. [See this](https://docs.rs/tui/0.14.0/tui/style/struct.Modifier.html).
+  You can also tweak the text style for e.g. **bold**, *italic* ***bold and italic***  using different combinations of the `add_modifiers` and `sub_modifiers` fields. [See this](https://docs.rs/xplr/latest/xplr/ui/enum.Modifier.html).
 
   Example:
 
