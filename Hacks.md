@@ -210,7 +210,7 @@ modes:
                   SELECTION=$(cat "${XPLR_PIPE_SELECTION_OUT:?}")
                   NODES=${SELECTION:-$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}")}
                   if [ "$NODES" ]; then
-                    echo -e "$NODES" | pipe-rename
+                    echo -e "$NODES" | renamer
                     echo ExplorePwdAsync >> "${XPLR_PIPE_MSG_IN:?}"
                   fi
 ```
