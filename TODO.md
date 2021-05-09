@@ -5,7 +5,7 @@
 - [x] logging support.
 - [x] Version compatibility instructions.
 - [ ] Implement CLI arguments.
-- [ ] ~Implement~ Add support for tabs and/or panes (non native).
+- ~Add support for tabs and/or panes (non native)~ [hacked](https://github.com/sayanarijit/xplr/discussions/15)
 - ~Implement bookmarks.~ [hacked](https://github.com/sayanarijit/xplr/wiki/Hacks#bookmark)
 - [x] Add sorting support.
 - [x] Add filter support.
