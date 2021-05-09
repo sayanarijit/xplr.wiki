@@ -40,7 +40,7 @@ key_bindings  | [key bindings](#key-bindings)       | The key bindings for the m
 
 The default key binding is inspired by [`vim`][vim] and slightly overlaps with [`nnn`][nnn], and it's supposed to be customized as per user requirements.
 
-Like [`vim`][vim], [`xplr`][xplr] is a modal file explorer. The default [mode][mode] is called `default`. There are other modes like `number`, `create`, `delete` etc.
+Like [`vim`][vim], [`xplr`][xplr] is a modal file explorer. The default [mode][mode] is called `default`. There are other builtin modes like `number`, `create`, `delete` etc.
 
 When you press `?` in `default` [mode][mode], you can see the list of modes and the key mappings for each mode.
 
