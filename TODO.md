@@ -14,7 +14,7 @@
 - [ ] Offline docs.
 - ~Preview support.~ [hacked](https://github.com/sayanarijit/xplr/wiki/Hacks#fuzzy-search-with-preview)
 - [ ] Support for background services.
-- [ ] Customize UI in run-time.
+- [x] ~Customize~ switch UI in run-time.
 - [ ] More tests and benchmarks.
 - [ ] Measure code coverage.
 - [ ] Improve the [vim plugin](https://github.com/sayanarijit/xplr.vim).
