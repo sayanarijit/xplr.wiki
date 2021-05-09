@@ -116,7 +116,7 @@ i.e. `focus_ui` will inherit properties from `selection_ui` and overwrite them, 
 
 ### Layout
 
-A `layout` is a *named* collection of panels organized in a defined way. A panel can be one of the following
+A `layout` is a *named* collection of panels and panel configurations organized in a defined way. A panel can be one of the following
 
 - Nothing
 - Table
