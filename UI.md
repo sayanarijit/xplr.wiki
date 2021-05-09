@@ -29,7 +29,6 @@ But you can tweak it according to your satisfaction.
   isBeforeFocus | bool
   isAfterFocus  | bool
   tree          | str
-  icon          | str
   prefix        | str
   suffix        | str
   isSelected    | bool
