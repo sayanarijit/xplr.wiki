@@ -38,7 +38,7 @@ Note that until we're `v1`, we'll be using the `{minor}` version number as `{maj
 
 If you have made changes to the config file,
 
-- Rename `Explore` to `ExplorePwd` or `ExplorePwdAsync` or probably `ExploreParentsAsync`.
+- Replace message `Explore` with `ExplorePwd` or `ExplorePwdAsync` or probably `ExploreParentsAsync`.
 - Pipe `$XPLR_PIPE_FOCUS_OUT` has been removed. Use `$XPLR_FOCUS_PATH` env var instead.
 - You might want to review your path escaping logics. For e.g. Use `echo FocusPath: "'"$PWD"'" >> $PIPE` instead of `echo "FocusPath: $PWD" >> $PIPE`.
 
