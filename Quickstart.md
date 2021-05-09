@@ -10,7 +10,7 @@ Basic setup
        <pre>sudo pacman -Syu xplr</pre>
      </details>
 
-   - **Nix(OS)** users can **[install from nixpkgs](https://github.com/NixOS/nixpkgs/blob/master/pkgs/applications/misc/xplr)**
+   - **Nix(OS)** users can **[install from nixpkgs](https://github.com/NixOS/nixpkgs/blob/master/pkgs/applications/misc/xplr)**.
      <details>
        <summary>Instructions</summary>
          <pre>nix-env -f https://github.com/NixOS/nixpkgs/tarball/master -iA xplr</pre>
