@@ -2,8 +2,8 @@ When you upgrade [`xplr`](https://github.com/sayanarijit/xplr), you might see an
 
 ```
 Error: incompatible configuration version in /home/sayanarijit/.config/xplr/config.yml
-                You config version is : v0.2.14
-                Required version is   : v0.2.15
+                You config version is : v0.1.0
+                Required version is   : v0.2.0
                 Visit https://github.com/sayanarijit/xplr/wiki/Upgrade-Guide
 ```
 
