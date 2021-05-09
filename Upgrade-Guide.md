@@ -28,7 +28,7 @@ e.g.
 - `1.0.0` -> `1.x.x`: Only backwards compatible. You can't generally use for e.g. `app-1.0.0` with `config-1.1.0`. But vice versa is fine.
 - `1.0.0` -> `x.x.x`: Not compatible at all.
 
-Note that until we're `v1`, we'll be using the `{minor}` version number as `{major}` the `{patch}` fix number as `{minor}` to determine compatibility.
+Note that until we're `v1`, we'll be using the `{minor}` version number as `{major}`, and the `{patch}` fix number as `{minor}` to determine compatibility.
 
 </details>
 
