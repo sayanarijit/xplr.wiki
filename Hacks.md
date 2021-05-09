@@ -249,7 +249,7 @@ modes:
             help: send
             messages:
               - BashExec: |
-                  cat "${XPLR_PIPE_RESULT_OUT:?}" qrcp send --keep-alive -- $(cat "${XPLR_PIPE_RESULT_OUT:?}")
+                  qrcp send --keep-alive -- $(cat "${XPLR_PIPE_RESULT_OUT:?}")
               - SwitchModeBuiltin: default
           r:
             help: receive
