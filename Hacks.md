@@ -19,11 +19,6 @@ Overwrite the default search functionality with fuzzy search.
 - Requires: [fzf][fzf], [pistol](https://github.com/doronbehar/pistol)
 - Tested on: Linux
 
-</details>
-
-<details>
-<summary>Expand for code</summary>
-
 ```yaml
 modes:
   builtin:
@@ -57,10 +52,6 @@ Works perfectly with [this hack](#copy--paste-using-system-clipboard).
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [alacritty](https://github.com/alacritty/alacritty)
 - Tested on: Linux
-</details>
-
-<details>
-<summary>Expand for code</summary>
 
 ```yaml
 modes:
@@ -89,11 +80,6 @@ Works perfectly with [this hack](#spawn-multiple-sessions-in-different-windows).
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [xclip](https://github.com/astrand/xclip)
 - Tested on: Linux
-
-</details>
-
-<details>
-<summary>Expand for code</summary>
 
 ```yaml
 modes:
@@ -141,11 +127,6 @@ Bookmark files using `m` and fuzzy search bookmarks using backtick.
 - Requires: [fzf][fzf]
 - Tested on: Linux
 
-</details>
-
-<details>
-<summary>Expand for code</summary>
-
 ```yaml
 modes:
   builtin:
@@ -184,11 +165,6 @@ Fuzzy search the last visited directories.
 - Requires: [fzf][fzf]
 - Tested on: Linux
 
-</details>
-
-<details>
-<summary>Expand for code</summary>
-
 ```yaml
 modes:
   builtin:
@@ -219,11 +195,6 @@ Batch rename the selected or visible files and directories in $PWD.
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [mmv](https://github.com/itchyny/mmv)
 - Tested on: Linux
-
-</details>
-
-<details>
-<summary>Expand for code</summary>
 
 ```yaml
 modes:
@@ -257,11 +228,6 @@ Share the selected or focused files or receive files in $PWD via QR code on LAN.
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [qrcp](https://github.com/claudiodangelis/qrcp)
 - Tested on: Linux
-
-</details>
-
-<details>
-<summary>Expand for code</summary>
 
 ```yaml
 modes:
@@ -311,11 +277,6 @@ Serve $PWD using a static web server via LAN.
 - Requires: [sfz](https://github.com/weihanglo/sfz), [fzf][fzf]
 - Tested on: Linux
 
-</details>
-
-<details>
-<summary>Expand for code</summary>
-
 ```yaml
 modes:
   builtin:
@@ -349,11 +310,6 @@ Get the disk usage of the files under $PWD.
 - Requires: [ncdu](https://github.com/rofl0r/ncdu)
 - Tested on: Linux
 
-</details>
-
-<details>
-<summary>Expand for code</summary>
-
 ```yaml
 modes:
   builtin:
@@ -381,11 +337,6 @@ Get the disk usage of the files under $PWD.
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [dua-cli](https://github.com/Byron/dua-cli)
 - Tested on: Linux
-
-</details>
-
-<details>
-<summary>Expand for code</summary>
 
 ```yaml
 modes:
@@ -415,11 +366,6 @@ Get the disk usage of the files under $PWD.
 - Requires: [diskonaut](https://github.com/imsnif/diskonaut)
 - Tested on: Linux
 
-</details>
-
-<details>
-<summary>Expand for code</summary>
-
 ```yaml
 modes:
   builtin:
@@ -448,11 +394,6 @@ Paste files to [paste.rs](https://paste.rs), open and delete using fuzzy search.
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [fzf][fzf], [sd](https://github.com/chmln/sd), [curl](https://github.com/curl/curl)
 - Tested on: Linux
-
-</details>
-
-<details>
-<summary>Expand for code</summary>
 
 ```yaml
 modes:
@@ -518,9 +459,9 @@ modes:
 ```
 </details>
 
-### Organise files (f2)
+### Organize files (f2)
 
-Organise the files under $PWD.
+Organize the files under $PWD.
 
 <details>
 <summary>Expand for details</summary>
@@ -530,11 +471,6 @@ Organise the files under $PWD.
 - Author: [@sayanarijit](https://github.com/sayanarijit)
 - Requires: [f2](https://github.com/ayoisaiah/f2)
 - Tested on: Linux
-
-</details>
-
-<details>
-<summary>Expand for code</summary>
 
 ```yaml
 modes:
