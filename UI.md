@@ -2,7 +2,7 @@ The default [configuration](https://github.com/sayanarijit/xplr/blob/main/src/co
 
 But you can tweak it according to your satisfaction.
 
-* You can customize the builtin and custom [layouts](#layout).
+* You can customize the builtin [layouts](#layout) or define custom ones.
 
 * You can modify the contents of the table using the [Handlebars](https://handlebarsjs.com/) template language.
   For example, by default for each node, the following expression gets evaluated
