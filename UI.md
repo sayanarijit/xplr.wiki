@@ -66,7 +66,7 @@ But you can tweak it according to your satisfaction.
   sub_modifiers: [Reversed]
   ```
 
-* You can set the icons and style of each table row based on the node type (e.g. `directoty`, `file`, `symlink`), mime essence (e.g. `text/plain`), extension (e.g. `md`, `rs`), or the special file names (e.g. `Makefile`, `Pipfile`).
+* You can set the icon and style of each table row based on the node type (e.g. `directoty`, `file`, `symlink`), mime essence (e.g. `text/plain`), extension (e.g. `md`, `rs`), or the special file names (e.g. `Makefile`, `Pipfile`).
 
   Example:
 
