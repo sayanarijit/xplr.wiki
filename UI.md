@@ -2,6 +2,8 @@ The default [configuration](https://github.com/sayanarijit/xplr/blob/main/src/co
 
 But you can tweak it according to your satisfaction.
 
+* You can customize the builtin and custom [layouts](#layout).
+
 * You can modify the contents of the table using the [Handlebars](https://handlebarsjs.com/) template language.
   For example, by default for each node, the following expression gets evaluated
 
@@ -54,10 +56,13 @@ But you can tweak it according to your satisfaction.
   Example values are: `Red`, `Green`, `Blue`, `Rgb: [100, 100, 100]`, `Indexed: 10` etc.
   [See this](https://docs.rs/tui/0.14.0/tui/style/enum.Color.html).
 
-* You can tweak the text style for e.g. **bold**, *italic* ***bold and italic***  using different combinations of the `add_modifier` and `sub_modifier` fields.
+* You can tweak the text style for e.g. **bold**, *italic* ***bold and italic***  using different combinations of the `add_modifiers` and `sub_modifiers` fields. [See this](https://docs.rs/tui/0.14.0/tui/style/struct.Modifier.html).
+
   Example:
 
   ```yaml
+  fg: Red
+  bg: Blue
   add_modifiers: [Bold, Italic]
   sub_modifiers: [Reversed]
   ```
@@ -109,6 +114,23 @@ node_types:
 
 i.e. `focus_ui` will inherit properties from `selection_ui` and overwrite them, `selection_ui` will do the same to `node_type` UI and so on.
 
+
+### Layout
+
+A `layout` is a collection of panels. A panel can be one of the following
+
+- Nothing
+- Table
+- InputAndLogs
+- Selection
+- HelpMenu
+- SortAndFilter
+- Horizontal (split)
+- Vertical (split)
+
+Each panel will take the base UI config from `general.panel_ui` and extend it in the layout config.
+
+`Horizontal` and `Vertical` are special panels that can contain multiple layouts in different splits.
 
 ### Tips
 
