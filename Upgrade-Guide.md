@@ -34,7 +34,11 @@ Note that until we're `v1`, we'll be using the `{minor}` version number as `{maj
 
 ### Instructions
 
-##### [v0.7.2](https://github.com/sayanarijit/xplr/releases/tag/v0.7.2) -> [v0.8.2](https://github.com/sayanarijit/xplr/releases/tag/v0.8.2)
+##### [v0.8.0](https://github.com/sayanarijit/xplr/releases/tag/v0.8.0) -> [v0.8.3](https://github.com/sayanarijit/xplr/releases/tag/v0.8.3)
+
+- Just update the version in yout config file.
+
+##### [v0.7.2](https://github.com/sayanarijit/xplr/releases/tag/v0.7.2) -> [v0.8.0](https://github.com/sayanarijit/xplr/releases/tag/v0.8.0)
 
 If you have made changes to the config file,
 
