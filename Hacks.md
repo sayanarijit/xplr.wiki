@@ -483,7 +483,7 @@ modes:
             help: organize files
             messages:
               - SwitchModeCustom: f2
-   custom:
+  custom:
     f2:
       name: f2
       key_bindings:
