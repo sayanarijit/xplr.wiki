@@ -2,7 +2,7 @@ Basic setup
 -----------
 
 1. Install
-   - **[Standalone binaries](https://github.com/sayanarijit/xplr/releases)** for **Linux** and **macOS** are available.
+   - The latest standalone binaries for **Linux** and **macOS** can be downloaded from the **[releases](https://github.com/sayanarijit/xplr/releases)** page.
 
    - **Arch** users can **[install from the official community repo](https://archlinux.org/packages/community/x86_64/xplr)** (desktop file included).
      <details>
