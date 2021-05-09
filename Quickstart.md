@@ -13,19 +13,19 @@ Basic setup
    - **Nix(OS)** users can **[install from nixpkgs](https://github.com/NixOS/nixpkgs/blob/master/pkgs/applications/misc/xplr)**.
      <details>
        <summary>Instructions</summary>
-         <pre>nix-env -f https://github.com/NixOS/nixpkgs/tarball/master -iA xplr</pre>
+       <pre>nix-env -f https://github.com/NixOS/nixpkgs/tarball/master -iA xplr</pre>
      </details>
 
    - **macOS** users can install from **[MacPorts](https://ports.macports.org/port/xplr/summary)** or **[Homebrew](https://formulae.brew.sh/formula/xplr)**.
      <details>
        <summary>MacPorts instructions</summary>
-         <pre>sudo port selfupdate && sudo port install xplr</pre>
+       <pre>sudo port selfupdate && sudo port install xplr</pre>
      </details>
      <details>
        <summary>Homebrew instructions</summary>
-         <pre>brew install xplr</pre>
-         Or from the HEAD branch
-         <pre>brew install --head xplr</pre>
+       <pre>brew install xplr</pre>
+       Or from the HEAD branch
+       <pre>brew install --head xplr</pre>
      </details>
 
    - **FreeBSD** users can **[install from ports](https://cgit.freebsd.org/ports/plain/misc/xplr/)**.
@@ -41,7 +41,11 @@ Basic setup
        If you are following the STABLE branch, steps are the same, but you need to wait for the next Q-release.
      </details>
 
-   - **Rustaceans** can `cargo install --force xplr`.
+   - **Rustaceans** can install from [crates.io](https://crates.io/crates/xplr).
+     <details>
+       <summary>Instructions</summary>
+       <pre>cargo install --force xplr</pre>
+     </details>
 
    - **Termux** users follow the **[Termux setup](https://github.com/sayanarijit/xplr/wiki/Termux-Setup)** guide.
 
