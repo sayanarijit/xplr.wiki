@@ -41,7 +41,7 @@ Basic setup
        If you are following the STABLE branch, steps are the same, but you need to wait for the next Q-release.
      </details>
 
-   - **Rustaceans** can install from [crates.io](https://crates.io/crates/xplr).
+   - **Rustaceans** can install from **[crates.io](https://crates.io/crates/xplr)**.
      <details>
        <summary>Instructions</summary>
        <pre>cargo install --force xplr</pre>
