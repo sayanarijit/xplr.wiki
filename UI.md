@@ -116,7 +116,7 @@ i.e. `focus_ui` will inherit properties from `selection_ui` and overwrite them, 
 
 ### Layout
 
-A `layout` is a collection of panels organized in a defined way. A panel can be one of the following
+A `layout` is a *named* collection of panels organized in a defined way. A panel can be one of the following
 
 - Nothing
 - Table
@@ -130,6 +130,8 @@ A `layout` is a collection of panels organized in a defined way. A panel can be 
 Each panel will take the base UI config from `general.panel_ui` and extend it in the layout config.
 
 `Horizontal` and `Vertical` are special panels that can contain multiple layouts in different splits.
+
+Builtin layouts are defined in `layouts.builtin`. The default layout is called `default`. You can define custom layouts in `layouts.custom`.
 
 ### Tips
 
