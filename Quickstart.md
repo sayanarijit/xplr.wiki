@@ -60,7 +60,7 @@ Basic setup
    # When the app loads, press `#`
    ```
 
-   Or **[copy from here](https://github.com/sayanarijit/xplr/blob/main/src/config.yml)** (remove what you don't want to customize).
+   Or **[copy from here](https://github.com/sayanarijit/xplr/blob/main/src/config.yml)** and remove what you don't want to customize (except the `version:` field).
 
 3. Run `xplr`.
 
