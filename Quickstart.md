@@ -2,19 +2,35 @@ Basic setup
 -----------
 
 1. Install
-   - Arch users can **[install from the official community repo](https://archlinux.org/packages/community/x86_64/xplr)** (desktop file included).
+   - **[Standalone binaries](https://github.com/sayanarijit/xplr/releases)** for **Linux** and **macOS** are available.
+
+   - **Arch** users can **[install from the official community repo](https://archlinux.org/packages/community/x86_64/xplr)** (desktop file included).
      <details>
        <summary>Instructions</summary>
-       <pre>pacman -S xplr</pre>
+       <pre>sudo pacman -Syu xplr</pre>
      </details>
 
-   - Nix(OS) users can `nix-env -f https://github.com/NixOS/nixpkgs/tarball/master -iA xplr`.
+   - **Nix(OS)** users can **[install from nixpkgs](https://github.com/NixOS/nixpkgs/blob/master/pkgs/applications/misc/xplr)**
+     <details>
+       <summary>Instructions</summary>
+         <pre>nix-env -f https://github.com/NixOS/nixpkgs/tarball/master -iA xplr</pre>
+     </details>
 
-   - macOS users can install from **[macports](https://github.com/sayanarijit/xplr/discussions/24)** or **[homebrew](https://github.com/sayanarijit/xplr/discussions/72#discussion-3324563)**.
+   - **macOS** users can install from **[MacPorts](https://ports.macports.org/port/xplr/summary)** or **[Homebrew](https://formulae.brew.sh/formula/xplr)**.
+     <details>
+       <summary>MacPorts instructions</summary>
+         <pre>sudo port selfupdate && sudo port install xplr</pre>
+     </details>
+     <details>
+       <summary>Homebrew instructions</summary>
+         <pre>brew install xplr</pre>
+         Or from the HEAD branch
+         <pre>brew install --head xplr</pre>
+     </details>
 
-   - FreeBSD users can **[install from ports](https://cgit.freebsd.org/ports/plain/misc/xplr/)**.
+   - **FreeBSD** users can **[install from ports](https://cgit.freebsd.org/ports/plain/misc/xplr/)**.
 
-   - NetBSD users can **[install from pkgsrc](https://pkgsrc.se/sysutils/xplr)**.
+   - **NetBSD** users can **[install from pkgsrc](https://pkgsrc.se/sysutils/xplr)**.
      <details>
        <summary>Instructions</summary>
        If you are following the HEAD branch, install using the following command
@@ -25,11 +41,9 @@ Basic setup
        If you are following the STABLE branch, steps are the same, but you need to wait for the next Q-release.
      </details>
 
-   - Rustaceans can `cargo install --force xplr`.
+   - **Rustaceans** can `cargo install --force xplr`.
 
-   - **[Standalone binaries](https://github.com/sayanarijit/xplr/releases)** for Linux and macOS are also available.
-
-   - Termux users follow the **[Termux setup](https://github.com/sayanarijit/xplr/wiki/Termux-Setup)**.
+   - **Termux** users follow the **[Termux setup](https://github.com/sayanarijit/xplr/wiki/Termux-Setup)** guide.
 
 
 2. Create the customizable config file
