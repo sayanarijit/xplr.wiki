@@ -129,7 +129,7 @@ A `layout` is a *named* collection of panels organized in a defined way. A panel
 
 Each panel will take the base UI config from `general.panel_ui` and extend it in the layout config.
 
-`Horizontal` and `Vertical` are special panels that can contain multiple layouts in different splits.
+`Horizontal` and `Vertical` are special panels that can contain multiple panels in different splits.
 
 Builtin layouts are defined in `layouts.builtin`. The default layout is called `default`. You can define custom layouts in `layouts.custom`.
 
