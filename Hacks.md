@@ -484,7 +484,6 @@ modes:
             messages:
               - SwitchModeCustom: f2
    custom:
-
     f2:
       name: f2
       key_bindings:
