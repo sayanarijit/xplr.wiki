@@ -38,6 +38,8 @@ Note that until we're `v1`, we'll be using the `{minor}` version number as `{maj
 
 - Just update the version in yout config file.
 
+<sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
+
 ##### [v0.7.2](https://github.com/sayanarijit/xplr/releases/tag/v0.7.2) -> [v0.8.0](https://github.com/sayanarijit/xplr/releases/tag/v0.8.0)
 
 If you have made changes to the config file,
@@ -50,8 +52,6 @@ If you have made changes to the config file,
 
 - Just update the `version` in your config file.
 - For version >= `v0.7.1`, you might want to free up or remap the `tab` key in `search` mode to enable easy selection during search.
-
-<sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
 
 ##### [v0.6.0](https://github.com/sayanarijit/xplr/releases/tag/v0.6.0) -> [v0.7.0](https://github.com/sayanarijit/xplr/releases/tag/v0.7.0)
 
