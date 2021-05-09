@@ -479,7 +479,7 @@ modes:
       key_bindings:
         on_key:
           O:
-            help: organise files
+            help: organize files
             messages:
               - SwitchModeCustom: f2
    custom:
