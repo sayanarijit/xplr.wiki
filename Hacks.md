@@ -29,11 +29,11 @@ modes:
             help: search with preview
             messages:
               - BashExec: |
-                  PTH=$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}" | awk -F / '{print $NF}' | fzf --preview "pistol {}")
+                  PTH=$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}" | awk -F / '{print $NF}' | fzf --preview "pistol '{}'")
                   if [ -d "$PTH" ]; then
-                      echo "ChangeDirectory: $PWD/${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
+                      echo ChangeDirectory: "'"$PWD/${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
                   elif [ -f "$PTH" ]; then
-                      echo "FocusPath: $PWD/${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
+                      echo FocusPath: "'"$PWD/${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
                   fi
               - SwitchModeBuiltin: default
 ```
@@ -95,7 +95,8 @@ modes:
             help: paste
             messages:
               - BashExecSilently: |
-                  xclip-pastefile > /dev/null && echo Explore >> "${XPLR_PIPE_MSG_IN:?}"
+                  xclip-pastefile > /dev/null && echo ExplorePwdAsync >> "${XPLR_PIPE_MSG_IN:?}"
+
   custom:
     copy:
       name: copy
@@ -149,7 +150,7 @@ modes:
               - BashExec: |
                   PTH=$(cat "${XPLR_SESSION_PATH:?}/bookmarks" | fzf --no-sort)
                   if [ "$PTH" ]; then
-                    echo "FocusPath: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
+                    echo FocusPath: "'"${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
                   fi
 ```
 </details>
@@ -177,7 +178,7 @@ modes:
               - BashExec: |
                   PTH=$(cat "${XPLR_PIPE_HISTORY_OUT:?}" | sort -u | fzf --no-sort)
                   if [ "$PTH" ]; then
-                    echo "ChangeDirectory: ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
+                    echo ChangeDirectory: "'"${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
                   fi
 ```
 </details>
@@ -193,7 +194,7 @@ Batch rename the selected or visible files and directories in $PWD.
 [![xplr-rename.gif](https://s4.gifyu.com/images/xplr-rename.gif)](https://gifyu.com/image/rGbo)
 
 - Author: [@sayanarijit](https://github.com/sayanarijit)
-- Requires: [mmv](https://github.com/itchyny/mmv)
+- Requires: [pipe-rename](https://github.com/marcusbuffett/pipe-rename)
 - Tested on: Linux
 
 ```yaml
@@ -209,8 +210,8 @@ modes:
                   SELECTION=$(cat "${XPLR_PIPE_SELECTION_OUT:?}")
                   NODES=${SELECTION:-$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}")}
                   if [ "$NODES" ]; then
-                    mmv -- $NODES
-                    echo Explore >> "${XPLR_PIPE_MSG_IN:?}"
+                    echo -e "$NODES" | pipe-rename
+                    echo ExplorePwdAsync >> "${XPLR_PIPE_MSG_IN:?}"
                   fi
 ```
 </details>
@@ -248,7 +249,7 @@ modes:
             help: send
             messages:
               - BashExec: |
-                  qrcp send --keep-alive -- $(cat "${XPLR_PIPE_RESULT_OUT:?}")
+                  cat "${XPLR_PIPE_RESULT_OUT:?}" qrcp send --keep-alive -- $(cat "${XPLR_PIPE_RESULT_OUT:?}")
               - SwitchModeBuiltin: default
           r:
             help: receive
@@ -292,7 +293,7 @@ modes:
                   read -p "Port (default 5000): " PORT
                   echo
                   sfz --all --cors --no-ignore --bind ${IP:?} --port ${PORT:-5000} . &
-                  sleep 1 && read -p '[press enter to continue]'
+                  sleep 1 && read -p '[press enter to exit]'
                   kill -9 %1
 ```
 </details>
@@ -406,7 +407,7 @@ modes:
             help: paste
             messages:
               - BashExec: |
-                  PTH="$(basename ${XPLR_FOCUS_PATH:?})"
+                  PTH=$(basename "${XPLR_FOCUS_PATH:?}")
                   DEST="${XPLR_SESSION_PATH:?}/paste.rs.list"
                   curl --data-binary "@${PTH:?}" "https://paste.rs" | tee -a "${DEST:?}"
                   echo
@@ -425,7 +426,7 @@ modes:
             messages:
               - BashExec: |
                   DEST="${XPLR_SESSION_PATH:?}/paste.rs.list"
-                  URL=$(fzf --preview "curl -s {}" < "${DEST:?}")
+                  URL=$(fzf --preview "curl -s '{}'" < "${DEST:?}")
                   if [ "$URL" ]; then
                     OPENER=$(which xdg-open)
                     ${OPENER:-open} "${URL:?}"
@@ -436,7 +437,7 @@ modes:
             messages:
               - BashExec: |
                   DEST="${XPLR_SESSION_PATH:?}/paste.rs.list"
-                  URL=$(fzf --preview "curl -s {}" < "${DEST:?}")
+                  URL=$(fzf --preview "curl -s '{}'" < "${DEST:?}")
                   if [ "$URL" ]; then
                     curl -X DELETE "${URL:?}"
                     sd "${URL:?}\n" "" "${DEST:?}"
@@ -497,31 +498,33 @@ modes:
             messages:
               - BashExecSilently: |
                   f2 -u -x
-              - Explore
+              - ExplorePwdAsync
           b:
             help: dry run org books
             messages:
               - BashExec: |
                   f2 -F -r '{{xt.Title}} by {{xt.Creator}}{{ext}}'
                   read -p '[press enter to continue]'
+              - ExplorePwdAsync
           B:
             help: org books
             messages:
               - BashExecSilently: |
                   f2 -F -r '{{xt.Title}} by {{xt.Creator}}{{ext}}' -x
-              - Explore
+              - ExplorePwdAsync
           m:
             help: dry run org music
             messages:
               - BashExec: |
                   f2 -F -f '(\d+).*' -r '{{id3.artist}}/{{id3.album}}/$1-{{id3.title}}{{ext}}'
                   read -p '[press enter to continue]'
+              - ExplorePwdAsync
           M:
             help: org music
             messages:
               - BashExecSilently: |
                   f2 -F -f '(\d+).*' -r '{{id3.artist}}/{{id3.album}}/$1-{{id3.title}}{{ext}}' -x
-              - Explore
+              - ExplorePwdAsync
           i:
             help: dry run org images
             messages:
@@ -533,7 +536,8 @@ modes:
             messages:
               - BashExecSilently: |
                   f2 -F -r '{{x.dt.YYYY}}/{{x.dt.MMM}}-{{x.dt.DD}}-{{x.dt.YYYY}}_{{x.dt.H}}-{{x.dt.mm}}-{{x.dt.ss}}_{{x.make}}-{{x.model}}{{ext}}' -x
-              - Explore
+              - ExplorePwdAsync
+
         default:
           messages:
             - SwitchModeBuiltin: default
