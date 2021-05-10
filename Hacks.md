@@ -506,7 +506,6 @@ modes:
               - BashExec: |
                   f2 -F -r '{{xt.Title}} by {{xt.Creator}}{{ext}}'
                   read -p '[press enter to continue]'
-              - ExplorePwdAsync
           B:
             help: org books
             messages:
@@ -519,7 +518,6 @@ modes:
               - BashExec: |
                   f2 -F -f '(\d+).*' -r '{{id3.artist}}/{{id3.album}}/$1-{{id3.title}}{{ext}}'
                   read -p '[press enter to continue]'
-              - ExplorePwdAsync
           M:
             help: org music
             messages:
