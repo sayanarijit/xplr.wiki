@@ -53,21 +53,11 @@ Example:
  .               |                           | show hidden
  :               |                           | action
  ?               |                           | global help menu
- D               |                           | disk usage
- F               |                           | search with preview
  G               |                           | go to bottom
- O               |                           | organize files
- P               |                           | paste.rs
- Q               |                           | send/receive via QR
- R               |                           | batch rename
- S               |                           | serve $PWD
- `               |                           | go to bookmark
  ctrl-a          | V                         | select/unselect all
  ctrl-c          |                           | terminate
  ctrl-f          | /                         | search
- ctrl-h          |                           | history
  ctrl-i          | tab                       | next visited path
- ctrl-n          |                           | new session
  ctrl-o          |                           | last visited path
  ctrl-r          |                           | refresh screen
  ctrl-u          |                           | clear selection
@@ -78,17 +68,15 @@ Example:
  f               |                           | filter
  g               |                           | go to
  left            | h                         | back
- m               |                           | bookmark
- p               |                           | paste
  q               |                           | quit
  r               |                           | rename
  right           | l                         | enter
  s               |                           | sort
  space           | v                         | toggle selection
  up              | k                         | up
- y               |                           | copy
  ~               |                           | go home
  [0-9]           |                           | input
+
 
 ### filter
 
@@ -101,7 +89,6 @@ Example:
  ctrl-u          |                           | clear filters
  enter           |                           | done
  r               |                           | relative does contain
-
 
 ### number
 
@@ -128,6 +115,7 @@ Example:
  g               |                           | top
  x               |                           | open in gui
 
+
 ### search
 
  key             | remaps                    | action
@@ -142,7 +130,6 @@ Example:
  right           | l                         | enter
  tab             |                           | toggle selection
  up              | k                         | up
-
 
 ### selection ops
 
@@ -189,7 +176,6 @@ Example:
  enter           |                           | create file
  esc             |                           | cancel
 
-
 ### create directory
 
  key             | remaps                    | action
@@ -222,7 +208,6 @@ Example:
  ctrl-c          |                           | terminate
  d               |                           | delete
  esc             |                           | cancel
-
 
 ### sort
 
@@ -258,6 +243,7 @@ Example:
  enter           |                           | done
  r               |                           | relative does contain
 
+
 ### relative path does contain
 
  key             | remaps                    | action
@@ -292,53 +278,6 @@ Example:
  4               |                           | no help or selection
  ctrl-c          |                           | terminate
  esc             |                           | cancel
-
-
-### paste.rs
-
- key             | remaps                    | action
- --------------- | ------------------------- | ------
- d               |                           | search and delete
- esc             |                           | cancel
- l               |                           | list
- o               |                           | search and open
- p               |                           | paste
-
-
-
-### copy
-
- key             | remaps                    | action
- --------------- | ------------------------- | ------
- esc             |                           | cancel
- y               |                           | copy focused file
-
-
-### f2
-
- key             | remaps                    | action
- --------------- | ------------------------- | ------
- B               |                           | org books
- I               |                           | org images
- M               |                           | org music
- U               |                           | undo
- b               |                           | dry run org books
- esc             |                           | cancel
- i               |                           | dry run org images
- m               |                           | dry run org music
- u               |                           | dry run undo
-
-
-### qrcp
-
- key             | remaps                    | action
- --------------- | ------------------------- | ------
- esc             |                           | cancel
- r               |                           | receive
- s               |                           | send
-
-
-
 
 
 ## Tutorial: Adding a new mode
