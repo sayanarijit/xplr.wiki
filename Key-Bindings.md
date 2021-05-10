@@ -53,11 +53,21 @@ Example:
  .               |                           | show hidden
  :               |                           | action
  ?               |                           | global help menu
+ D               |                           | disk usage
+ F               |                           | search with preview
  G               |                           | go to bottom
+ O               |                           | organize files
+ P               |                           | paste.rs
+ Q               |                           | send/receive via QR
+ R               |                           | batch rename
+ S               |                           | serve $PWD
+ `               |                           | go to bookmark
  ctrl-a          | V                         | select/unselect all
  ctrl-c          |                           | terminate
  ctrl-f          | /                         | search
+ ctrl-h          |                           | history
  ctrl-i          | tab                       | next visited path
+ ctrl-n          |                           | new session
  ctrl-o          |                           | last visited path
  ctrl-r          |                           | refresh screen
  ctrl-u          |                           | clear selection
@@ -68,14 +78,29 @@ Example:
  f               |                           | filter
  g               |                           | go to
  left            | h                         | back
+ m               |                           | bookmark
+ p               |                           | paste
  q               |                           | quit
  r               |                           | rename
  right           | l                         | enter
  s               |                           | sort
  space           | v                         | toggle selection
  up              | k                         | up
+ y               |                           | copy
  ~               |                           | go home
  [0-9]           |                           | input
+
+### filter
+
+ key             | remaps                    | action
+ --------------- | ------------------------- | ------
+ R               |                           | relative does not contain
+ backspace       |                           | remove last filter
+ ctrl-c          |                           | terminate
+ ctrl-r          |                           | reset filters
+ ctrl-u          |                           | clear filters
+ enter           |                           | done
+ r               |                           | relative does contain
 
 
 ### number
@@ -88,18 +113,20 @@ Example:
  ctrl-w          |                           | remove last word
  down            | j                         | to down
  enter           |                           | to index
+ esc             |                           | cancel
  up              | k                         | to up
  [0-9]           |                           | input
+
 
 ### go to
 
  key             | remaps                    | action
  --------------- | ------------------------- | ------
  ctrl-c          |                           | terminate
+ esc             |                           | cancel
  f               |                           | follow symlink
  g               |                           | top
  x               |                           | open in gui
-
 
 ### search
 
@@ -111,7 +138,6 @@ Example:
  ctrl-w          |                           | remove last word
  down            | j                         | down
  enter           |                           | focus
- esc             |                           | cancel
  left            | h                         | back
  right           | l                         | enter
  tab             |                           | toggle selection
@@ -124,7 +150,9 @@ Example:
  --------------- | ------------------------- | ------
  c               |                           | copy here
  ctrl-c          |                           | terminate
+ esc             |                           | cancel
  m               |                           | move here
+
 
 ### action to
 
@@ -134,6 +162,7 @@ Example:
  c               |                           | create
  ctrl-c          |                           | terminate
  e               |                           | open in editor
+ esc             |                           | cancel
  l               |                           | logs
  s               |                           | selection operations
  [0-9]           |                           | go to index
@@ -172,6 +201,7 @@ Example:
  enter           |                           | create directory
  esc             |                           | cancel
 
+
 ### rename
 
  key             | remaps                    | action
@@ -191,6 +221,7 @@ Example:
  D               |                           | force delete
  ctrl-c          |                           | terminate
  d               |                           | delete
+ esc             |                           | cancel
 
 
 ### sort
@@ -208,10 +239,12 @@ Example:
  ctrl-r          |                           | reset sorters
  ctrl-u          |                           | clear sorters
  e               |                           | by canonical extension
+ enter           |                           | done
  m               |                           | by canonical mime essence
  n               |                           | by node type
  r               |                           | by relative path
  s               |                           | by size
+
 
 ### filter
 
@@ -222,8 +255,8 @@ Example:
  ctrl-c          |                           | terminate
  ctrl-r          |                           | reset filters
  ctrl-u          |                           | clear filters
+ enter           |                           | done
  r               |                           | relative does contain
-
 
 ### relative path does contain
 
@@ -247,6 +280,64 @@ Example:
  ctrl-w          |                           | remove last word
  enter           |                           | apply filter
  esc             |                           | cancel
+
+
+### switch layout
+
+ key             | remaps                    | action
+ --------------- | ------------------------- | ------
+ 1               |                           | default
+ 2               |                           | no help menu
+ 3               |                           | no selection panel
+ 4               |                           | no help or selection
+ ctrl-c          |                           | terminate
+ esc             |                           | cancel
+
+
+### paste.rs
+
+ key             | remaps                    | action
+ --------------- | ------------------------- | ------
+ d               |                           | search and delete
+ esc             |                           | cancel
+ l               |                           | list
+ o               |                           | search and open
+ p               |                           | paste
+
+
+
+### copy
+
+ key             | remaps                    | action
+ --------------- | ------------------------- | ------
+ esc             |                           | cancel
+ y               |                           | copy focused file
+
+
+### f2
+
+ key             | remaps                    | action
+ --------------- | ------------------------- | ------
+ B               |                           | org books
+ I               |                           | org images
+ M               |                           | org music
+ U               |                           | undo
+ b               |                           | dry run org books
+ esc             |                           | cancel
+ i               |                           | dry run org images
+ m               |                           | dry run org music
+ u               |                           | dry run undo
+
+
+### qrcp
+
+ key             | remaps                    | action
+ --------------- | ------------------------- | ------
+ esc             |                           | cancel
+ r               |                           | receive
+ s               |                           | send
+
+
 
 
 
