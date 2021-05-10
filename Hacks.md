@@ -41,7 +41,7 @@ modes:
 
 ### Spawn multiple sessions in different windows
 
-Spawn multiple `xplr` sessions in dirrefent windows.
+Spawn multiple `xplr` sessions in different windows.
 Works perfectly with [this hack](#copy--paste-using-system-clipboard).
 
 <details>
