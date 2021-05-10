@@ -8,6 +8,7 @@ but I think we can do better than cloning a repo of difficult-to-port scripts (d
 Some plugin ideas to explore:
 
 - Cross platform, painless support for the [hacks][hacks]
+- wasm support
 - port all [nnn plugins][nnn plugins]
 - Undo - Redo actions
 - preview window
