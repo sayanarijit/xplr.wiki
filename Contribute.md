@@ -1,5 +1,3 @@
-<a href="https://opencollective.com/xplr"><img src="https://opencollective.com/xplr/tiers/badge.svg?width=890" /></a>
-
 If you like [`xplr`][xplr], and want to contribute, that would be really awesome.
 
 You can contribute to this project in the following ways
