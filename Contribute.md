@@ -4,7 +4,7 @@ If you like [`xplr`][xplr], and want to contribute, that would be really awesome
 
 You can contribute to this project in the following ways
 
-- Contribute your time and expertise (first time contributors, read [CONTRIBUTING.md](https://github.com/sayanarijit/xplr/blob/main/CONTRIBUTING.md)).
+- Contribute your time and expertise (read [CONTRIBUTING.md](https://github.com/sayanarijit/xplr/blob/main/CONTRIBUTING.md)).
   - **Developers:** You can help me improve my code, fix things, implement features etc.
   - **Repository maintainers:** You can save the users from the pain of managing [`xplr`][xplr] in their system manually.
   - **Code Reviewers:** Teach me your ways of code.
