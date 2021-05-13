@@ -528,47 +528,36 @@ modes:
               - BashExecSilently: |
                   f2 -u -x
               - ExplorePwdAsync
-              - PopMode
-              - Refresh
           b:
             help: dry run org books
             messages:
               - BashExec: |
                   f2 -F -r '{{xt.Title}} by {{xt.Creator}}{{ext}}'
                   read -p '[press enter to continue]'
-              - PopMode
-              - Refresh
           B:
             help: org books
             messages:
               - BashExecSilently: |
                   f2 -F -r '{{xt.Title}} by {{xt.Creator}}{{ext}}' -x
               - ExplorePwdAsync
-              - PopMode
-              - Refresh
           m:
             help: dry run org music
             messages:
               - BashExec: |
                   f2 -F -f '(\d+).*' -r '{{id3.artist}}/{{id3.album}}/$1-{{id3.title}}{{ext}}'
                   read -p '[press enter to continue]'
-              - PopMode
-              - Refresh
           M:
             help: org music
             messages:
               - BashExecSilently: |
                   f2 -F -f '(\d+).*' -r '{{id3.artist}}/{{id3.album}}/$1-{{id3.title}}{{ext}}' -x
               - ExplorePwdAsync
-              - PopMode
-              - Refresh
           i:
             help: dry run org images
             messages:
               - BashExec: |
                   f2 -F -r '{{x.dt.YYYY}}/{{x.dt.MMM}}-{{x.dt.DD}}-{{x.dt.YYYY}}_{{x.dt.H}}-{{x.dt.mm}}-{{x.dt.ss}}_{{x.make}}-{{x.model}}{{ext}}'
                   read -p '[press enter to continue]'
-              - PopMode
               - Refresh
           I:
             help: org images
@@ -576,8 +565,6 @@ modes:
               - BashExecSilently: |
                   f2 -F -r '{{x.dt.YYYY}}/{{x.dt.MMM}}-{{x.dt.DD}}-{{x.dt.YYYY}}_{{x.dt.H}}-{{x.dt.mm}}-{{x.dt.ss}}_{{x.make}}-{{x.model}}{{ext}}' -x
               - ExplorePwdAsync
-              - PopMode
-              - Refresh
           esc:
             help: cancel
             messages:
