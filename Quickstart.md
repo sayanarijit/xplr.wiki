@@ -4,10 +4,18 @@ Basic setup
 1. Install
    - The latest standalone binaries for **Linux** and **macOS** can be downloaded from the **[releases](https://github.com/sayanarijit/xplr/releases)** page.
 
-   - **Arch Linux** users can **[install from the official community repo](https://archlinux.org/packages/community/x86_64/xplr)** (desktop file included).
+   - **Arch Linux** users can **[install from the official community repo](https://archlinux.org/packages/community/x86_64/xplr)** or from **[AUR](https://aur.archlinux.org/packages/?O=0&SeB=n&K=xplr&outdated=&SB=n&SO=a&PP=50&do_Search=Go)** (desktop file and example included).
      <details>
-       <summary>Instructions</summary>
+       <summary>Using pacman from community repo</summary>
        <pre>sudo pacman -Syu xplr</pre>
+     </details>
+
+     <details>
+       <summary>Using paru/yay/pamac or other AUR helper</summary>
+       <pre><code>
+       paru -S xplr-bin
+       paru -S xplr-git
+       </code></pre>
      </details>
 
    - **Nix(OS)** users can **[install from nixpkgs](https://github.com/NixOS/nixpkgs/blob/master/pkgs/applications/misc/xplr)**.
