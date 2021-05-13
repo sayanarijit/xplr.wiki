@@ -274,8 +274,6 @@ modes:
           esc:
             help: cancel
             messages:
-              - BashExec: |
-                  qrcp receive --keep-alive
               - PopMode
               - Refresh
 ```
