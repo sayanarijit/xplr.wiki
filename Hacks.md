@@ -249,7 +249,6 @@ modes:
           Q:
             help: send/receive via QR
             messages:
-              - PopMode
               - SwitchModeCustom: qrcp
               - Refresh
   custom:
@@ -262,19 +261,16 @@ modes:
             messages:
               - BashExec: |
                   qrcp send --keep-alive -- $(cat "${XPLR_PIPE_RESULT_OUT:?}")
-              - PopMode
               - Refresh
           r:
             help: receive
             messages:
               - BashExec: |
                   qrcp receive --keep-alive
-              - PopMode
               - Refresh
           esc:
             help: cancel
             messages:
-              - PopMode
               - Refresh
 ```
 </details>
