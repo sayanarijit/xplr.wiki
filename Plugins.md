@@ -3,7 +3,7 @@
 But as of now, I'm still figuring out how to implement plugin support.
 
 I like [nnn's approach][nnn plugins] of using [pipes][pipes],
-but I think we can do better than cloning a repo of difficult-to-port scripts (don't "How?" me yet).
+but I think we can do better than cloning a repo of difficult-to-port scripts ([I think I have a guess how](https://github.com/sayanarijit/xplr/discussions/144)).
 
 Some plugin ideas to explore:
 
