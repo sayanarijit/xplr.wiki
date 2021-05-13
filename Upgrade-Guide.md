@@ -40,7 +40,7 @@ Your previous config should mostly work fine. However, in case you are using `Sw
 
 - Introduced new message `PopMode`. You might want to use this message instead of `SwitchMode*` when returning back to the previous mode.
 - After using (the group of) `PopMode` and `SwitchMode*` messages, you are now required to `Refresh` manually to avoid the UI lag.
-- Pressing any invalid key will now lead you the `recover` mode and will protect you from typing further invalid keys. Press `esc` to escape the `recover` mode.
+- Pressing any invalid key will now lead you to the `recover` mode and will protect you from typing further invalid keys. Press `esc` to escape the `recover` mode.
 - Introduced new message `LogWarning: foo`, similar to other `Log*` messages.
 - Creating files and directories has been optimized for batch creation.
 
