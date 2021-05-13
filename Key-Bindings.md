@@ -307,13 +307,15 @@ modes:
                   elif [ -f "$PTH" ]; then
                     echo FocusPath: "'"${PWD:?}/${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
                   fi
-              - SwitchModeBuiltin: default
+              - PopMode
+              - Refresh
         default:
           messages:
-            - SwitchModeBuiltin: default
+            - PopMode
+            - Refresh
 ```
 As you can see, the key `F` in mode `fzxplr` (the name can be anything) executes a script in `bash`.
-`BashExec`, `SwitchModeBuiltin`, `ChangeDirectory` and `FocusPath` are [messages][messages], `$XPLR_PIPE_DIRECTORY_NODES_OUT` and `$XPLR_PIPE_MSG_IN` are  [environment variables][environment variables] exported by [`xplr`][xplr] before running the command.
+`BashExec`,`PopMode`, `Refresh`, `SwitchModeBuiltin`, `ChangeDirectory` and `FocusPath` are [messages][messages], `$XPLR_PIPE_DIRECTORY_NODES_OUT` and `$XPLR_PIPE_MSG_IN` are  [environment variables][environment variables] exported by [`xplr`][xplr] before running the command.
 
 Now that we have our new mode ready, let's add an entry point to this mode via the `default` mode.
 
@@ -327,6 +329,7 @@ modes:
             help: fzf mode
             messages:
               - SwitchModeCustom: fzxplr
+              - Refresh
 ```
 
 Now let's try out the new [`xplr`][xplr]-[`fzf`][fzf] integration.
