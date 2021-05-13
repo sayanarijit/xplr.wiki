@@ -271,6 +271,7 @@ modes:
           esc:
             help: cancel
             messages:
+              - PopMode
               - Refresh
 ```
 </details>
