@@ -13,8 +13,8 @@ Basic setup
      <details>
        <summary>Using paru/yay/pamac or other AUR helper</summary>
        <pre><code>
-       paru -S xplr-bin
-       paru -S xplr-git
+       paru -S xplr-bin  # binary version
+       paru -S xplr-git  # git version
        </code></pre>
      </details>
 
