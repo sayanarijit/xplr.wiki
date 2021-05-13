@@ -35,7 +35,7 @@ modes:
                   elif [ -f "$PTH" ]; then
                       echo FocusPath: "'"$PWD/${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
                   fi
-              - SwitchModeBuiltin: default
+              - Refresh
 ```
 </details>
 
@@ -64,6 +64,7 @@ modes:
             messages:
               - BashExecSilently: |
                   alacritty --command xplr &
+              - Refresh
 ```
 </details>
 
@@ -90,13 +91,15 @@ modes:
           y:
             help: copy
             messages:
+              - PopMode
               - SwitchModeCustom: copy
+              - Refresh
           p:
             help: paste
             messages:
               - BashExecSilently: |
                   xclip-pastefile > /dev/null && echo ExplorePwdAsync >> "${XPLR_PIPE_MSG_IN:?}"
-
+              - Refresh
   custom:
     copy:
       name: copy
@@ -107,10 +110,13 @@ modes:
             messages:
               - BashExecSilently: |
                   xclip-copyfile $(cat "${XPLR_PIPE_RESULT_OUT:?}")
-              - SwitchModeBuiltin: default
-        default:
-          messages:
-            - SwitchModeBuiltin: default
+              - PopMode
+              - Refresh
+          esc:
+            help: cancel
+            messages:
+              - PopMode
+              - Refresh
 ```
 </details>
 
@@ -144,6 +150,7 @@ modes:
                   else
                     echo "LogError: Failed to bookmark ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
                   fi
+              - Refresh
           '`':
             help: go to bookmark
             messages:
@@ -152,6 +159,7 @@ modes:
                   if [ "$PTH" ]; then
                     echo FocusPath: "'"${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
                   fi
+              - Refresh
 ```
 </details>
 
@@ -180,6 +188,7 @@ modes:
                   if [ "$PTH" ]; then
                     echo ChangeDirectory: "'"${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
                   fi
+              - Refresh
 ```
 </details>
 
@@ -213,6 +222,7 @@ modes:
                     echo -e "$NODES" | renamer
                     echo ExplorePwdAsync >> "${XPLR_PIPE_MSG_IN:?}"
                   fi
+              - Refresh
 ```
 </details>
 
@@ -239,7 +249,9 @@ modes:
           Q:
             help: send/receive via QR
             messages:
+              - PopMode
               - SwitchModeCustom: qrcp
+              - Refresh
   custom:
     qrcp:
       name: qrcp
@@ -250,17 +262,22 @@ modes:
             messages:
               - BashExec: |
                   qrcp send --keep-alive -- $(cat "${XPLR_PIPE_RESULT_OUT:?}")
-              - SwitchModeBuiltin: default
+              - PopMode
+              - Refresh
           r:
             help: receive
             messages:
               - BashExec: |
                   qrcp receive --keep-alive
-              - SwitchModeBuiltin: default
-        default:
-          messages:
-            - SwitchModeBuiltin: default
-
+              - PopMode
+              - Refresh
+          esc:
+            help: cancel
+            messages:
+              - BashExec: |
+                  qrcp receive --keep-alive
+              - PopMode
+              - Refresh
 ```
 </details>
 
@@ -295,6 +312,7 @@ modes:
                   sfz --all --cors --no-ignore --bind ${IP:?} --port ${PORT:-5000} . &
                   sleep 1 && read -p '[press enter to exit]'
                   kill -9 %1
+              - Refresh
 ```
 </details>
 
@@ -323,6 +341,7 @@ modes:
               - BashExec: |
                   ncdu
               - ClearScreen
+              - Refresh
 ```
 </details>
 
@@ -351,6 +370,7 @@ modes:
               - BashExec: |
                   dua i
               - ClearScreen
+              - Refresh
 ```
 </details>
 
@@ -379,6 +399,7 @@ modes:
               - BashExec: |
                   diskonaut
               - ClearScreen
+              - Refresh
 ```
 </details>
 
@@ -412,7 +433,8 @@ modes:
                   curl --data-binary "@${PTH:?}" "https://paste.rs" | tee -a "${DEST:?}"
                   echo
                   read -p "[enter to continue]"
-              - SwitchModeBuiltin: default
+              - PopMode
+              - Refresh
           l:
             help: list
             messages:
@@ -420,7 +442,8 @@ modes:
                   cat "${XPLR_SESSION_PATH:?}/paste.rs.list"
                   echo
                   read -p "[enter to continue]"
-              - SwitchModeBuiltin: default
+              - PopMode
+              - Refresh
           o:
             help: search and open
             messages:
@@ -431,7 +454,8 @@ modes:
                     OPENER=$(which xdg-open)
                     ${OPENER:-open} "${URL:?}"
                   fi
-              - SwitchModeBuiltin: default
+              - PopMode
+              - Refresh
           d:
             help: search and delete
             messages:
@@ -444,10 +468,13 @@ modes:
                     echo
                     read -p "[enter to continue]"
                   fi
-              - SwitchModeBuiltin: default
-        default:
-          messages:
-            - SwitchModeBuiltin: default
+              - PopMode
+              - Refresh
+          esc:
+            help: cancel
+            messages:
+              - PopMode
+              - Refresh
 
   builtin:
     default:
@@ -456,7 +483,9 @@ modes:
           P:
             help: paste.rs
             messages:
+              - PopMode
               - SwitchModeCustom: paste.rs
+              - Refresh
 ```
 </details>
 
@@ -482,7 +511,9 @@ modes:
           O:
             help: organize files
             messages:
+              - PopMode
               - SwitchModeCustom: f2
+              - Refresh
   custom:
     f2:
       name: f2
@@ -494,52 +525,69 @@ modes:
               - BashExec: |
                   f2 -u
                   read -p '[press enter to continue]'
+              - PopMode
+              - Refresh
           U:
             help: undo
             messages:
               - BashExecSilently: |
                   f2 -u -x
               - ExplorePwdAsync
+              - PopMode
+              - Refresh
           b:
             help: dry run org books
             messages:
               - BashExec: |
                   f2 -F -r '{{xt.Title}} by {{xt.Creator}}{{ext}}'
                   read -p '[press enter to continue]'
+              - PopMode
+              - Refresh
           B:
             help: org books
             messages:
               - BashExecSilently: |
                   f2 -F -r '{{xt.Title}} by {{xt.Creator}}{{ext}}' -x
               - ExplorePwdAsync
+              - PopMode
+              - Refresh
           m:
             help: dry run org music
             messages:
               - BashExec: |
                   f2 -F -f '(\d+).*' -r '{{id3.artist}}/{{id3.album}}/$1-{{id3.title}}{{ext}}'
                   read -p '[press enter to continue]'
+              - PopMode
+              - Refresh
           M:
             help: org music
             messages:
               - BashExecSilently: |
                   f2 -F -f '(\d+).*' -r '{{id3.artist}}/{{id3.album}}/$1-{{id3.title}}{{ext}}' -x
               - ExplorePwdAsync
+              - PopMode
+              - Refresh
           i:
             help: dry run org images
             messages:
               - BashExec: |
                   f2 -F -r '{{x.dt.YYYY}}/{{x.dt.MMM}}-{{x.dt.DD}}-{{x.dt.YYYY}}_{{x.dt.H}}-{{x.dt.mm}}-{{x.dt.ss}}_{{x.make}}-{{x.model}}{{ext}}'
                   read -p '[press enter to continue]'
+              - PopMode
+              - Refresh
           I:
             help: org images
             messages:
               - BashExecSilently: |
                   f2 -F -r '{{x.dt.YYYY}}/{{x.dt.MMM}}-{{x.dt.DD}}-{{x.dt.YYYY}}_{{x.dt.H}}-{{x.dt.mm}}-{{x.dt.ss}}_{{x.make}}-{{x.model}}{{ext}}' -x
               - ExplorePwdAsync
-
-        default:
-          messages:
-            - SwitchModeBuiltin: default
+              - PopMode
+              - Refresh
+          esc:
+            help: cancel
+            messages:
+              - PopMode
+              - Refresh
 ```
 </details>
 
