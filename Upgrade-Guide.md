@@ -34,9 +34,15 @@ Note that until we're `v1`, we'll be using the `{minor}` version number as `{maj
 
 ### Instructions
 
-##### [v0.8.0](https://github.com/sayanarijit/xplr/releases/tag/v0.8.0) -> [v0.8.5](https://github.com/sayanarijit/xplr/releases/tag/v0.8.5)
+##### [v0.8.0](https://github.com/sayanarijit/xplr/releases/tag/v0.8.0) -> [v0.9.0](https://github.com/sayanarijit/xplr/releases/tag/v0.9.0)
 
-- Just update the version in yout config file.
+Your previous config should mostly work fine. However, in case you are using `SwitchMode` heavily in your custom config, follow along.
+
+- Introduced new message `PopMode`. You might want to use this message instead of `SwitchMode*` when returning back to the previous mode.
+- After using (the group of) `PopMode` and `SwitchMode*` messages, you are now required to `Refresh` manually to avoid the UI lag.
+- Pressing any invalid key will now lead you the `recover` mode and will protect you from typing further invalid keys. Press `esc` to escape the `recover` mode.
+- Introduced new message `LogWarning: foo`, similar to other `Log*` messages.
+- Creating files and directories has been optimized for batch creation.
 
 <sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
 
