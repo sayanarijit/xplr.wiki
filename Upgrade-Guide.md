@@ -34,6 +34,14 @@ Note that until we're `v1`, we'll be using the `{minor}` version number as `{maj
 
 ### Instructions
 
+##### [v0.9.0](https://github.com/sayanarijit/xplr/releases/tag/v0.9.0) -> [v0.9.1](https://github.com/sayanarijit/xplr/releases/tag/v0.9.1)
+
+- You can now use `remaps: {key: null}` to un-map a key.
+- `gx` will open the item under focus.
+- New key map `:sx` will open the selected items.
+
+<sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
+
 ##### [v0.8.0](https://github.com/sayanarijit/xplr/releases/tag/v0.8.0) -> [v0.9.0](https://github.com/sayanarijit/xplr/releases/tag/v0.9.0)
 
 Your previous config should mostly work fine. However, in case you are using `SwitchMode` heavily in your custom config, follow along.
@@ -43,8 +51,6 @@ Your previous config should mostly work fine. However, in case you are using `Sw
 - Pressing any invalid key will now lead you to the `recover` mode and will protect you from typing further invalid keys. Press `esc` to escape the `recover` mode.
 - Introduced new message `LogWarning`, similar to other `Log*` messages.
 - Creating files and directories has been optimized for batch creation.
-
-<sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
 
 ##### [v0.7.2](https://github.com/sayanarijit/xplr/releases/tag/v0.7.2) -> [v0.8.0](https://github.com/sayanarijit/xplr/releases/tag/v0.8.0)
 
