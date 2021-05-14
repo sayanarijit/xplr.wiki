@@ -36,7 +36,7 @@ Note that until we're `v1`, we'll be using the `{minor}` version number as `{maj
 
 ##### [v0.9.0](https://github.com/sayanarijit/xplr/releases/tag/v0.9.0) -> [v0.9.1](https://github.com/sayanarijit/xplr/releases/tag/v0.9.1)
 
-- You can now use `remaps: {key: null}` to un-map a key.
+- You can now set `remaps: {key: null}` to un-map a key.
 - `gx` will open the item under focus.
 - New key map `:sx` will open the selected items.
 
