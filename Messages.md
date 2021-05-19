@@ -2,7 +2,7 @@ You can think of [`xplr`][xplr] as a server. Like web servers listen to HTTP req
 
 [`xplr`][xplr] generally reads messages from multiple sources like [keyboard input][key bindings] and [pipes][pipes]. Hence, you can control each [`xplr`][xplr] session in many ways.
 
-### [Full list of messages](https://docs.rs/xplr/0.4.4/xplr/app/enum.ExternalMsg.html#variants)
+### [Full list of messages](https://docs.rs/xplr/latest/xplr/app/enum.ExternalMsg.html#variants)
 
 
 [fzf]:https://github.com/junegunn/fzf
