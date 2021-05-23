@@ -4,7 +4,7 @@ When you upgrade [`xplr`](https://github.com/sayanarijit/xplr), you might see an
 Incompatible script version in: /home/sayanarijit/.config/xplr/init.lua. The script version is: 0.9.0, the required version is: 0.10.1. Visit https://github.com/sayanarijit/xplr/wiki/Upgrade-Guide
 ```
 
-All you need to do is to follow the [instructions](#Instructions) starting from your config version, all the way to the required version.
+All you need to do is follow the [instructions](#Instructions) starting from your config version, all the way to the required version.
 
 <details>
 <summary>Expand for more information</summary>
