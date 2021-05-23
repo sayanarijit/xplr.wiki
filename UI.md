@@ -70,8 +70,6 @@ But you can tweak it according to your satisfaction.
   Example:
 
 ```lua
-
-
 xplr.config.node_types.directory = {
   style = {
     fg = "Cyan",
@@ -128,7 +126,7 @@ xplr.config.node_types.special["Cargo.toml"] = {
     icon = "",
   },
 }
-  ```
+```
   And you get something that looks like
 
 [![image183e1bf41878ab2d.png](https://s3.gifyu.com/images/image183e1bf41878ab2d.png)](https://gifyu.com/image/tunu)
