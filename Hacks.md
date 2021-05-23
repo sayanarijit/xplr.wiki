@@ -21,23 +21,23 @@ Overwrite the default search functionality with fuzzy search.
 - Requires: [fzf][fzf], [pistol](https://github.com/doronbehar/pistol)
 - Tested on: Linux
 
-```yaml
-modes:
-  builtin:
-    default:
-      key_bindings:
-        on_key:
-          ctrl-f:
-            help: search with preview
-            messages:
-              - BashExec: |
-                  PTH=$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}" | awk -F / '{print $NF}' | fzf --preview "pistol '{}'")
-                  if [ -d "$PTH" ]; then
-                      echo ChangeDirectory: "'"$PWD/${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
-                  elif [ -f "$PTH" ]; then
-                      echo FocusPath: "'"$PWD/${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
-                  fi
-              - Refresh
+```lua
+xplr.config.modes.builtin.default.key_bindings.on_key["ctrl-f"] = {
+  help = "search with preview",
+  messages = {
+    {
+      BashExec = [===[
+      PTH=$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}" | awk -F / '{print $NF}' | fzf --preview "pistol '{}'")
+      if [ -d "$PTH" ]; then
+        echo ChangeDirectory: "'"$PWD/${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
+        elif [ -f "$PTH" ]; then
+        echo FocusPath: "'"$PWD/${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
+      fi
+      ]===]
+    },
+    "Refresh",
+  },
+}
 ```
 </details>
 
