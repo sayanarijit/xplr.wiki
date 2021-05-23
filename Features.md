@@ -3,8 +3,7 @@
 [`xplr`][xplr] is built with configurability in mind.
 So it allows you to perform a vast set of operations and make it behave just the way you want.
 
-You can easily [dump the default configuration][basic setup] or [copy it][config file] into an [YAML][yaml] file as `~/.config/xplr/config.yml` and then tweak it. And next time when you run `xplr`, it will load
-that configuration.
+You can easily [dump the default configuration][basic setup] or [copy it][config file] into `~/.config/xplr/init.lua` and then tweak it. And next time when you run `xplr`, it will load that configuration.
 
 However, it is recommended that you tweak only the sections you want to customize to keep your config file clean and minimal.
 
@@ -47,4 +46,4 @@ Being super configurable, [`xplr`][xplr] by design integrates well with other to
 [key bindings]:https://github.com/sayanarijit/xplr/wiki/Key-Bindings
 [yaml]:https://en.wikipedia.org/wiki/YAML
 [plugins]:https://github.com/sayanarijit/xplr/wiki/Plugins
-[config file]:https://github.com/sayanarijit/xplr/blob/main/src/config.yml
+[config file]:https://github.com/sayanarijit/xplr/blob/main/src/init.lua
