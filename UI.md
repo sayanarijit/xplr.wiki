@@ -1,109 +1,135 @@
-The default [configuration](https://github.com/sayanarijit/xplr/blob/main/src/config.yml) comes with a minimal UI setup.
+The default [configuration](https://github.com/sayanarijit/xplr/blob/main/src/init.lua) comes with a minimal UI setup.
 
 But you can tweak it according to your satisfaction.
 
 * You can customize the builtin [layouts](#layout) or define custom ones.
 
-* You can modify the contents of the table using the [Handlebars](https://handlebarsjs.com/) template language.
-  For example, by default for each node, the following expression gets evaluated
+* You can modify the contents of the table using the `xplr.fn.builtin.fmt_general_table_row_cols_*` lua functions.
 
-  ```handlebars
-  {{{tree}}}{{{prefix}}}{{{meta.icon}}}{{#if (ne meta.icon "")}} {{/if}}{{{relativePath}}}{{#if isDir}}/{{/if}}{{{suffix}}}
-  {{#if isSymlink}}-> {{#if isBroken}}×{{else}}{{{symlink.absolutePath}}}{{/if}}{{#if symlink.isDir}}/{{/if}}{{/if}}
-  ````
   You can use the following variables to customize the table the way to like.
 
   variable      | type
   ------------- | ------
   parent        | str
-  relativePath  | str
-  absolutePath  | str
+  relative_path  | str
+  absolute_path  | str
   extension     | str
-  isDir         | bool
-  isFile        | bool
-  isSymlink     | bool
-  isBroken      | bool
-  isReadonly    | bool
-  mimeEssence   | str
+  is_dir         | bool
+  is_file        | bool
+  is_symlink     | bool
+  is_broken      | bool
+  is_readonly    | bool
+  mime_essence   | str
   size          | str
+  human_size    | str
   index         | int
-  relativeIndex | int
-  isBeforeFocus | bool
-  isAfterFocus  | bool
+  relative_index | int
+  is_before_focus | bool
+  is_after_focus  | bool
   tree          | str
   prefix        | str
   suffix        | str
-  isSelected    | bool
-  isFocused     | bool
+  is_selected    | bool
+  is_focused     | bool
   total         | int
   meta          | dict
-  symlink.absolutePath        | str
+  symlink.absolute_path        | str
   symlink.extension        | str
-  symlink.isDir        | bool
-  symlink.isFile        | bool
-  symlink.isReadonly        | bool
-  symlink.mimeEssence        | str
+  symlink.is_dir        | bool
+  symlink.is_file        | bool
+  symlink.is_readonly        | bool
+  symlink.mime_essence        | str
   symlink.size        | str
-  canonical.absolutePath        | str
+  symlink.human_size        | str
+  canonical.absolute_path        | str
   canonical.extension        | str
-  canonical.isDir        | bool
-  canonical.isFile        | bool
-  canonical.isReadonly        | bool
-  canonical.mimeEssence        | str
+  canonical.is_dir        | bool
+  canonical.is_file        | bool
+  canonical.is_readonly        | bool
+  canonical.mime_essence        | str
   canonical.size        | str
+  canonical.human_size        | str
 
 * You can set the colors by tweaking the `fg` and `bg` fields.
-  Example values are: `Red`, `Green`, `Blue`, `Rgb: [100, 100, 100]`, `Indexed: 10` etc.
+  Example values are: `"Red"`, `"Green"`, `"Blue"`, `{ Rgb = { 100, 100, 100 } }`, `{ Indexed = 10 }` etc.
   [See this](https://docs.rs/tui/0.14.0/tui/style/enum.Color.html).
   You can also tweak the text style for e.g. **bold**, *italic* ***bold and italic***  using different combinations of the `add_modifiers` and `sub_modifiers` fields. [See this](https://docs.rs/xplr/latest/xplr/ui/enum.Modifier.html).
 
   Example:
 
-  ```yaml
-  fg: Red
-  bg: Blue
-  add_modifiers: [Bold, Italic]
-  sub_modifiers: [Reversed]
+  ```lua
+  { fg = "Red"
+  , bg = "Blue"
+  , add_modifiers = { "Bold", "Italic" }
+  , sub_modifiers = { "Reversed" }
+  }
   ```
 
 * You can set the icon and style of each table row based on the node type (e.g. `directory`, `file`, `symlink`), mime essence (e.g. `text/plain`), extension (e.g. `md`, `rs`), or the special file names (e.g. `Makefile`, `Pipfile`).
 
   Example:
 
-```yaml
-node_types:
-  directory:
-    style:
-      fg: Cyan
-    meta:
-      icon: 
-  file:
-    meta:
-      icon: 
-  symlink:
-    meta:
-      icon: 
-  mime_essence:
-    text/plain:
-      meta:
-        icon: 
-    text/csv:
-      meta:
-        icon: 
-  extension:
-    md:
-      meta:
-        icon: 
-    lock:
-      meta:
-        icon: 
-    rs:
-      meta:
-        icon: 
-  special:
-    Cargo.toml:
-      meta:
-        icon: 
+```lua
+xplr.config.node_types.directory = {
+  style = {
+    fg = "Cyan",
+  },
+  meta = {
+    icon = "",
+  },
+}
+
+xplr.config.node_types.file = {
+  meta = {
+    icon = "",
+  },
+}
+
+xplr.config.node_types.symlink = {
+  meta = {
+    icon = "",
+  },
+}
+
+xplr.config.node_types.mime_essence["text/plain"] = {
+  meta = {
+    icon = "",
+  },
+}
+
+xplr.config.node_types.mime_essence["text/csv"] = {
+  ["text/csv"] = {
+    meta = {
+      icon = "",
+    },
+  },
+}
+
+xplr.config.node_types.extension["md"] = {
+  meta = {
+    icon = "",
+  },
+}
+
+xplr.config.node_types.extension["lock"] = {
+  meta = {
+    icon = "",
+  },
+}
+
+xplr.config.node_types.extension["rs"] = {
+  rs = {
+    meta = {
+      icon = "",
+    },
+  },
+}
+
+xplr.config.node_types.special["Cargo.toml"] = {
+  meta = {
+    icon = "",
+  },
+}
   ```
   And you get something that looks like
 
