@@ -288,31 +288,40 @@ First, add a custom mode in your config file called `fzxplr`.
 
 Then, map the key `F` to an action that will call [`fzf`][fzf] to search and focus on a file or enter into a directory.
 
-```yaml
-modes:
-  custom:
-    fzxplr:
-      name: fzxplr
-      key_bindings:
-        remaps:
-          /: F  # Remap "/" to "F"
-        on_key:
-          F:
-            help: search
-            messages:
-              - BashExec: |
-                  PTH=$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}" | awk -F/ '{print $NF}' | fzf)
-                  if [ -d "$PTH" ]; then
-                    echo ChangeDirectory: "'"${PWD:?}/${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
-                  elif [ -f "$PTH" ]; then
-                    echo FocusPath: "'"${PWD:?}/${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
-                  fi
-              - PopMode
-              - Refresh
-        default:
-          messages:
-            - PopMode
-            - Refresh
+```lua
+xplr.config.modes.custom["fzxplr"] = {
+  name = "fzxplr",
+  key_bindings = {
+    remaps = {
+      ["/"] = "F",  -- Remap "/" to "F"
+    },
+    on_key = {
+      F = {
+        help = "search",
+        messages = {
+          {
+            BashExec = [===[
+            PTH=$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}" | awk -F/ '{print $NF}' | fzf)
+            if [ -d "$PTH" ]; then
+              echo ChangeDirectory: "'"${PWD:?}/${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
+            elif [ -f "$PTH" ]; then
+              echo FocusPath: "'"${PWD:?}/${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
+            fi
+            ]===]
+          },
+          "PopMode",
+          "Refresh",
+        },
+      },
+    },
+    default = {
+      messages = {
+        "PopMode",
+        "Refresh",
+      },
+    },
+  },
+}
 ```
 As you can see, the key `F` in mode `fzxplr` (the name can be anything) executes a script in `bash`.
 `BashExec`,`PopMode`, `Refresh`, `SwitchModeBuiltin`, `ChangeDirectory` and `FocusPath` are [messages][messages], `$XPLR_PIPE_DIRECTORY_NODES_OUT` and `$XPLR_PIPE_MSG_IN` are  [environment variables][environment variables] exported by [`xplr`][xplr] before running the command.
@@ -320,16 +329,15 @@ As you can see, the key `F` in mode `fzxplr` (the name can be anything) executes
 Now that we have our new mode ready, let's add an entry point to this mode via the `default` mode.
 
 ```yaml
-modes:
-  builtin:
-    default:
-      key_bindings:
-        on_key:
-          F:
-            help: fzf mode
-            messages:
-              - SwitchModeCustom: fzxplr
-              - Refresh
+xplr.config.modes.builtin.default.key_bindings.on_key["F"] = {
+  help = "fzf mode",
+  messages = {
+    {
+      SwitchModeCustom = "fzxplr",
+    },
+    "Refresh",
+  },
+}
 ```
 
 Now let's try out the new [`xplr`][xplr]-[`fzf`][fzf] integration.
