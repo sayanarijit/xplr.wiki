@@ -71,6 +71,7 @@ But you can tweak it according to your satisfaction.
 
 ```lua
 
+
 xplr.config.node_types.directory = {
   style = {
     fg = "Cyan",
@@ -117,10 +118,8 @@ xplr.config.node_types.extension["lock"] = {
 }
 
 xplr.config.node_types.extension["rs"] = {
-  rs = {
-    meta = {
-      icon = "",
-    },
+  meta = {
+    icon = "",
   },
 }
 
