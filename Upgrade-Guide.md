@@ -1,10 +1,7 @@
 When you upgrade [`xplr`](https://github.com/sayanarijit/xplr), you might see an error like this
 
 ```
-Error: incompatible configuration version in /home/sayanarijit/.config/xplr/config.yml
-                You config version is : v0.1.0
-                Required version is   : v0.2.0
-                Visit https://github.com/sayanarijit/xplr/wiki/Upgrade-Guide
+Incompatible script version in: /home/sayanarijit/.config/xplr/init.lua. The script version is: 0.9.0, the required version is: 0.10.1. Visit https://github.com/sayanarijit/xplr/wiki/Upgrade-Guide
 ```
 
 All you need to do is to follow the [instructions](#Instructions) starting from your config version, all the way to the required version.
