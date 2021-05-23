@@ -328,7 +328,7 @@ As you can see, the key `F` in mode `fzxplr` (the name can be anything) executes
 
 Now that we have our new mode ready, let's add an entry point to this mode via the `default` mode.
 
-```yaml
+```lua
 xplr.config.modes.builtin.default.key_bindings.on_key["F"] = {
   help = "fzf mode",
   messages = {
