@@ -70,6 +70,7 @@ But you can tweak it according to your satisfaction.
   Example:
 
 ```lua
+
 xplr.config.node_types.directory = {
   style = {
     fg = "Cyan",
@@ -98,10 +99,8 @@ xplr.config.node_types.mime_essence["text/plain"] = {
 }
 
 xplr.config.node_types.mime_essence["text/csv"] = {
-  ["text/csv"] = {
-    meta = {
-      icon = "",
-    },
+  meta = {
+    icon = "",
   },
 }
 
