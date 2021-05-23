@@ -4,29 +4,7 @@ If you have some themes to add, [please share them here](https://github.com/saya
 
 To start creating your own theme, [visit the UI configuration](https://github.com/sayanarijit/xplr/wiki/UI).
 
-
-### Newbie
-
-- Author: [@sayanarijit](https://github.com/sayanarijit)
-
-[![imaged284d8b830767ac4.png](https://s3.gifyu.com/images/imaged284d8b830767ac4.png)](https://gifyu.com/image/t0mw)
-
-<details>
-<summary><strong>Expand for code</strong></summary>
-
-```yaml
-node_types:
-  directory:
-    meta:
-      icon: 
-  file:
-    meta:
-      icon: 
-  symlink:
-    meta:
-      icon: 
-```
-</details>
+> **IMPORTANT:** With `v0.10.*` release, `config.yml` has been deprecated in favor of `init.lua`. Hence, although, the underlying data structure is mostly the same, the syntax needs to be converted to Lua. I have created **[xplr-yml2lua](https://github.com/sayanarijit/xplr-yml2lua)** to help with the migration. It can (partially) convert YAML string into flat/nested Lua tables.
 
 ### Material Landscape
 
