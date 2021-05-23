@@ -63,12 +63,14 @@ Basic setup
    ```bash
    mkdir -p ~/.config/xplr
 
-   xplr | grep ^version: | tee ~/.config/xplr/config.yml
+   version="$(xplr | grep ^version: | cut -d' ' -f 2)"
 
    # When the app loads, press `#`
+
+   echo version = '"'${version:?}'"' > ~/.config/xplr/init.lua
    ```
 
-   Or **[copy from here](https://github.com/sayanarijit/xplr/blob/main/src/config.yml)** and remove what you don't want to customize (except the `version:` field).
+   Then **[copy from here](https://github.com/sayanarijit/xplr/blob/main/src/init.lua)** and remove what you don't want to customize.
 
 3. Run `xplr`.
 
