@@ -6,49 +6,7 @@ But you can tweak it according to your satisfaction.
 
 * You can modify the contents of the table using the `xplr.fn.builtin.fmt_general_table_row_cols_*` lua functions.
 
-  You can use the following variables to customize the table the way to like.
-
-  variable      | type
-  ------------- | ------
-  parent        | str
-  relative_path  | str
-  absolute_path  | str
-  extension     | str
-  is_dir         | bool
-  is_file        | bool
-  is_symlink     | bool
-  is_broken      | bool
-  is_readonly    | bool
-  mime_essence   | str
-  size          | str
-  human_size    | str
-  index         | int
-  relative_index | int
-  is_before_focus | bool
-  is_after_focus  | bool
-  tree          | str
-  prefix        | str
-  suffix        | str
-  is_selected    | bool
-  is_focused     | bool
-  total         | int
-  meta          | dict
-  symlink.absolute_path        | str
-  symlink.extension        | str
-  symlink.is_dir        | bool
-  symlink.is_file        | bool
-  symlink.is_readonly        | bool
-  symlink.mime_essence        | str
-  symlink.size        | str
-  symlink.human_size        | str
-  canonical.absolute_path        | str
-  canonical.extension        | str
-  canonical.is_dir        | bool
-  canonical.is_file        | bool
-  canonical.is_readonly        | bool
-  canonical.mime_essence        | str
-  canonical.size        | str
-  canonical.human_size        | str
+  Refer to [NodeUiMetadata](https://docs.rs/xplr/0.11.0/xplr/ui/struct.NodeUiMetadata.html) for available variables in the functions.
 
 * You can set the colors by tweaking the `fg` and `bg` fields.
   Example values are: `"Red"`, `"Green"`, `"Blue"`, `{ Rgb = { 100, 100, 100 } }`, `{ Indexed = 10 }` etc.
