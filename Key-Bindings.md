@@ -292,9 +292,6 @@ Then, map the key `F` to an action that will call [`fzf`][fzf] to search and foc
 xplr.config.modes.custom["fzxplr"] = {
   name = "fzxplr",
   key_bindings = {
-    remaps = {
-      ["/"] = "F",  -- Remap "/" to "F"
-    },
     on_key = {
       F = {
         help = "search",
