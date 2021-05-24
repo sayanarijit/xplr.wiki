@@ -31,7 +31,7 @@ Note that until we're `v1`, we'll be using the `{minor}` version number as `{maj
 
 ### Instructions
 
-##### [v0.10.2](https://github.com/sayanarijit/xplr/releases/tag/v0.10.2) -> [v0.11.0](https://github.com/sayanarijit/xplr/releases/tag/v0.11.0)
+##### [v0.10.2](https://github.com/sayanarijit/xplr/releases/tag/v0.10.2) -> [v0.11.1](https://github.com/sayanarijit/xplr/releases/tag/v0.11.1)
 
 - `remaps:` has been removed to avoid confusion. Use lua assignments instead.
   For e.g.
