@@ -31,6 +31,15 @@ Note that until we're `v1`, we'll be using the `{minor}` version number as `{maj
 
 ### Instructions
 
+##### [v0.11.1](https://github.com/sayanarijit/xplr/releases/tag/v0.11.1) -> [v0.12.0](https://github.com/sayanarijit/xplr/releases/tag/v0.12.0)
+
+- `xplr.config.node_types.mime_essence` has split into type and subtype. Hence, instead of `xplr.config.node_types.mime_essence["text/plain"] = ..` use `xplr.config.node_types.mime_essence["text"] = { plain = .. }`.
+- You can also define `xplr.config.node_types.mime_essence["text"]["*"]` that will match all text types ("text/*").
+- Functions called using `CallLua` and `CallLuaSilently` now have optional return type.
+- Some minor improvements to permission rendering.
+
+<sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
+
 ##### [v0.10.2](https://github.com/sayanarijit/xplr/releases/tag/v0.10.2) -> [v0.11.1](https://github.com/sayanarijit/xplr/releases/tag/v0.11.1)
 
 - `remaps:` has been removed to avoid confusion. Use lua assignments instead.
@@ -38,8 +47,6 @@ Note that until we're `v1`, we'll be using the `{minor}` version number as `{maj
   ```
   xplr.config.modes.builtin.default.key_bindings.on_key["v"] = xplr.config.modes.builtin.default.key_bindings.on_key.space
   ```
-
-<sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
 
 ##### [v0.9.1](https://github.com/sayanarijit/xplr/releases/tag/v0.9.1) -> [v0.10.2](https://github.com/sayanarijit/xplr/releases/tag/v0.10.2)
 
