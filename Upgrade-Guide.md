@@ -34,7 +34,7 @@ Note that until we're `v1`, we'll be using the `{minor}` version number as `{maj
 ##### [v0.11.1](https://github.com/sayanarijit/xplr/releases/tag/v0.11.1) -> [v0.12.0](https://github.com/sayanarijit/xplr/releases/tag/v0.12.0)
 
 - `xplr.config.node_types.mime_essence` has split into type and subtype. Hence, instead of `xplr.config.node_types.mime_essence["text/plain"] = ..` use `xplr.config.node_types.mime_essence["text"] = { plain = .. }`.
-- You can also define `xplr.config.node_types.mime_essence["text"]["*"]` that will match all text types ("text/*").
+- You can also define `xplr.config.node_types.mime_essence["text"]["*"]` that will match all text types (`text/*`).
 
 <sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
 
