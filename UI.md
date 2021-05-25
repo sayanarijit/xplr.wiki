@@ -49,15 +49,16 @@ xplr.config.node_types.symlink = {
   },
 }
 
-xplr.config.node_types.mime_essence["text/plain"] = {
-  meta = {
-    icon = "",
+xplr.config.node_types.mime_essence["text"] = {
+  ["*"] = {
+    meta = {
+      icon = "",
+    },
   },
-}
-
-xplr.config.node_types.mime_essence["text/csv"] = {
-  meta = {
-    icon = "",
+  csv = {
+    meta = {
+      icon = "",
+    },
   },
 }
 
