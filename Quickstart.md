@@ -70,7 +70,7 @@ Basic setup
    echo version = '"'${version:?}'"' > ~/.config/xplr/init.lua
    ```
 
-   Then **[copy from here](https://github.com/sayanarijit/xplr/blob/main/src/init.lua)** and remove what you don't want to customize.
+   Then **[copy from here](https://github.com/sayanarijit/xplr/blob/main/src/init.lua)** and remove / comment out what you don't want to customize.
 
 3. Run `xplr`.
 
