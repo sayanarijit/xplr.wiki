@@ -4,7 +4,7 @@ If you have some hacks to add, [please share them here](https://github.com/sayan
 
 To start creating your own  , visit the [fzf integration tutotial][fzf integration tutorial].
 
-> **NOTE:** Anywhere I mention [fzf][fzf], you can replace it with the finder of your choice (e.g. [sk](https://github.com/lotabout/skim)).
+> **NOTE:** Anywhere I mention [fzf][fzf], you can replace it with the finder of your choice (e.g. [sk](https://github.com/lotabout/skim), [fzy](https://github.com/jhawthorn/fzy)).
 
 > **IMPORTANT:** With `v0.10.*` release, `config.yml` has been deprecated in favor of `init.lua`. Hence, although, the underlying data structure is mostly the same, the syntax needs to be converted to Lua. I have created **[xplr-yml2lua](https://github.com/sayanarijit/xplr-yml2lua)** to help with the migration. It can (partially) convert YAML string into flat/nested Lua tables.
 
