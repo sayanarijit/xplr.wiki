@@ -23,6 +23,8 @@ Once you understand the concept, try these
 Although speed is not the primary concern, [`xplr`][xplr] is already fast enough so that you can take it out for a walk into
 your `/nix/store` any time you want. I currently [measure the most commonly used operations](https://github.com/sayanarijit/xplr/tree/main/benches) and I have seen it improve significantly over time, and it's only the start.
 
+**Tip:** A quick and easy way to optimize UI rendering if reducing the number of columns in the table.
+
 **Note:** If you feel [`xplr`][xplr] is not behaving at its optimal, this is probably because I am waiting for someone to complain. I want to avoid optimizing things I don't need to, because optimization requires either complexity or feature sacrifice or both.
 
 
