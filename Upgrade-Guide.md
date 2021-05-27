@@ -36,6 +36,7 @@ Note that until we're `v1`, we'll be using the `{minor}` version number as `{maj
 - Lua functions called using [`CallLua`](https://docs.rs/xplr/latest/xplr/app/enum.ExternalMsg.html#variant.CallLua) and [`CallLuaSilently`](https://docs.rs/xplr/latest/xplr/app/enum.ExternalMsg.html#variant.CallLuaSilently) messages will receive [`CallLuaArg`](https://docs.rs/xplr/latest/xplr/app/struct.CallLuaArg.html) object as the function argument (instead of the [`App`](https://docs.rs/xplr/latest/xplr/app/struct.App.html) object).
 - Each `node_types` config will inherit defaults from matching less specifig `node_types` config and overwrite them.
 
+<sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
 
 ##### [v0.11.1](https://github.com/sayanarijit/xplr/releases/tag/v0.11.1) -> [v0.12.1](https://github.com/sayanarijit/xplr/releases/tag/v0.12.1)
 
