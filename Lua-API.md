@@ -1,4 +1,4 @@
-When `xplr` loads, it executes the default [init.lua](https://github.com/sayanarijit/xplr/blob/main/src/init.lua) and then executes `~/.config/xplr/init.lua` (or equivalent if any).
+When `xplr` loads, it executes the built-in [init.lua](https://github.com/sayanarijit/xplr/blob/main/src/init.lua) to set the default global values and then executes `~/.config/xplr/init.lua` (or equivalent if any).
 
 Before executing `~/.config/xplr/init.lua`, xplr exposes a few customizable global Lua tables. They are -
 
