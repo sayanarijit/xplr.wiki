@@ -68,4 +68,4 @@ xplr.config.modes.builtin.default.key_bindings.on_key["H"] = {
 }
 ```
 
-Now, when we press `H` in the default mode, it prompts for an input. When entered, we get a log message that greets us and tells us where we are. Using `:l` we can see all the logs.
+Now, when we press `H`, when in the default mode, it prompts for an input. When entered, we get a log message that greets us and tells us where we are. Using `:l` we can see all the logs.
