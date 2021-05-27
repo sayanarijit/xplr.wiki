@@ -94,6 +94,7 @@ xplr.config.node_types.special["Cargo.toml"] = {
 
 i.e. `focus_ui` will inherit properties from `selection_ui` and overwrite them, `selection_ui` will do the same to `node_type` UI and so on.
 
+Similarly, `node_types` config follows the priority: `directory`/`file`/`symlink` -> `mime_essence.{specific}` -> `mime_essence.*` -> `extension` -> `special`.
 
 ### Layout
 
