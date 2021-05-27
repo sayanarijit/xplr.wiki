@@ -54,7 +54,7 @@ end
 
 As you noticed, the functions can accept any argument and return any result.
 However, the last function seems to follow a specific structure.
-It receives a [special input](https://docs.rs/xplr/latest/xplr/app/struct.CallLuaArg.html) and returns a table of [messages](https://docs.rs/xplr/latest/xplr/app/enum.ExternalMsg.html#variants) (the return is optional).
+It receives a [special argument](https://docs.rs/xplr/latest/xplr/app/struct.CallLuaArg.html) and returns a table of [messages](https://docs.rs/xplr/latest/xplr/app/enum.ExternalMsg.html#variants) (the return is optional).
 This is because we want to call this function from an [action](https://github.com/sayanarijit/xplr/wiki/Key-Bindings#action).
 
 Let's go ahead and define the action.
