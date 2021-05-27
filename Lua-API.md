@@ -41,9 +41,9 @@ end
 
 xplr.fn.custom.ask_name_and_greet = function(app)
   local name = xplr.fn.custom.ask_name()
-  local greetings = xplr.fn.custom.greet(name)
+  local greeting = xplr.fn.custom.greet(name)
 
-  local message = greetings .. " You are inside " .. app.pwd
+  local message = greeting .. " You are inside " .. app.pwd
 
   return {
     { LogSuccess = message },
