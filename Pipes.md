@@ -1,4 +1,4 @@
-Exec executing a command, pipes provide a way to interact with the [`xplr`][xplr] sessions from different programs. This, along with the [environment variables][environment variables] allows [`xplr`][xplr] to integrate with the other tools.
+Exec executing a command, pipes provide a way to interact with the [`xplr`][xplr] sessions from different programs. This, along with the [environment variables][environment variables] allows [`xplr`][xplr] to integrate with other tools.
 
 Each [`xplr`][xplr] session will create its own set of input and output pipes.
 
