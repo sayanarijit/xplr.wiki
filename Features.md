@@ -12,6 +12,7 @@ A few things you can do with the [`xplr`][xplr] configuration
 ### - [Hack the UI](https://github.com/sayanarijit/xplr/wiki/UI)
 ### - [Hack the key bindings](https://github.com/sayanarijit/xplr/wiki/Key-Bindings)
 ### - [Hack the pipes](https://github.com/sayanarijit/xplr/wiki/Pipes)
+### - [Hack the Lua API](https://github.com/sayanarijit/xplr/wiki/Lua-API)
 
 Once you understand the concept, try these
 
