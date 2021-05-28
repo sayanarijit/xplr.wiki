@@ -74,7 +74,7 @@ Now, when we press `H`, when in the default mode, it prompts for an input. When 
 A list of handy utility functions
 ---------------------------------
 
-Here's a list of handy utility functions that might be useful when you are using the Lua API. You can either just copy-paste these functions, or create a utility module and `require()` it in your `init.lua`, or maybe create a plugin and share with the world.
+Here's a list of handy utility functions that might be useful when you are using the Lua API. You can either just copy-paste these functions in your `~/.config/xplr/init.lua`, or create a utility module and `require()` it in your `init.lua`, or maybe create a plugin and share with the world.
 
 ```lua
 -------- Function equivalent to basename in POSIX systems
