@@ -117,3 +117,5 @@ xplr.fn.custom.shell_execute = function(args)
   return os.execute(xplr.fn.builtin.shell_escape(args))
 end
 ```
+
+[**add more**](https://github.com/sayanarijit/xplr/discussions/183)
