@@ -51,9 +51,12 @@ Being super configurable, [`xplr`][xplr] by design integrates well with other to
   - Go to absolute index (e.g. `4`) using <kbd>4</kbd><kbd>enter</kbd> or <kbd>:</kbd><kbd>4</kbd><kbd>enter</kbd>.
   - Go to relative index (e.g. `4 down`) using <kbd>4</kbd><kbd>down</kbd> or <kbd>:</kbd><kbd>4</kbd><kbd>down</kbd>.
   - Follow symlink using <kbd>g</kbd><kbd>f</kbd>.
-  - Open files using <kbd>g</kbd><kbd>x</kbd>.
-  - Open terminal using <kbd>:</kbd><kbd>!</kbd>.
-  - Separate keys for navigation: `xplr` won't punish you by opening the file if you mistakenly press <kbd>l</kbd> or <kbd>right</kbd> on a file.
+  - Open in GUI using <kbd>g</kbd><kbd>x</kbd>.
+  - Spawn terminal using <kbd>:</kbd><kbd>!</kbd>.
+  - Toggle selection using <kbd>v</kbd> or <kbd>space</kbd>.
+  - Toggle select all using <kbd>V</kbd> or <kbd>ctrl-a</kbd>.
+  - Clear selections using <kbd>ctrl-u</kbd>.
+- **Separate keys for navigation:** `xplr` won't punish you by opening the file if you mistakenly press <kbd>l</kbd> or <kbd>right</kbd> on a file.
 - **Always visible panels** to save you brain cycles:
   - Selection list.
   - Help menu.
@@ -64,6 +67,13 @@ Being super configurable, [`xplr`][xplr] by design integrates well with other to
 - **Custom file properties:** Display custom file properties with custom colors in the table using Lua functions.
 - **Input buffer:** Read user input using the built-in input buffer with customizable behavior.
 - **Switchable layouts:** Switch layouts dynamically without leaving `xplr`.
+- **Saved locations:** Never lose context when travelling back and forth directories.
+- **Auto refresh state:** Auto refresh app state when the `$PWD` changes.
+- **Manually refresh UI:** Manually refresh UI when other apps mess it up.
+- **Different quit options:**
+  - Quit with success and output (<kbd>enter</kbd>).
+  - Quit with success without output (<kbd>q</kbd>).
+  - Quit with failure (<kbd>ctrl-c</kbd>).
 
 #### Next: [Explore the plugins][plugins]
 
