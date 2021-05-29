@@ -10,6 +10,7 @@ Some plugin ideas to explore:
 - Cross platform, painless support for the [hacks][hacks]
 - wasm support
 - port all [nnn plugins][nnn plugins]
+- port all [clifm plugins](https://github.com/leo-arch/clifm/tree/master/plugins)
 - Undo - Redo actions
 - preview window
 - [duplicate files](https://github.com/pauldreik/rdfind)
