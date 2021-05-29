@@ -11,5 +11,6 @@ These are the alternative TUI file managers/explorers you might want to check ou
 - [hunter](https://github.com/tlani/hunter)
 - [noice](https://github.com/RichardHyde/noice)
 - [clifm](https://github.com/pasqu4le/clifm)
+- [clifm](https://github.com/leo-arch/clifm)
 
 [add more](https://github.com/sayanarijit/xplr/issues/new)
