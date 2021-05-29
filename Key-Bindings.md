@@ -329,9 +329,7 @@ Now that we have our new mode ready, let's add an entry point to this mode via t
 xplr.config.modes.builtin.default.key_bindings.on_key["F"] = {
   help = "fzf mode",
   messages = {
-    {
-      SwitchModeCustom = "fzxplr",
-    },
+    { SwitchModeCustom = "fzxplr" },
     "Refresh",
   },
 }
