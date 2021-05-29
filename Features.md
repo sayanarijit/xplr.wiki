@@ -26,7 +26,7 @@ your `node_modules` or `/nix/store` any time you want. I currently [measure the 
 
 **Tip:** A quick and easy way to optimize UI rendering if reducing the number of columns in the table.
 
-**Note:** If you feel [`xplr`][xplr] is not behaving at its optimal, this is probably because I am waiting for someone to complain. I want to avoid optimizing things I don't need to, because optimization requires either complexity or feature sacrifice or both.
+**Note:** If you feel [`xplr`][xplr] is not behaving at its optimal, this is probably because I am waiting for someone to complain. I want to avoid optimizing things I don't need to, because optimization often requires either complexity or feature sacrifice or both.
 
 
 ## Minimalist
