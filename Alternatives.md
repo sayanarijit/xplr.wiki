@@ -1,4 +1,4 @@
-These are the alternative TUI file managers/explorers you might want to check out (in no particular order).
+These are the alternative TUI/CLI file managers/explorers you might want to check out (in no particular order).
 
 - [nnn](https://github.com/jarun/nnn/)
 - [vifm](https://github.com/vifm/vifm)
