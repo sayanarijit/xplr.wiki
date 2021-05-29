@@ -56,7 +56,7 @@ Being super configurable, [`xplr`][xplr] by design integrates well with other to
   - Toggle selection using <kbd>v</kbd> or <kbd>space</kbd>.
   - Toggle select all using <kbd>V</kbd> or <kbd>ctrl-a</kbd>.
   - Clear selections using <kbd>ctrl-u</kbd>.
-- **Separate keys for navigation:** navigation are separated from the action keys (e.g. file opening action).
+- **Separate keys for navigation:** navigation are separated from the action keys (e.g. file opening action) to avoid mistakes.
 - **Always visible panels** to save you brain cycles:
   - Selection list.
   - Help menu.
