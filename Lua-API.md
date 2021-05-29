@@ -119,3 +119,5 @@ end
 ```
 
 [**add more**](https://github.com/sayanarijit/xplr/discussions/183)
+
+#### Back to: [Features](https://github.com/sayanarijit/xplr/wiki/Features)
