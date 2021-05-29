@@ -38,6 +38,33 @@ your `node_modules` or `/nix/store` any time you want. I currently [measure the 
 
 Being super configurable, [`xplr`][xplr] by design integrates well with other tools. [Try this fzf integration tutorial](https://github.com/sayanarijit/xplr/wiki/Key-Bindings#tutorial-adding-a-new-mode) or [this vim plugin](https://github.com/sayanarijit/xplr.vim) if you are not convinced yet.
 
+## Other features
+
+- [Embedded LuaJIT](https://github.com/sayanarijit/xplr/discussions/183) for portability and extensibility.
+- **Recover mode:** Saves you from doing unwanted things when in a hurry.
+- **Sane (vim-like) defaults:**
+  - Use <kbd>h</kbd>, <kbd>j</kbd>, <kbd>k</kbd>, <kbd>l</kbd> or arrow keys for basic navigation.
+  - Go to top using <kbd>g</kbd><kbd>g</kbd>, and bottom using <kbd>G</kbd>.
+  - Travel history using <kbd>ctrl-o</kbd> and <kbd>ctrl-i</kbd>.
+  - Go to home directory using <kbd>~</kbd>.
+  - Enter search mode with <kbd>/</kbd> or <kbd>ctrl-f</kbd>.
+  - Go to absolute index (e.g. `4`) using <kbd>4</kbd><kbd>enter</kbd> or <kbd>:</kbd><kbd>4</kbd><kbd>enter</kbd>.
+  - Go to relative index (e.g. `4 down`) using <kbd>4</kbd><kbd>down</kbd> or <kbd>:</kbd><kbd>4</kbd><kbd>down</kbd>.
+  - Follow symlink using <kbd>g</kbd><kbd>f</kbd>.
+  - Open files using <kbd>g</kbd><kbd>x</kbd>.
+  - Open terminal using <kbd>:</kbd><kbd>!</kbd>.
+  - Separate keys for navigation: `xplr` won't punish you by opening the file if you mistakenly press <kbd>l</kbd> or <kbd>right</kbd> on a file.
+- **Always visible panels** to save you brain cycles:
+  - Selection list.
+  - Help menu.
+  - Input & logs.
+  - Filter and sort pipeline.
+- **Batch creation:** Create multiple files and directories without repeating keys.
+- **Batch sort & filter:** Apply filters and sorters in without repeating keys.
+- **Custom file properties:** Display custom file properties with custom colors in the table using Lua functions.
+- **Input buffer:** Read user input using the built-in input buffer with customizable behavior.
+- **Switchable layouts:** Switch layouts dynamically without leaving `xplr`.
+
 #### Next: [Explore the plugins][plugins]
 
 [basic setup]:https://github.com/sayanarijit/xplr/wiki/Quickstart#basic-setup
