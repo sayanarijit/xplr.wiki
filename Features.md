@@ -71,7 +71,7 @@ Being super configurable, [`xplr`][xplr] by design integrates well with other to
 - **Auto refresh state:** Auto refresh app state when the `$PWD` changes.
 - **Manually refresh UI:** Manually refresh UI when other apps mess it up.
 - **Different quit options:**
-  - Quit with success and output (<kbd>enter</kbd>).
+  - Quit with success and stdout output (<kbd>enter</kbd>).
   - Quit with success without output (<kbd>q</kbd>).
   - Quit with failure (<kbd>ctrl-c</kbd>).
 
