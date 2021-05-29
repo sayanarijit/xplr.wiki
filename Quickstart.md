@@ -2,7 +2,12 @@ Basic setup
 -----------
 
 1. Install
-   - The latest standalone binaries for **Linux** and **macOS** can be downloaded from the **[releases](https://github.com/sayanarijit/xplr/releases)** page.
+   - The **latest** standalone binaries for **Linux** and **macOS** can be downloaded from the **[releases](https://github.com/sayanarijit/xplr/releases)** page. Others can install from **[crates.io](https://crates.io/crates/xplr)**.
+     <details>
+       <summary>Instructions</summary>
+       <pre>cargo install --force xplr</pre>
+     </details>
+     Other installation options are available but may <b>lag behind</b> the latest version.
 
    - **Arch Linux** users can **[install from the official community repo](https://archlinux.org/packages/community/x86_64/xplr)** or from **[AUR](https://aur.archlinux.org/packages/?O=0&SeB=n&K=xplr&outdated=&SB=n&SO=a&PP=50&do_Search=Go)** (desktop file and example included).
      <details>
@@ -47,12 +52,6 @@ Basic setup
        <pre>cd /usr/pkgsrc/sysutils/xplr && make install</pre>
 
        If you are following the STABLE branch, steps are the same, but you need to wait for the next Q-release.
-     </details>
-
-   - **Rustaceans** can install from **[crates.io](https://crates.io/crates/xplr)**.
-     <details>
-       <summary>Instructions</summary>
-       <pre>cargo install --force xplr</pre>
      </details>
 
    - **Termux** users follow the **[Termux setup](https://github.com/sayanarijit/xplr/wiki/Termux-Setup)** guide.
