@@ -307,21 +307,19 @@ xplr.config.modes.custom["fzxplr"] = {
             ]===]
           },
           "PopMode",
-          "Refresh",
         },
       },
     },
     default = {
       messages = {
         "PopMode",
-        "Refresh",
       },
     },
   },
 }
 ```
 As you can see, the key `F` in mode `fzxplr` (the name can be anything) executes a script in `bash`.
-`BashExec`,`PopMode`, `Refresh`, `SwitchModeBuiltin`, `ChangeDirectory` and `FocusPath` are [messages][messages], `$XPLR_PIPE_MSG_IN`, `$XPLR_PIPE_DIRECTORY_NODES_OUT` are [environment variables][environment variables] exported by `xplr` before running the command. They contain the path to [input and output pipes](pipes) that allows external tools to interact with `xplr`.
+`BashExec`,`PopMode`, `SwitchModeBuiltin`, `ChangeDirectory` and `FocusPath` are [messages][messages], `$XPLR_PIPE_MSG_IN`, `$XPLR_PIPE_DIRECTORY_NODES_OUT` are [environment variables][environment variables] exported by `xplr` before running the command. They contain the path to [input and output pipes](pipes) that allows external tools to interact with `xplr`.
 
 Now that we have our new mode ready, let's add an entry point to this mode via the `default` mode.
 
@@ -330,7 +328,6 @@ xplr.config.modes.builtin.default.key_bindings.on_key["F"] = {
   help = "fzf mode",
   messages = {
     { SwitchModeCustom = "fzxplr" },
-    "Refresh",
   },
 }
 ```
