@@ -35,7 +35,6 @@ xplr.config.modes.builtin.default.key_bindings.on_key["ctrl-f"] = {
       fi
       ]===]
     },
-    "Refresh",
   },
 }
 ```
@@ -66,7 +65,6 @@ modes:
             messages:
               - BashExecSilently: |
                   alacritty --command xplr &
-              - Refresh
 ```
 </details>
 
@@ -95,13 +93,12 @@ modes:
             messages:
               - PopMode
               - SwitchModeCustom: copy
-              - Refresh
           p:
             help: paste
             messages:
               - BashExecSilently: |
                   xclip-pastefile > /dev/null && echo ExplorePwdAsync >> "${XPLR_PIPE_MSG_IN:?}"
-              - Refresh
+
   custom:
     copy:
       name: copy
@@ -113,12 +110,10 @@ modes:
               - BashExecSilently: |
                   xclip-copyfile $(cat "${XPLR_PIPE_RESULT_OUT:?}")
               - PopMode
-              - Refresh
           esc:
             help: cancel
             messages:
               - PopMode
-              - Refresh
 ```
 </details>
 
@@ -152,7 +147,6 @@ modes:
                   else
                     echo "LogError: Failed to bookmark ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
                   fi
-              - Refresh
           '`':
             help: go to bookmark
             messages:
@@ -161,7 +155,6 @@ modes:
                   if [ "$PTH" ]; then
                     echo FocusPath: "'"${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
                   fi
-              - Refresh
 ```
 </details>
 
@@ -190,7 +183,6 @@ modes:
                   if [ "$PTH" ]; then
                     echo ChangeDirectory: "'"${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
                   fi
-              - Refresh
 ```
 </details>
 
@@ -224,7 +216,6 @@ modes:
                     echo -e "$NODES" | renamer
                     echo ExplorePwdAsync >> "${XPLR_PIPE_MSG_IN:?}"
                   fi
-              - Refresh
 ```
 </details>
 
@@ -252,7 +243,7 @@ modes:
             help: send/receive via QR
             messages:
               - SwitchModeCustom: qrcp
-              - Refresh
+
   custom:
     qrcp:
       name: qrcp
@@ -263,18 +254,15 @@ modes:
             messages:
               - BashExec: |
                   qrcp send --keep-alive -- $(cat "${XPLR_PIPE_RESULT_OUT:?}")
-              - Refresh
           r:
             help: receive
             messages:
               - BashExec: |
                   qrcp receive --keep-alive
-              - Refresh
           esc:
             help: cancel
             messages:
               - PopMode
-              - Refresh
 ```
 </details>
 
@@ -309,7 +297,6 @@ modes:
                   sfz --all --cors --no-ignore --bind ${IP:?} --port ${PORT:-5000} . &
                   sleep 1 && read -p '[press enter to exit]'
                   kill -9 %1
-              - Refresh
 ```
 </details>
 
@@ -338,7 +325,6 @@ modes:
               - BashExec: |
                   ncdu
               - ClearScreen
-              - Refresh
 ```
 </details>
 
@@ -367,7 +353,6 @@ modes:
               - BashExec: |
                   dua i
               - ClearScreen
-              - Refresh
 ```
 </details>
 
@@ -396,7 +381,6 @@ modes:
               - BashExec: |
                   diskonaut
               - ClearScreen
-              - Refresh
 ```
 </details>
 
@@ -431,7 +415,6 @@ modes:
                   echo
                   read -p "[enter to continue]"
               - PopMode
-              - Refresh
           l:
             help: list
             messages:
@@ -440,7 +423,6 @@ modes:
                   echo
                   read -p "[enter to continue]"
               - PopMode
-              - Refresh
           o:
             help: search and open
             messages:
@@ -452,7 +434,6 @@ modes:
                     ${OPENER:-open} "${URL:?}"
                   fi
               - PopMode
-              - Refresh
           d:
             help: search and delete
             messages:
@@ -466,12 +447,10 @@ modes:
                     read -p "[enter to continue]"
                   fi
               - PopMode
-              - Refresh
           esc:
             help: cancel
             messages:
               - PopMode
-              - Refresh
 
   builtin:
     default:
@@ -482,7 +461,6 @@ modes:
             messages:
               - PopMode
               - SwitchModeCustom: paste.rs
-              - Refresh
 ```
 </details>
 
@@ -510,7 +488,7 @@ modes:
             messages:
               - PopMode
               - SwitchModeCustom: f2
-              - Refresh
+
   custom:
     f2:
       name: f2
@@ -523,7 +501,6 @@ modes:
                   f2 -u
                   read -p '[press enter to continue]'
               - PopMode
-              - Refresh
           U:
             help: undo
             messages:
@@ -560,7 +537,6 @@ modes:
               - BashExec: |
                   f2 -F -r '{{x.dt.YYYY}}/{{x.dt.MMM}}-{{x.dt.DD}}-{{x.dt.YYYY}}_{{x.dt.H}}-{{x.dt.mm}}-{{x.dt.ss}}_{{x.make}}-{{x.model}}{{ext}}'
                   read -p '[press enter to continue]'
-              - Refresh
           I:
             help: org images
             messages:
@@ -571,7 +547,6 @@ modes:
             help: cancel
             messages:
               - PopMode
-              - Refresh
 ```
 </details>
 
