@@ -30,7 +30,7 @@ xplr.config.modes.builtin.default.key_bindings.on_key["ctrl-f"] = {
       PTH=$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}" | awk -F / '{print $NF}' | fzf --preview "pistol '{}'")
       if [ -d "$PTH" ]; then
         echo ChangeDirectory: "'"$PWD/${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
-        elif [ -f "$PTH" ]; then
+      elif [ -f "$PTH" ]; then
         echo FocusPath: "'"$PWD/${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
       fi
       ]===]
