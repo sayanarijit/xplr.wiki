@@ -31,13 +31,19 @@ Note that until we're `v1`, we'll be using the `{minor}` version number as `{maj
 
 ### Instructions
 
+##### [v0.13.7](https://github.com/sayanarijit/xplr/releases/tag/v0.13.7) -> [v0.14.0](https://github.com/sayanarijit/xplr/releases/tag/v0.14.0)
+
+- macOS users need to place their config file (`init.lua`) in `$HOME/.config/xplr/` or `/etc/xplr/`.
+- Library users please refer to the latest API docs.
+- Check out the new messages: `{Start|Stop|Toggle}Fifo`. These enable support for [FIFO based file previews](https://github.com/sayanarijit/xplr/pull/229#issue-662426960).
+- Try running `xplr --help`. Yes, CLI has been implemented.
+
+<sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
 
 ##### [v0.12.1](https://github.com/sayanarijit/xplr/releases/tag/v0.12.1) -> [v0.13.7](https://github.com/sayanarijit/xplr/releases/tag/v0.13.7)
 - Lua functions called using [`CallLua`](https://docs.rs/xplr/latest/xplr/app/enum.ExternalMsg.html#variant.CallLua) and [`CallLuaSilently`](https://docs.rs/xplr/latest/xplr/app/enum.ExternalMsg.html#variant.CallLuaSilently) messages will receive [`CallLuaArg`](https://docs.rs/xplr/latest/xplr/app/struct.CallLuaArg.html) object as the function argument (instead of the [`App`](https://docs.rs/xplr/latest/xplr/app/struct.App.html) object).
 - Each `node_types` config will inherit defaults from matching less specifig `node_types` config and overwrite them.
 - Since version `v0.13.2`, you don't need to use/send `Refresh` anymore. It will be auto-handled by `xplr`.
-
-<sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
 
 ##### [v0.11.1](https://github.com/sayanarijit/xplr/releases/tag/v0.11.1) -> [v0.12.1](https://github.com/sayanarijit/xplr/releases/tag/v0.12.1)
 
