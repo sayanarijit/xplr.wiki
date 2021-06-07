@@ -6,7 +6,7 @@ But you can tweak it according to your satisfaction.
 
 * You can modify the contents of the table using the `xplr.fn.builtin.fmt_general_table_row_cols_*` lua functions.
 
-  Refer to [NodeUiMetadata](https://docs.rs/xplr/latest/xplr/ui/struct.NodeUiMetadata.html) for available variables in the functions.
+  Refer to [NodeUiMetadata](https://docs.rs/xplr/latest/xplr/ui/struct.NodeUiMetadata.html) for the available variables in the functions.
 
 * You can set the colors by tweaking the `fg` and `bg` fields.
   Example values are: `"Red"`, `"Green"`, `"Blue"`, `{ Rgb = { 100, 100, 100 } }`, `{ Indexed = 10 }` etc.
