@@ -23,7 +23,7 @@ echo ChangeDirectory: /tmp >> "${XPLR_PIPE_MSG_IN:?}"
 echo FocusNext >> "${XPLR_PIPE_MSG_IN:?}"
 ```
 
-> **Note:** Pipes are not available when calling Lua functions, because Lua can directly read the whole app state from the given argument and return the output messages, enabling better interaction than what the pipes allow.
+> **Note:** Pipes are not available when calling Lua functions, because Lua can receive input from the given argument and return the output messages, enabling better interaction than what the pipes allow.
 
 #### Back to: [Features](https://github.com/sayanarijit/xplr/wiki/Features)
 
