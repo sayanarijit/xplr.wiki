@@ -109,7 +109,7 @@ A `layout` is a *named* collection of panels and panel configurations organized 
 - Horizontal (split)
 - Vertical (split)
 
-Each panel will take the base UI config from `general.panel_ui` and extend it in the layout config.
+Each panel will take the base UI config from `general.panel_ui`.
 
 `Horizontal` and `Vertical` are special panels that can contain multiple panels in different splits.
 
