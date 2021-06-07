@@ -36,6 +36,7 @@ Note that until we're `v1`, we'll be using the `{minor}` version number as `{maj
 - macOS users need to place their config file (`init.lua`) in `$HOME/.config/xplr/` or `/etc/xplr/`.
 - Library users please refer to the latest API docs.
 - Check out the new messages: `{Start|Stop|Toggle}Fifo`. These enable support for [FIFO based file previews](https://github.com/sayanarijit/xplr/pull/229#issue-662426960).
+- You can disable the recover mode using `config.general.disable_recover_mode`.
 - Try running `xplr --help`. Yes, CLI has been implemented.
 
 <sub>Like this project so far? **[Please consider contributing][contribute]**.</sub>
