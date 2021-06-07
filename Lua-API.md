@@ -47,7 +47,6 @@ xplr.fn.custom.ask_name_and_greet = function(app)
 
   return {
     { LogSuccess = message },
-    "Refresh"
   }
 end
 ```
