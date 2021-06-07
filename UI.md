@@ -1,4 +1,4 @@
-The default [configuration](https://github.com/sayanarijit/xplr/blob/main/src/init.lua) comes with a minimal UI setup.
+The default [configuration](https://github.com/sayanarijit/xplr/blob/main/src/init.lua) comes with a basic UI setup.
 
 But you can tweak it according to your satisfaction.
 
