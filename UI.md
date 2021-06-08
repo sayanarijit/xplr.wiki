@@ -119,9 +119,10 @@ Builtin layouts are defined in `layouts.builtin`. The default layout is called `
 
 - [See the list of selected themes/UI hacks](https://github.com/sayanarijit/xplr/wiki/Themes)
 - Get more icons from
+  - [glyphsearch](https://glyphsearch.com/)
   - [Font Awesome Free's Cheatsheet](https://fontawesome.com/cheatsheet)
   - [Line Awesome](https://icons8.com/line-awesome)
-  - [Nerd Font Cheatsheets](https://github.com/just3ws/nerd-font-cheatsheets)
+  - [Nerd Font Cheatsheets](https://www.nerdfonts.com/cheat-sheet)
   - [vim-devicons](https://github.com/ryanoasis/vim-devicons/blob/master/plugin/webdevicons.vim)
   - [nvim-web-devicons](https://github.com/kyazdani42/nvim-web-devicons/blob/master/lua/nvim-web-devicons.lua)
   - [lsd icons](https://github.com/Peltoche/lsd/blob/master/src/icon.rs)
