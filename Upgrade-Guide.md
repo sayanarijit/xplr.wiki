@@ -31,7 +31,7 @@ Note that until we're `v1`, we'll be using the `{minor}` version number as `{maj
 
 ### Instructions
 
-##### [v0.13.7](https://github.com/sayanarijit/xplr/releases/tag/v0.13.7) -> [v0.14.0](https://github.com/sayanarijit/xplr/releases/tag/v0.14.0)
+##### [v0.13.7](https://github.com/sayanarijit/xplr/releases/tag/v0.13.7) -> [v0.14.1](https://github.com/sayanarijit/xplr/releases/tag/v0.14.1)
 
 - macOS users need to place their config file (`init.lua`) in `$HOME/.config/xplr/` or `/etc/xplr/`.
 - Library users please refer to the latest API docs.
