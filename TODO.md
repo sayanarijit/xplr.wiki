@@ -9,11 +9,10 @@
 - ~Implement bookmarks.~ [hacked](https://github.com/sayanarijit/xplr/wiki/Hacks#bookmark)
 - [x] Add sorting support.
 - [x] Add filter support.
-- [x] File preview.
+- [x] File previews.
 - [ ] Implement plugins support (or some way to easily share configuration).
 - [x] Bigger (and better) help menu.
 - [ ] Offline docs.
-- ~Preview support.~ [hacked](https://github.com/sayanarijit/xplr/wiki/Hacks#fuzzy-search-with-preview) | [discussion](https://github.com/sayanarijit/xplr/discussions/121)
 - [ ] Support for background services.
 - [x] ~Customize~ switch UI in run-time.
 - [ ] More tests and benchmarks.
