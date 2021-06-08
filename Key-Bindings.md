@@ -301,7 +301,7 @@ xplr.config.modes.custom["fzxplr"] = {
             PTH=$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}" | awk -F/ '{print $NF}' | fzf)
             if [ -d "$PTH" ]; then
               echo ChangeDirectory: "'"${PWD:?}/${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
-            elif [ -f "$PTH" ]; then
+            else
               echo FocusPath: "'"${PWD:?}/${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
             fi
             ]===]
