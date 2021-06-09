@@ -72,6 +72,7 @@ Creating a new session that starts with iTerm2.
 
 <details>
 <summary>Expand for details</summary>
+
 - Author: [@lmburns](https://github.com/lmburns)
 - Requires: [zoxide](https://iterm2.com/)
 - Tested on: MacOS
@@ -580,6 +581,7 @@ Jump to any directory using zoxide. autojump can be used as well, by replacing t
 
 <details>
 <summary>Expand for details</summary>
+
 - Author: [@lmburns](https://github.com/lmburns)
 - Requires: [zoxide](https://github.com/ajeetdsouza/zoxide)
 - Tested on: MacOS
