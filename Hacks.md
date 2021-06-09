@@ -40,6 +40,76 @@ xplr.config.modes.builtin.default.key_bindings.on_key["ctrl-f"] = {
 ```
 </details>
 
+### Trash (trash-cli)
+
+Delete and restore files with [trash-cli](https://github.com/andreafrancia/trash-cli). There are also notifications with [terminal-notifier](https://github.com/julienXX/terminal-notifier) in both steps.
+
+<details>
+<summary>Expand for details</summary>
+
+- Author: [@lmburns](https://github.com/lmburns)
+- Requires: [trash-cli](https://github.com/andreafrancia/trash-cli), [terminal-notifier](https://github.com/julienXX/terminal-notifier), [fzf]
+- Tested on: MacOS
+
+```lua
+delkey = xplr.config.modes.builtin.delete.key_bindings.on_key
+
+-- Trash: delete
+delkey.d = {
+  help = "delete",
+  messages = {
+      {
+        BashExec = [===[
+        while IFS= read -r line; do trash-put -- "${line:?}";
+        done < "${XPLR_PIPE_RESULT_OUT:?}"
+        echo ExplorePwdAsync >> "${XPLR_PIPE_MSG_IN:?}"
+        terminal-notifier -title "🗑️  File(s) deleted" -message "File(s) moved to trash"
+        ]===],
+      },
+      "PopMode",
+  },
+}
+
+-- Trash: restore
+delkey.r = {
+  help = "restore delete",
+  messages = {
+    {
+      BashExec = [===[
+      ftr; echo ExplorePwdAsync >> "${XPLR_PIPE_MSG_IN:?}"
+      ]===],
+    },
+    "PopMode",
+  },
+}
+```
+
+```bash
+#!/usr/bin/env zsh
+
+# ftr
+
+zparseopts -D -E -a opt 'l' '-local'
+
+if [[ "${(M)opt[@]:#-(l|-local)}" == -(l|-local) ]]; then
+  file="$(trash-list \
+    | rg --color=never "$(pwd)" \
+    | fzf --delimiter / --with-nth 1,-1 \
+    | awk '{print $3}' \
+  )"
+else
+  file="$(trash-list \
+    | fzf --delimiter / --with-nth 1,-1 \
+    | awk '{print $3}' \
+  )"
+fi
+
+[ -n "$file" ] && yes 0 | trash-restore "$file" || exit 1
+terminal-notifier -title "Trash CLI" -message "File restored"
+```
+</details>
+
+
 ### Spawn multiple sessions in different windows (Alacritty)
 
 Spawn multiple `xplr` sessions in different windows.
