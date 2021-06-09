@@ -520,7 +520,7 @@ Get the disk usage of the files under $PWD.
 - Requires: [ncdu](https://github.com/rofl0r/ncdu)
 - Tested on: Linux
 
-```yaml
+```lua
 xplr.config.modes.builtin.default.key_bindings.on_key.D = {
   help = "new session",
   messages = {
@@ -533,7 +533,7 @@ xplr.config.modes.builtin.default.key_bindings.on_key.D = {
 
 ### Disk usage (dua-cli)
 
-Get the disk usage of the files under $PWD.
+Get the disk usage of the files under $PWD. With [selection support](https://github.com/Byron/dua-cli/issues/87).
 
 <details>
 <summary>Expand for details</summary>
@@ -544,18 +544,14 @@ Get the disk usage of the files under $PWD.
 - Requires: [dua-cli](https://github.com/Byron/dua-cli)
 - Tested on: Linux
 
-```yaml
-modes:
-  builtin:
-    default:
-      key_bindings:
-        on_key:
-          D:
-            help: disk usage
-            messages:
-              - BashExec: |
-                  dua i
-              - ClearScreen
+```lua
+xplr.config.modes.builtin.default.key_bindings.on_key.D = {
+  help = "new session",
+  messages = {
+    { BashExec = "dua i" },
+    "ClearScreen",
+  },
+}
 ```
 </details>
 
@@ -572,18 +568,14 @@ Get the disk usage of the files under $PWD.
 - Requires: [diskonaut](https://github.com/imsnif/diskonaut)
 - Tested on: Linux
 
-```yaml
-modes:
-  builtin:
-    default:
-      key_bindings:
-        on_key:
-          D:
-            help: disk usage
-            messages:
-              - BashExec: |
-                  diskonaut
-              - ClearScreen
+```lua
+xplr.config.modes.builtin.default.key_bindings.on_key.D = {
+  help = "new session",
+  messages = {
+    { BashExec = "diskonaut" },
+    "ClearScreen",
+  },
+}
 ```
 </details>
 
