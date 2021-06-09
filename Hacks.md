@@ -161,7 +161,6 @@ xplr.config.modes.builtin.default.key_bindings.on_key["ctrl-n"] = {
         end tell
       end tell
     ]] },
-    "Refresh",
   },
 }
 ```
