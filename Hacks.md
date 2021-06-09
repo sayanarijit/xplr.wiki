@@ -327,7 +327,7 @@ xplr.config.modes.custom.bookmark = {
 
 ### Another bookmark manager type thing, taken from [wfxr's zsh plugin](https://github.com/wfxr/formarks).
 
-> Another bookmark manager type thing, taken from [wfxr's zsh plugin](https://github.com/wfxr/formarks) which has colored output with [fzf][fzf]. I use this as well as the other bookmark manager above because I already use this with zsh as it is.
+Another bookmark manager type thing, taken from [wfxr's zsh plugin](https://github.com/wfxr/formarks) which has colored output with [fzf][fzf].
 
 <details>
 <summary>Expand for details</summary>
