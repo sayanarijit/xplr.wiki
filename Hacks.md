@@ -55,7 +55,7 @@ Works perfectly with [this hack](#copy--paste-using-system-clipboard).
 - Tested on: Linux
 
 ```yaml
-xplr.config.modes.builtin.default.key_bindings.on_key.Z["ctrl-n"] = {
+xplr.config.modes.builtin.default.key_bindings.on_key["ctrl-n"] = {
   help = "new session",
   messages = {
     { BashExecSilently = [===[
@@ -73,11 +73,11 @@ Creating a new session that starts with iTerm2.
 <details>
 <summary>Expand for details</summary>
 - Author: [@lmburns](https://github.com/lmburns)
-- Requires: [zoxide](https://github.com/ajeetdsouza/zoxide)
+- Requires: [zoxide](https://iterm2.com/)
 - Tested on: MacOS
 
 ```lua
-xplr.config.modes.builtin.default.key_bindings.on_key.Z["ctrl-n"] = {
+xplr.config.modes.builtin.default.key_bindings.on_key["ctrl-n"] = {
   help = "new session",
   messages = {
     { BashExecSilently = [[
@@ -342,17 +342,13 @@ Get the disk usage of the files under $PWD.
 - Tested on: Linux
 
 ```yaml
-modes:
-  builtin:
-    default:
-      key_bindings:
-        on_key:
-          D:
-            help: disk usage
-            messages:
-              - BashExec: |
-                  ncdu
-              - ClearScreen
+xplr.config.modes.builtin.default.key_bindings.on_key.D = {
+  help = "new session",
+  messages = {
+    { BashExec = "ncdu" },
+    "ClearScreen",
+  },
+}
 ```
 </details>
 
