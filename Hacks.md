@@ -69,6 +69,7 @@ xplr.config.modes.builtin.default.key_bindings.on_key["ctrl-n"] = {
 ### Spawn multiple sessions in different tabs  (iTerm2)
 
 Creating a new session that starts with iTerm2.
+Works perfectly with [this hack](#copy--paste-using-system-clipboard).
 
 <details>
 <summary>Expand for details</summary>
