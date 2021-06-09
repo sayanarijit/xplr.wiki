@@ -67,9 +67,10 @@ Being super configurable, [`xplr`][xplr] by design integrates well with other to
 - **Custom file properties:** Display custom file properties with custom colors in the table using Lua functions.
 - **Input buffer:** Read user input using the built-in input buffer with customizable behavior.
 - **Switchable layouts:** Switch layouts dynamically without leaving `xplr`.
-- **Saved locations:** Never lose context when travelling back and forth directories.
+- **Saved locations:** Never lose context when traveling back and forth directories.
 - **Auto refresh state:** Auto refresh app state when the `$PWD` changes.
 - **Manually refresh UI:** Manually refresh UI when other apps mess it up.
+- **FIFO-based previews:** Easy to manage FIFO file that can be used to integrate with previewers.
 - **Different quit options:**
   - Quit with success and stdout output (<kbd>enter</kbd>).
   - Quit with success without output (<kbd>q</kbd>).
