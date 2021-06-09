@@ -188,6 +188,113 @@ modes:
 ```
 </details>
 
+### Persistent, multi-session bookmark
+
+A bookmark mode that allows for a bookmark file to be used throughout multiple sessions. It is set to the environment variable `$XPLR_BOOKMARK_FILE`. A bookmark can be added, deleted, or jumped to.
+
+<details>
+<summary>Expand for details</summary>
+
+- Author: [@lmburns](https://github.com/lmburns)
+- Requires: [fzf][fzf], [sd](https://github.com/chmln/sd)
+- Tested on: MacOS
+
+```lua
+-- Bookmark: mode binding
+xplr.config.modes.custom.bookmark = {
+  name = "bookmark",
+  key_bindings = {
+    on_key = {
+      m = {
+        help = "bookmark dir",
+        messages = {
+          { BashExecSilently = [[
+          PTH="${XPLR_FOCUS_PATH:?}"
+          if [ -d "${PTH}" ]; then
+            PTH="${PTH}"
+          elif [ -f "${PTH}" ]; then
+            PTH="$(dirname "${PTH}")"
+          fi
+          if echo "${PTH:?}" >> "${XPLR_BOOKMARK_FILE:?}"; then
+            echo "LogSuccess: ${PTH:?} added to bookmarks" >> "${XPLR_PIPE_MSG_IN:?}"
+          else
+            echo "LogError: Failed to bookmark ${PTH:?}" >> "${XPLR_PIPE_MSG_IN:?}"
+          fi
+        ]] },
+        },
+      },
+      g = {
+        help = "go to bookmark",
+        messages = {
+          {
+            BashExec = [===[
+            PTH=$(cat "${XPLR_BOOKMARK_FILE:?}" | fzf --no-sort)
+            if [ "$PTH" ]; then
+              echo FocusPath: "'"${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
+            fi
+            ]===]
+          },
+        },
+      },
+      d = {
+        help = "delete bookmark",
+        messages = {
+          { BashExec = [[
+          PTH=$(cat "${XPLR_BOOKMARK_FILE:?}" | fzf --no-sort)
+          sd "$PTH\n" "" "${XPLR_BOOKMARK_FILE:?}"
+        ]] },
+        },
+      },
+      esc = {
+        help = "cancel",
+        messages = {
+          "PopMode",
+        },
+      },
+    },
+  },
+}
+```
+
+### Another bookmark manager type thing, taken from [wfxr's zsh plugin](https://github.com/wfxr/formarks).
+
+> Another bookmark manager type thing, taken from [wfxr's zsh plugin](https://github.com/wfxr/formarks) which has colored output with [fzf][fzf]. I use this as well as the other bookmark manager above because I already use this with zsh as it is.
+
+<details>
+<summary>Expand for details</summary>
+
+- Author: [@lmburns](https://github.com/lmburns)
+- Requires: [fzf][fzf], [sd](https://github.com/chmln/sd)
+- Tested on: MacOS
+
+```lua
+xplr.config.modes.builtin.go_to.key_bindings.on_key.b = {
+  help = "bookmark jump",
+  messages = {
+    { BashExec = [===[
+    field='\(\S\+\s*\)'
+    esc=$(printf '\033')
+    N="${esc}[0m"
+    R="${esc}[31m"
+    G="${esc}[32m"
+    Y="${esc}[33m"
+    B="${esc}[34m"
+    pattern="s#^${field}${field}${field}${field}#$Y\1$R\2$N\3$B\4$N#"
+    PTH=$(sed 's#: # -> #' "$PATHMARKS_FILE"| nl| column -t \
+    | gsed "${pattern}" \
+    | fzf --ansi \
+        --height '40%' \
+        --preview="echo {}|sed 's#.*->  ##'| xargs $list --color=always" \
+        --preview-window="right:50%" \
+    | sed 's#.*->  ##')
+    if [ "$PTH" ]; then
+      echo ChangeDirectory: "'"${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
+    fi
+    ]===] }
+  }
+}
+```
+
 ### Fuzzy search history
 
 Fuzzy search the last visited directories.
@@ -600,8 +707,6 @@ xplr.config.modes.builtin.default.key_bindings.on_key.Z = {
   }
 }
 ```
-
-
 
 #### Related: [Explore the UI hacks](https://github.com/sayanarijit/xplr/wiki/Themes)
 
