@@ -2,7 +2,7 @@ Here's a list of hacks that you can just copy-paste in your config file. Though,
 
 If you have some hacks to add, [please share them here](https://github.com/sayanarijit/xplr/discussions/64).
 
-To start creating your own Hacks, visit the [fzf integration tutotial][fzf integration tutorial].
+To start creating your own Hacks, visit the [fzf integration tutorial][fzf integration tutorial].
 
 > **NOTE:** Anywhere I mention [fzf][fzf], you can replace it with the finder of your choice (e.g. [skim](https://github.com/lotabout/skim), [fzy](https://github.com/jhawthorn/fzy)).
 
