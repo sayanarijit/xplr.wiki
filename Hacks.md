@@ -40,7 +40,7 @@ xplr.config.modes.builtin.default.key_bindings.on_key["ctrl-f"] = {
 ```
 </details>
 
-### Spawn multiple sessions in different windows
+### Spawn multiple sessions in different windows (Alacritty)
 
 Spawn multiple `xplr` sessions in different windows.
 Works perfectly with [this hack](#copy--paste-using-system-clipboard).
@@ -55,17 +55,45 @@ Works perfectly with [this hack](#copy--paste-using-system-clipboard).
 - Tested on: Linux
 
 ```yaml
-modes:
-  builtin:
-    default:
-      key_bindings:
-        on_key:
-          ctrl-n:
-            help: new session
-            messages:
-              - BashExecSilently: |
-                  alacritty --command xplr &
+xplr.config.modes.builtin.default.key_bindings.on_key.Z["ctrl-n"] = {
+  help = "new session",
+  messages = {
+    { BashExecSilently = [===[
+      alacritty --command xplr &
+    ]===] },
+  },
+}
 ```
+</details>
+
+### Spawn multiple sessions in different tabs  (iTerm2)
+
+Creating a new session that starts with iTerm2.
+
+<details>
+<summary>Expand for details</summary>
+- Author: [@lmburns](https://github.com/lmburns)
+- Requires: [zoxide](https://github.com/ajeetdsouza/zoxide)
+- Tested on: MacOS
+
+```lua
+xplr.config.modes.builtin.default.key_bindings.on_key.Z["ctrl-n"] = {
+  help = "new session",
+  messages = {
+    { BashExecSilently = [[
+      osascript <<EOF
+      tell application "iTerm2"
+        tell current window
+          create tab with default profile
+          tell current session to write text "xplr"
+        end tell
+      end tell
+    ]] },
+    "Refresh",
+  },
+}
+```
+
 </details>
 
 ### Copy & paste using system clipboard
@@ -549,6 +577,32 @@ modes:
               - PopMode
 ```
 </details>
+
+### Autojump (zoxide)
+
+Jump to any directory using zoxide. autojump can be used as well, by replacing the zoxide command with 'PTH=$(autojump -s | tac | awk 'NR>7{print $2}' | fzf)'.
+
+<details>
+<summary>Expand for details</summary>
+- Author: [@lmburns](https://github.com/lmburns)
+- Requires: [zoxide](https://github.com/ajeetdsouza/zoxide)
+- Tested on: MacOS
+
+```lua
+xplr.config.modes.builtin.default.key_bindings.on_key.Z = {
+  help = "zoxide jump",
+  messages = {
+    { BashExec = [===[
+      PTH=$(zoxide query -i)
+      if [ "$PTH" ]; then
+        echo ChangeDirectory: "'"${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
+      fi
+    ]===] }
+  }
+}
+```
+
+
 
 #### Related: [Explore the UI hacks](https://github.com/sayanarijit/xplr/wiki/Themes)
 
