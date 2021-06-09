@@ -2,7 +2,7 @@ Here's a list of hacks that you can just copy-paste in your config file. Though,
 
 If you have some hacks to add, [please share them here](https://github.com/sayanarijit/xplr/discussions/64).
 
-To start creating your own  , visit the [fzf integration tutotial][fzf integration tutorial].
+To start creating your own Hacks, visit the [fzf integration tutotial][fzf integration tutorial].
 
 > **NOTE:** Anywhere I mention [fzf][fzf], you can replace it with the finder of your choice (e.g. [skim](https://github.com/lotabout/skim), [fzy](https://github.com/jhawthorn/fzy)).
 
@@ -145,7 +145,7 @@ Works perfectly with [this hack](#copy--paste-using-system-clipboard).
 <summary>Expand for details</summary>
 
 - Author: [@lmburns](https://github.com/lmburns)
-- Requires: [zoxide](https://iterm2.com/)
+- Requires: [iTerm2](https://iterm2.com/)
 - Tested on: MacOS
 
 ```lua
@@ -333,7 +333,7 @@ Another bookmark manager type thing, taken from [wfxr's zsh plugin](https://gith
 <summary>Expand for details</summary>
 
 - Author: [@lmburns](https://github.com/lmburns)
-- Requires: [fzf][fzf], [sd](https://github.com/chmln/sd)
+- Requires: [fzf][fzf], [exa](https://github.com/ogham/exa)
 - Tested on: MacOS
 
 ```lua
@@ -353,7 +353,7 @@ xplr.config.modes.builtin.go_to.key_bindings.on_key.b = {
     | gsed "${pattern}" \
     | fzf --ansi \
         --height '40%' \
-        --preview="echo {}|sed 's#.*->  ##'| xargs $list --color=always" \
+        --preview="echo {}|sed 's#.*->  ##'| xargs exa --color=always" \
         --preview-window="right:50%" \
     | sed 's#.*->  ##')
     if [ "$PTH" ]; then
