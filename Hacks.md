@@ -95,7 +95,6 @@ xplr.config.modes.builtin.default.key_bindings.on_key["ctrl-n"] = {
   },
 }
 ```
-
 </details>
 
 ### Copy & paste using system clipboard
@@ -255,6 +254,7 @@ xplr.config.modes.custom.bookmark = {
   },
 }
 ```
+</details>
 
 ### Another bookmark manager type thing, taken from [wfxr's zsh plugin](https://github.com/wfxr/formarks).
 
@@ -294,6 +294,7 @@ xplr.config.modes.builtin.go_to.key_bindings.on_key.b = {
   }
 }
 ```
+</details>
 
 ### Fuzzy search history
 
@@ -707,6 +708,7 @@ xplr.config.modes.builtin.default.key_bindings.on_key.Z = {
   }
 }
 ```
+</details>
 
 #### Related: [Explore the UI hacks](https://github.com/sayanarijit/xplr/wiki/Themes)
 
