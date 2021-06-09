@@ -753,7 +753,7 @@ modes:
 ```
 </details>
 
-### Autojump (zoxide)
+### Auto jump (zoxide)
 
 Jump to any directory using zoxide. [autojump](https://github.com/wting/autojump) can be used as well, by replacing the `zoxide` command with `PTH=$(autojump -s | tac | awk 'NR>7{print $2}' | fzf)`.
 
