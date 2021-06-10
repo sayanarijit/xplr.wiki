@@ -26,7 +26,7 @@ xplr.config.modes.builtin.default.key_bindings.on_key["ctrl-f"] = {
   help = "search with preview",
   messages = {
     {
-      BashExecSilently = [===[
+      BashExec = [===[
       PTH=$(cat "${XPLR_PIPE_DIRECTORY_NODES_OUT:?}" | awk -F / '{print $NF}' | fzf --preview "pistol '{}'")
       if [ -d "$PTH" ]; then
         echo ChangeDirectory: "'"$PWD/${PTH:?}"'" >> "${XPLR_PIPE_MSG_IN:?}"
@@ -59,7 +59,7 @@ delkey.d = {
   help = "delete",
   messages = {
       {
-        BashExec = [===[
+        BashExecSilently = [===[
         while IFS= read -r line; do trash-put -- "${line:?}";
         done < "${XPLR_PIPE_RESULT_OUT:?}"
         echo ExplorePwdAsync >> "${XPLR_PIPE_MSG_IN:?}"
