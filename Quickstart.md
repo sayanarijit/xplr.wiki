@@ -96,6 +96,6 @@ cp -var $(xplr) "$(xplr)"
 mv -v $(fzf) "$(xplr)"
 ```
 
-[Check out some advanced tips and aliases](https://github.com/sayanarijit/xplr/discussions/254#discussion-3406009)
+Check out some advanced [tips](https://github.com/sayanarijit/xplr/discussions/254#discussion-3406009) and [aliases](https://github.com/sayanarijit/xplr/discussions/241#discussioncomment-832755).
 
 #### Next: [Explore the features](https://github.com/sayanarijit/xplr/wiki/Features)
