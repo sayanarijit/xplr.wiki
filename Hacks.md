@@ -545,13 +545,27 @@ Get the disk usage of the files under $PWD. With [upcoming selection support](ht
 - Tested on: Linux
 
 ```lua
-xplr.config.modes.builtin.default.key_bindings.on_key.D = {
-  help = "new session",
-  messages = {
-    { BashExec = "dua i" },
-    "ClearScreen",
-  },
-}
+local function setup()
+  xplr.config.modes.builtin.action.key_bindings.on_key.D = {
+    help = "disk usage",
+    messages = {
+      {
+        BashExec = [===[
+        SELECTED=$(dua i)
+        if [ "$SELECTED" ]; then
+          while read -r line; do
+            echo SelectPath: '"'${line:?}'"' >> "${XPLR_PIPE_MSG_IN:?}"
+          done <<< "$SELECTED"
+        fi
+        ]===]
+      },
+      "PopMode",
+      "ClearScreen",
+    },
+  }
+end
+
+return { setup = setup }
 ```
 </details>
 
