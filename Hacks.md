@@ -533,7 +533,7 @@ xplr.config.modes.builtin.default.key_bindings.on_key.D = {
 
 ### Disk usage (dua-cli)
 
-Get the disk usage of the files under $PWD. With [upcoming selection support](https://github.com/Byron/dua-cli/issues/87).
+Get the disk usage of the files under $PWD ([with selection support](https://github.com/Byron/dua-cli/issues/87)).
 
 <details>
 <summary>Expand for details</summary>
