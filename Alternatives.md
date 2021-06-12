@@ -8,7 +8,7 @@ These are the alternative TUI/CLI file managers/explorers you might want to chec
 - [fff](https://github.com/dylanaraps/fff)
 - [mc](https://github.com/MidnightCommander/mc)
 - [broot](https://github.com/Canop/broot)
-- [hunter](https://github.com/tlani/hunter)
+- [hunter](https://github.com/rabite0/hunter)
 - [noice](https://github.com/RichardHyde/noice)
 - [clifm](https://github.com/pasqu4le/clifm)
 - [clifm](https://github.com/leo-arch/clifm) (non curses)
