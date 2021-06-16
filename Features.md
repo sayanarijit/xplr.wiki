@@ -72,8 +72,11 @@ Being super configurable, [`xplr`][xplr] by design integrates well with other to
 - **Manually refresh UI:** Manually refresh UI when other apps mess it up.
 - **FIFO-based previews:** Easy to manage FIFO file that can be used to integrate with previewers.
 - **Different quit options:**
-  - Quit with success and stdout output (<kbd>enter</kbd>).
-  - Quit with success without output (<kbd>q</kbd>).
+  - Quit with success without an output (<kbd>q</kbd>).
+  - Quit with success and the result printed on stdout (<kbd>enter</kbd>).
+  - Quit with success and the present working directory printed on stdout (<kbd>:</kbd><kbd>q</kbd><kbd>p</kbd>).
+  - Quit with success and the path under focus printed on stdout (<kbd>:</kbd><kbd>q</kbd><kbd>f</kbd>).
+  - Quit with success and the selection printed on stdout (<kbd>:</kbd><kbd>q</kbd><kbd>s</kbd>).
   - Quit with failure (<kbd>ctrl-c</kbd>).
 
 #### Next: [Explore the plugins][plugins]
