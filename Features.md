@@ -70,7 +70,7 @@ Being super configurable, [`xplr`][xplr] by design integrates well with other to
 - **Saved locations:** Never lose context when traveling back and forth directories.
 - **Auto refresh state:** Auto refresh app state when the `$PWD` changes.
 - **Manually refresh UI:** Manually refresh UI when other apps mess it up.
-- **FIFO-based previews:** Easy to manage FIFO file that can be used to integrate with previewers.
+- **FIFO-based previews:** Easy to manage FIFO file that can be used to [integrate with reviewers](https://github.com/sayanarijit/xplr/pull/229).
 - **Different quit options:**
   - Quit with success without an output (<kbd>q</kbd>).
   - Quit with success and the result printed on stdout (<kbd>enter</kbd>).
