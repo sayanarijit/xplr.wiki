@@ -41,7 +41,7 @@ Being super configurable, [`xplr`][xplr] by design integrates well with other to
 ## Other features
 
 - [Embedded LuaJIT](https://github.com/sayanarijit/xplr/discussions/183) for portability and extensibility.
-- **Recover mode:** Saves you from doing unwanted things when in a hurry.
+- **Switchable recover mode:** Saves you from doing unwanted things when in a hurry.
 - **Sane (vim-like) defaults:**
   - Use <kbd>h</kbd>, <kbd>j</kbd>, <kbd>k</kbd>, <kbd>l</kbd> or arrow keys for basic navigation.
   - Go to top using <kbd>g</kbd><kbd>g</kbd>, and bottom using <kbd>G</kbd>.
