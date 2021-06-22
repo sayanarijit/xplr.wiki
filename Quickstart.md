@@ -3,7 +3,7 @@ Basic setup
 
 1. Install
 
-   The **latest** standalone binaries for **Linux** and **macOS** can be downloaded from the **[releases](https://github.com/sayanarijit/xplr/releases)** page. Others can install from **[crates.io](https://crates.io/crates/xplr)**.
+   The **latest** standalone binaries for **Linux** and **macOS** can be downloaded from the **[releases](https://github.com/sayanarijit/xplr/releases)** page. Others can install from **[crates.io](https://crates.io/crates/xplr)** (requires [Rust](https://www.rust-lang.org/tools/install)).
      <details>
        <summary>Instructions</summary>
        <pre>cargo install --force xplr</pre>
