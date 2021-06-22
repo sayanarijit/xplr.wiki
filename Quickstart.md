@@ -23,6 +23,8 @@ Basic setup
        </code></pre>
      </details>
 
+   - **Void Linux** users follow the **[void-templates setup](https://github.com/shubham-cpp/void-pkg-templates)** guide.
+
    - **Nix(OS)** users can **[install from nixpkgs](https://github.com/NixOS/nixpkgs/blob/master/pkgs/applications/misc/xplr)**.
      <details>
        <summary>Instructions</summary>
