@@ -2,9 +2,9 @@
 
 > Please note that there's probably a lot of things to improve for fully compatible Termux support. If you really would like to get first-class termux support, [just let me know](https://github.com/sayanarijit/xplr/discussions).
 
-- Install cargo
+- Install build dependencies
   ```bash
-  pkg install rustc cargo
+  pkg install rustc cargo make
   ```
 
 - Install `xplr`
