@@ -1,1 +1,1 @@
-This section has moved to https://arijitbasu.in/xplr/en/modes.html
+This section has moved to https://arijitbasu.in/xplr/en/modes.html#key-bindings
