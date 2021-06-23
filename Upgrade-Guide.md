@@ -1,1 +1,1 @@
-This section has modev to https://arijitbasu.in/xplr/en/upgrade-guide.html
+This section has moved to https://arijitbasu.in/xplr/en/upgrade-guide.html
