@@ -1,3 +1,5 @@
+**This section is slowly moving to https://arijitbasu.in/xplr/en/awesome-plugins.html**
+
 Here's a list of themes (UI hacks) that you can just copy-paste in your config file.
 
 If you have some themes to add, [please share them here](https://github.com/sayanarijit/xplr/discussions/66).
