@@ -1,3 +1,5 @@
+**This section is slowly moving to https://arijitbasu.in/xplr/en/awesome-plugins.html**
+
 Here's a list of hacks that you can just copy-paste in your config file. Though, some of them might require specific binaries to be installed.
 
 If you have some hacks to add, [please share them here](https://github.com/sayanarijit/xplr/discussions/64).
