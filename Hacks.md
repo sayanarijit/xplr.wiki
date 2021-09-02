@@ -11,32 +11,6 @@ To start creating your own Hacks, visit the [fzf integration tutorial][fzf integ
 > **IMPORTANT:** With `v0.10.*` release, `config.yml` has been deprecated in favor of `init.lua`. Hence, although, the underlying data structure is mostly the same, the syntax needs to be converted to Lua. I have created **[xplr-yml2lua](https://github.com/sayanarijit/xplr-yml2lua)** to help with the migration. It can (partially) convert YAML string into flat/nested Lua tables.
 
 
-### Spawn multiple sessions in different windows (Alacritty)
-
-Spawn multiple `xplr` sessions in different windows.
-Works perfectly with [this hack](#copy--paste-using-system-clipboard).
-
-<details>
-<summary>Expand for details</summary>
-
-[![xplr-sessions.gif](https://s3.gifyu.com/images/xplr-sessions.gif)](https://gifyu.com/image/tBdW)
-
-- Author: [@sayanarijit](https://github.com/sayanarijit)
-- Requires: [alacritty](https://github.com/alacritty/alacritty)
-- Tested on: Linux
-
-```yaml
-xplr.config.modes.builtin.default.key_bindings.on_key["ctrl-n"] = {
-  help = "new session",
-  messages = {
-    { BashExecSilently = [===[
-      alacritty --command xplr &
-    ]===] },
-  },
-}
-```
-</details>
-
 ### Spawn multiple sessions in different tabs  (iTerm2)
 
 Creating a new session that starts with iTerm2.
