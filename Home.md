@@ -1,1 +1,1 @@
-Documentation has moved to https://arijitbasu.in/xplr
+Documentation has moved to https://xplr.dev
