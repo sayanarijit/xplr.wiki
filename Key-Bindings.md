@@ -1,1 +1,1 @@
-This section has moved to https://xplr.dev/xplr/en/modes.html#key-bindings
+This section has moved to https://xplr.dev/en/modes.html#key-bindings
