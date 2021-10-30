@@ -1,1 +1,1 @@
-This section has moved to https://arijitbasu.in/xplr/en/message.html#environment-variables-and-pipes
+This section has moved to https://xplr.dev/en/message.html#environment-variables-and-pipes
