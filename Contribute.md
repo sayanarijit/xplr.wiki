@@ -1,1 +1,1 @@
-This section has moved to https://arijitbasu.in/xplr/en/contribute.html
+This section has moved to https://xplr.dev/en/contribute.html
