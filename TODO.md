@@ -1,1 +1,1 @@
-This section has moved to https://arijitbasu.in/xplr/en/todo.html
+This section has moved to https://xplr.dev/en/todo.html
