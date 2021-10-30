@@ -1,1 +1,1 @@
-This section has moved to https://arijitbasu.in/xplr/en/install.html#android
+This section has moved to https://xplr.dev/en/install.html#android
