@@ -1,3 +1,3 @@
-This section has moved to https://xplr.dev/en/message.html#lua-function-calls
+This section has moved to https://xplr.dev/en/lua-function-calls
 
 And the handy Lua functions moved to https://github.com/sayanarijit/xplr/discussions/273
